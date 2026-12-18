@@ -1,6 +1,6 @@
 # Prospect: K9's Paws 'n Claws
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/k9s-paws-n-claws/
 
