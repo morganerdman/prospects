@@ -60,7 +60,10 @@ Fallback order: Google profile Services list, then Yelp Services Offered, then G
 - Specialties: {{text / MISSING}}
 - History: {{text / MISSING}}
 - Established in: {{year / MISSING}}
-- Owner: {{name + bio / MISSING}}
+- Owner: {{name + bio / MISSING}} (a name from an owner's review reply counts; say so)
+- Service area: {{ZIP codes or cities Yelp lists / MISSING}}
+- Search appearances: {{number / MISSING}} (pitch notes only, never on the page)
+- Related search tags: {{list / MISSING}} (pitch notes only)
 - Amenities / attributes: {{list / MISSING}}
 - Menu / pricing: {{text / MISSING}}
 
@@ -69,13 +72,14 @@ Fallback order: Google profile Services list, then Yelp Services Offered, then G
 2. ...
 
 ## Photos
+All saved photos are resized to max 2000px wide (JPEG ~85) to keep the repo light.
 Google (photos/, up to 8):
 - {{filename}} - {{width}}px wide
 
 Facebook (fb-photos/, up to 20):
 - {{filename}} - {{width}}px wide
 
-Yelp (yelp-photos/, all useful work photos, capped at 1000px by Yelp):
+Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 - {{filename}} - {{width}}px wide
 
 ## Research notes

@@ -38,13 +38,15 @@ Inputs: `_template/template.html`, `_template/TOKENS.md`, `_template/DESIGN-RULE
 2. **Name.** Use the business name in proper title case if the listing is all lowercase. If Google and Yelp/Facebook names differ, add it to "Questions to ask in person".
 3. **Services.** Use the pack's Services list in its stated source order: Google profile, then Yelp Services Offered, then Google review tags. Max 4.
 4. **Trust stats.** Stat 1 is always the Google rating. Stats 2-3 can be Yelp "Established in" ("Since 2019") or a Yelp rating, only if it is 4.5 or higher. Leave blank otherwise.
-5. **About and FAQ.** About uses Part 1 facts, including Yelp specialties, history and owner. FAQ only where the answer is known (hours, services, Yelp amenities).
-6. **Testimonials.** 1-2 from Google or Yelp 5-star reviews, prefer Google, quoted exactly. Record the platform in the pack.
-7. **Photos.** Choose from `photos/` (Google), `fb-photos/`, `fb-cover`, `yelp-photos/`, and `manual/` (Morgan's picks win). Yelp photos max out at 1000px: service cards and gallery only, not the hero, unless nothing else is 1200px+ wide (flag in pitch notes). Never edit or delete the source photos.
-8. **Web images.** Save resized copies into `<slug>/web/` and point the image tokens there: hero max 1920px wide, everything else max 1200px, JPEG quality ~80. Owners open these on phones, so keep the page light.
-9. **Logo.** If `manual/` has a file named `logo` (SVG or PNG), use it and pull brand colors from it. Otherwise use a clean wordmark in the header font. Never put `fb-logo-source` on the page; it's a low-res reference only.
-10. **Design.** Follow `DESIGN-RULES.md`: locked sections stay locked, brand/type/radius/hero treatment are your call for this business. Never use Inter. Every token in `TOKENS.md` gets filled or blanked; no `{{` may remain.
-11. **Fill Part 2 of `pack.md`**, write `<slug>/index.html`, and write `<slug>/brand-card.html`: color swatches with hex, both fonts set in the business name, a sample button and card at the chosen radius, one line on why.
+5. **Service areas.** Up to 4 cities. Use Yelp's service area (convert ZIP codes to their city names) if listed; otherwise nearby cities around the address.
+6. **About and FAQ.** About uses Part 1 facts, including Yelp specialties, history and owner. FAQ only where the answer is known (hours, services, Yelp amenities).
+7. **Testimonials.** 1-2 from Google or Yelp 5-star reviews, prefer Google, quoted exactly. Record the platform in the pack.
+8. **Photos.** Choose from `photos/` (Google), `fb-photos/`, `fb-cover`, `yelp-photos/`, and `manual/` (Morgan's picks win). Yelp photos max out at 1000px: service cards and gallery only, not the hero, unless nothing else is 1200px+ wide (flag in pitch notes). Never edit or delete the source photos.
+9. **Web images.** Save resized copies into `<slug>/web/` and point the image tokens there: hero max 1920px wide, everything else max 1200px, JPEG quality ~80. Owners open these on phones, so keep the page light.
+10. **Logo.** If `manual/` has a file named `logo` (SVG or PNG), use it and pull brand colors from it. Otherwise use a clean wordmark in the header font. Never put `fb-logo-source` on the page; it's a low-res reference only.
+11. **Design.** Follow `DESIGN-RULES.md`: locked sections stay locked, brand/type/radius/hero treatment are your call for this business. Never use Inter. Every token in `TOKENS.md` gets filled or blanked; no `{{` may remain.
+12. **Fill Part 2 of `pack.md`**, write `<slug>/index.html`, and write `<slug>/brand-card.html`: color swatches with hex, both fonts set in the business name, a sample button and card at the chosen radius, one line on why.
+13. **Pitch notes.** Fill "What their web presence is missing", a one-line hook, and questions to ask in person. Use Yelp search appearances ("you showed up in 2,910 Yelp searches with no website to send people to"), the owner's name if known, and any listing errors from Research notes. These never go on the page.
 
 ## Re-skin (LOGO ADDED)
 Morgan has dropped `logo` into `manual/`. Swap the wordmark for the logo, re-derive brand colors from it, check contrast pairs in `DESIGN-RULES.md`, update brand-card.html and Part 2 Brand. Change nothing else. Set `FINAL`. Morgan may also ask for this directly in chat; same steps.
