@@ -34,6 +34,10 @@ Set `DESIGNING` and push it before you start a build, so no other run grabs the 
 ## Building a mockup
 Inputs: `_template/template.html`, `_template/TOKENS.md`, `_template/DESIGN-RULES.md`, and the business's `pack.md`.
 
+Skills:
+- Use the `frontend-design` skill (in `.claude/skills/`) for steps 11 and 12: hero treatment, fonts, palettes, and accent details. Apply it inside `DESIGN-RULES.md`: it shapes the free items, never the locked ones.
+- Don't use the `local-service-website` skill here. The template already has its structure, and its fill-in rules (sample testimonials, "Licensed & Insured", years in business, stock FAQ answers, industry default colors) would break the facts rule.
+
 1. **Facts.** Google first. Facebook and Yelp only fill fields Google is missing. Skip anything Research notes list as a conflict or a likely error. If Research notes say FB MATCH UNSURE or YELP MATCH UNSURE, use nothing from that source. Never invent stats, years, licenses, reviews or FAQ answers.
 2. **Name.** Use the business name in proper title case if the listing is all lowercase. If Google and Yelp/Facebook names differ, add it to "Questions to ask in person".
 3. **Services.** Use the pack's Services list in its stated source order: Google profile, then Yelp Services Offered, then Google review tags. Max 4.
