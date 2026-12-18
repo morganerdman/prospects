@@ -50,14 +50,16 @@ Skills:
 10. **Logo.** If `manual/` has a file named `logo` (SVG or PNG), use it and pull brand colors from it. Otherwise use a clean wordmark in the header font. Never put `fb-logo-source` on the page; it's a low-res reference only.
 11. **Design.** Follow `DESIGN-RULES.md`: locked sections stay locked, brand/type/radius/hero treatment are your call for this business. Never use Inter. Every token in `TOKENS.md` gets filled or blanked; no `{{` may remain.
 12. **Style options.** Choose 3 header fonts (H1-H3), 3 body fonts (B1-B3), and 3 color palettes (C1-C3) that fit this business. Each palette fills every `--color-*` value and `--hero-overlay` and passes the contrast pairs in `DESIGN-RULES.md`. Make them genuinely different directions, not three shades of one idea. If `manual/` has a logo at build time, C1-C3 are all derived from it. Never Inter. Build the page with H1 + B1 + C1 as the default (your top pick).
+    **Variety across businesses:** before choosing, read the Brand and Style options sections of every other business's `pack.md`. Your default header font (H1) and default body font (B1) must not be the default of any other business. Across all six font options, prefer fonts no other business uses at all. Owners talk to each other; mockups shouldn't look like one template.
+    **Fonts must exist:** every font must be a real Google Font. This environment can't reach fonts.google.com, so verify each one with `npm view @fontsource/<font-name-in-kebab-case> name` (npm works here). If it isn't on npm under `@fontsource/`, pick another font.
     In `index.html`, add a `<script type="application/json" id="style-options">` holding all 9 options, and a small script that, only when the URL has `?h=`, `&b=`, `&c=` params, loads those Google Fonts and swaps the font and color variables. With no params, the page loads only the default fonts and behaves exactly as built.
 13. **Fill Part 2 of `pack.md`** (including the Style options section), write `<slug>/index.html`, and write `<slug>/brand-card.html`: every header font and body font set in the business name, every palette as swatches with hex, a sample button and card at the chosen radius, and one line on why for each option.
 14. **Pitch notes.** Fill "What their web presence is missing", a one-line hook, and questions to ask in person. Use Yelp search appearances ("you showed up in 2,910 Yelp searches with no website to send people to"), the owner's name if known, and any listing errors from Research notes. These never go on the page.
 
 ## Applying an approval
-`_review/approvals.md` lines look like `<slug>: h=2 b=1 c=3`. For that business:
-1. Make H2 the header font and B1 the body font in the BRAND BLOCK, and update the `@import`.
-2. Colors: if `manual/` has a file named `logo` (SVG or PNG), swap the wordmark for the logo and derive the colors from it. Otherwise use palette C3. Check the contrast pairs in `DESIGN-RULES.md` either way.
+`_review/approvals.md` lines look like `<slug>: h=<n> b=<n> c=<n>`, where each number is 1, 2 or 3. Read the numbers from each line; they differ per business. For that business:
+1. Make option H<h> the header font and option B<b> the body font in the BRAND BLOCK, and update the `@import`.
+2. Colors: if `manual/` has a file named `logo` (SVG or PNG), swap the wordmark for the logo and derive the colors from it. Otherwise use palette C<c>. Check the contrast pairs in `DESIGN-RULES.md` either way.
 3. Keep the `style-options` script so the review page still works, but make the approved choice the default.
 4. Update Part 2 Brand in the pack (record the approved choice) and brand-card.html. Change nothing else on the page.
 5. Set `FINAL`, append `# applied YYYY-MM-DD` to the approval line.
