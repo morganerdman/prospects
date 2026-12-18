@@ -1,6 +1,6 @@
 # Prospect: Pooches & Smooches
 
-Status: DESIGNING
+Status: RESEARCHED
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/pooches-and-smooches/
 

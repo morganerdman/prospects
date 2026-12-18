@@ -1,6 +1,6 @@
 # Prospect: Doggy Style Salon
 
-Status: DESIGNING
+Status: RESEARCHED
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/doggy-style-salon/
 
