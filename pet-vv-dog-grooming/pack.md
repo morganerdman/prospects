@@ -1,6 +1,6 @@
 # Prospect: pet vv dog grooming
 
-Status: RESEARCHED
+Status: SKIP (Morgan already has a Framer design for this business)
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/pet-vv-dog-grooming/
 
