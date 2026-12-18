@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | Doggy Style Salon</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Caprasimo&family=Gluten:wght@600;700&family=Instrument+Serif&family=Albert+Sans:wght@400;500;600&family=Red+Hat+Text:wght@400;500;600&family=Alegreya:wght@400;500;600&display=swap");
+:root {
+  --color-primary: #23412F; --color-on-primary: #FFFFFF; --color-accent: #F2B632; --color-on-accent: #1C2A1F;
+  --color-heading: #1B3324; --color-text: #2F3B33; --color-muted: #56645A; --color-page: #FFFFFF;
+  --color-tint: #EEF3EA; --color-line: #D3DECD; --radius: 16px;
+  --font-heading: "Caprasimo", "Cooper Black", Georgia, serif;
+  --font-body: "Albert Sans", "Helvetica Neue", Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-tint); color: var(--color-text); font: 400 1rem/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p { margin: 0; }
+.wrap { width: min(100% - 32px, 1040px); margin: 0 auto; padding: 40px 0 64px; display: grid; gap: 40px; }
+header { display: grid; gap: 8px; }
+header h1 { color: var(--color-heading); font: 400 2rem/1.1 var(--font-heading); }
+header p { color: var(--color-muted); max-width: 64ch; }
+.bandana { width: 72px; aspect-ratio: 2 / 1; clip-path: polygon(0 0, 100% 0, 50% 100%); transform: rotate(-4deg); }
+section { display: grid; gap: 14px; }
+section > h2 { color: var(--color-heading); font: 400 1.375rem/1.2 var(--font-heading); }
+.opt { display: grid; gap: 8px; padding: 20px; border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-page); }
+.opt.default { border: 2px solid var(--color-primary); }
+.meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; font-size: 0.875rem; color: var(--color-muted); }
+.meta b { color: var(--color-heading); font-size: 0.9375rem; }
+.tag { padding: 2px 8px; border-radius: 999px; background: var(--color-primary); color: var(--color-on-primary); font-size: 0.75rem; font-weight: 600; }
+.why { color: var(--color-muted); font-size: 0.9375rem; max-width: 70ch; }
+.sample-h { color: var(--color-heading); font-size: clamp(1.75rem, 6vw, 2.75rem); line-height: 1.08; overflow-wrap: anywhere; }
+.sample-b { color: var(--color-text); font-size: 1.0625rem; max-width: 62ch; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; }
+.sw { display: grid; gap: 4px; font-size: 0.75rem; color: var(--color-muted); }
+.sw i { display: block; height: 48px; border-radius: calc(var(--radius) / 2); border: 1px solid rgb(0 0 0 / 0.08); }
+.sw code { font: 500 0.75rem/1.2 var(--font-body); color: var(--color-heading); }
+.demo { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.btn-quote { display: inline-flex; align-items: center; gap: 30px; min-height: 50px; padding: 5px 5px 5px 20px; border-radius: var(--radius); background: var(--color-accent); color: var(--color-on-accent); font: 600 0.9375rem/1.2 var(--font-body); text-decoration: none; }
+.btn-quote::after { content: ""; width: 39px; height: 39px; border-radius: calc(var(--radius) / 2); background: #FFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b1b1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 18px no-repeat; }
+.card { width: min(100%, 300px); padding: 7px 7px 20px; border: 1px solid var(--color-line); border-radius: calc(var(--radius) * 1.5); background: var(--color-page); }
+.card img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 90% 40%; border-radius: var(--radius); background: var(--color-line); }
+.card div { display: grid; gap: 7px; padding: 15px 9px 0; }
+.card h3 { color: var(--color-heading); font: 400 1.25rem/1.2 var(--font-heading); }
+.card p { color: var(--color-muted); }
+.panel { display: grid; gap: 12px; justify-items: start; padding: 20px; border-radius: var(--radius); }
+.panel p { font-size: 0.9375rem; }
+.notes { font-size: 0.9375rem; color: var(--color-muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Doggy Style Salon</h1>
+    <p>Brand card for the home page mockup. Defaults are H1 + B1 + C1 (outlined). Radius 16px. Logo: none, the business name is set as a wordmark in the header font. The gingham bandana on the hero photo comes from the bandana every dog wears in their photos; it takes the accent color of each palette.</p>
+    <div class="bandana" style="background-color:var(--color-accent);background-image:repeating-linear-gradient(0deg,rgb(255 255 255 / .4) 0 8px,transparent 8px 16px),repeating-linear-gradient(90deg,rgb(255 255 255 / .4) 0 8px,transparent 8px 16px)" aria-hidden="true"></div>
+  </header>
+  <section>
+    <h2>Header fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>H1: Caprasimo</b><span class="tag">Default</span></div>
+      <p class="sample-h" style="font-family:&quot;Caprasimo&quot;, &quot;Cooper Black&quot;, Georgia, serif;font-weight:400">Doggy Style Salon</p>
+      <p class="why">Plump, soft-cornered 70s serif with a homey warmth, like the lettering on a hand-painted sign outside a home business; cheeky enough for the name.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H2: Gluten</b></div>
+      <p class="sample-h" style="font-family:&quot;Gluten&quot;, &quot;Comic Sans MS&quot;, &quot;Arial Rounded MT Bold&quot;, sans-serif;font-weight:700">Doggy Style Salon</p>
+      <p class="why">Bouncy, hand-drawn rounded letters: the most playful direction, as fun as a fresh bandana.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H3: Instrument Serif</b></div>
+      <p class="sample-h" style="font-family:&quot;Instrument Serif&quot;, &quot;Times New Roman&quot;, Georgia, serif;font-weight:400">Doggy Style Salon</p>
+      <p class="why">Slim, elegant serif for a calm, spa-like take that leans on the holistic, plant-based side.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Body fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>B1: Albert Sans</b><span class="tag">Default</span></div>
+      <p class="sample-h" style="font-family:&quot;Albert Sans&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif;font-weight:600">Doggy Style Salon</p><p class="sample-b" style="font-family:&quot;Albert Sans&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif">A full-service salon in a Carrollton home, using only plant-based, non-toxic products and putting your dog’s safety and health first.</p>
+      <p class="why">Clean geometric sans with a friendly warmth; stays quiet next to a characterful heading and reads easily on a phone.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B2: Red Hat Text</b></div>
+      <p class="sample-h" style="font-family:&quot;Red Hat Text&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif;font-weight:600">Doggy Style Salon</p><p class="sample-b" style="font-family:&quot;Red Hat Text&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif">A full-service salon in a Carrollton home, using only plant-based, non-toxic products and putting your dog’s safety and health first.</p>
+      <p class="why">Open, rounded shapes built for small text; relaxed and personal, like a note from the groomer.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B3: Alegreya</b></div>
+      <p class="sample-h" style="font-family:&quot;Alegreya&quot;, Georgia, serif;font-weight:600">Doggy Style Salon</p><p class="sample-b" style="font-family:&quot;Alegreya&quot;, Georgia, serif">A full-service salon in a Carrollton home, using only plant-based, non-toxic products and putting your dog’s safety and health first.</p>
+      <p class="why">Calligraphic, organic book serif for a natural-products feel; best with Instrument Serif or Caprasimo.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Color palettes</h2>
+    <div class="opt default" style="--color-primary:#23412F;--color-on-primary:#FFFFFF;--color-accent:#F2B632;--color-on-accent:#1C2A1F;--color-heading:#1B3324;--color-text:#2F3B33;--color-muted:#56645A;--color-page:#FFFFFF;--color-tint:#EEF3EA;--color-line:#D3DECD;--color-on-hero:#FFFFFF">
+      <div class="meta"><b>C1: Herb garden</b><span class="tag">Default</span></div>
+      <div class="swatches"><div class="sw"><i style="background:#23412F"></i>primary<code>#23412F</code></div><div class="sw"><i style="background:#FFFFFF"></i>on primary<code>#FFFFFF</code></div><div class="sw"><i style="background:#F2B632"></i>accent<code>#F2B632</code></div><div class="sw"><i style="background:#1C2A1F"></i>on accent<code>#1C2A1F</code></div><div class="sw"><i style="background:#1B3324"></i>heading<code>#1B3324</code></div><div class="sw"><i style="background:#2F3B33"></i>text<code>#2F3B33</code></div><div class="sw"><i style="background:#56645A"></i>muted<code>#56645A</code></div><div class="sw"><i style="background:#FFFFFF"></i>page<code>#FFFFFF</code></div><div class="sw"><i style="background:#EEF3EA"></i>tint<code>#EEF3EA</code></div><div class="sw"><i style="background:#D3DECD"></i>line<code>#D3DECD</code></div><div class="sw"><i style="background:linear-gradient(rgb(18 38 26 / 0.62),rgb(18 38 26 / 0.62)),#9a9a9a"></i>hero overlay<code>rgb(18 38 26 / 0.62)</code></div></div>
+      <div class="demo">
+        <div class="panel" style="background:var(--color-primary);color:var(--color-on-primary)"><p>Hero panel and footer</p><a class="btn-quote" href="#">Get Free Quote</a><div class="bandana" style="background-color:var(--color-accent);background-image:repeating-linear-gradient(0deg,rgb(255 255 255 / .4) 0 8px,transparent 8px 16px),repeating-linear-gradient(90deg,rgb(255 255 255 / .4) 0 8px,transparent 8px 16px)" aria-hidden="true"></div></div>
+        <div class="card"><img src="web/g-03-tan-pomeranian-bandana.jpg" alt="A smiling Pomeranian with a plaid bandana"><div><h3>Sample card</h3><p>Card and image corners at the 16px radius.</p></div></div>
+      </div>
+      <p class="why">Basil green and marigold for the plant-based, non-toxic products; the marigold gingham bandana pops on the green panel.</p>
+    </div>
+    <div class="opt" style="--color-primary:#3A1434;--color-on-primary:#FFFFFF;--color-accent:#C8285F;--color-on-accent:#FFFFFF;--color-heading:#2E0F2A;--color-text:#3A2B37;--color-muted:#6A5666;--color-page:#FFFFFF;--color-tint:#FBEEF3;--color-line:#F0D3DF;--color-on-hero:#FFFFFF">
+      <div class="meta"><b>C2: Tie-dye</b></div>
+      <div class="swatches"><div class="sw"><i style="background:#3A1434"></i>primary<code>#3A1434</code></div><div class="sw"><i style="background:#FFFFFF"></i>on primary<code>#FFFFFF</code></div><div class="sw"><i style="background:#C8285F"></i>accent<code>#C8285F</code></div><div class="sw"><i style="background:#FFFFFF"></i>on accent<code>#FFFFFF</code></div><div class="sw"><i style="background:#2E0F2A"></i>heading<code>#2E0F2A</code></div><div class="sw"><i style="background:#3A2B37"></i>text<code>#3A2B37</code></div><div class="sw"><i style="background:#6A5666"></i>muted<code>#6A5666</code></div><div class="sw"><i style="background:#FFFFFF"></i>page<code>#FFFFFF</code></div><div class="sw"><i style="background:#FBEEF3"></i>tint<code>#FBEEF3</code></div><div class="sw"><i style="background:#F0D3DF"></i>line<code>#F0D3DF</code></div><div class="sw"><i style="background:linear-gradient(rgb(46 14 40 / 0.62),rgb(46 14 40 / 0.62)),#9a9a9a"></i>hero overlay<code>rgb(46 14 40 / 0.62)</code></div></div>
+      <div class="demo">
+        <div class="panel" style="background:var(--color-primary);color:var(--color-on-primary)"><p>Hero panel and footer</p><a class="btn-quote" href="#">Get Free Quote</a><div class="bandana" style="background-color:var(--color-accent);background-image:repeating-linear-gradient(0deg,rgb(255 255 255 / .4) 0 8px,transparent 8px 16px),repeating-linear-gradient(90deg,rgb(255 255 255 / .4) 0 8px,transparent 8px 16px)" aria-hidden="true"></div></div>
+        <div class="card"><img src="web/g-03-tan-pomeranian-bandana.jpg" alt="A smiling Pomeranian with a plaid bandana"><div><h3>Sample card</h3><p>Card and image corners at the 16px radius.</p></div></div>
+      </div>
+      <p class="why">Deep plum and hot pink from the tie-dye bandana in their Shih Tzu photo: bold and a little cheeky, like the name.</p>
+    </div>
+    <div class="opt" style="--color-primary:#1B4A5A;--color-on-primary:#FFFFFF;--color-accent:#F08A2C;--color-on-accent:#22160B;--color-heading:#143A47;--color-text:#2C3A40;--color-muted:#52646B;--color-page:#FFFFFF;--color-tint:#EAF2F5;--color-line:#CFE0E6;--color-on-hero:#FFFFFF">
+      <div class="meta"><b>C3: Plaid and tangerine</b></div>
+      <div class="swatches"><div class="sw"><i style="background:#1B4A5A"></i>primary<code>#1B4A5A</code></div><div class="sw"><i style="background:#FFFFFF"></i>on primary<code>#FFFFFF</code></div><div class="sw"><i style="background:#F08A2C"></i>accent<code>#F08A2C</code></div><div class="sw"><i style="background:#22160B"></i>on accent<code>#22160B</code></div><div class="sw"><i style="background:#143A47"></i>heading<code>#143A47</code></div><div class="sw"><i style="background:#2C3A40"></i>text<code>#2C3A40</code></div><div class="sw"><i style="background:#52646B"></i>muted<code>#52646B</code></div><div class="sw"><i style="background:#FFFFFF"></i>page<code>#FFFFFF</code></div><div class="sw"><i style="background:#EAF2F5"></i>tint<code>#EAF2F5</code></div><div class="sw"><i style="background:#CFE0E6"></i>line<code>#CFE0E6</code></div><div class="sw"><i style="background:linear-gradient(rgb(16 50 62 / 0.68),rgb(16 50 62 / 0.68)),#9a9a9a"></i>hero overlay<code>rgb(16 50 62 / 0.68)</code></div></div>
+      <div class="demo">
+        <div class="panel" style="background:var(--color-primary);color:var(--color-on-primary)"><p>Hero panel and footer</p><a class="btn-quote" href="#">Get Free Quote</a><div class="bandana" style="background-color:var(--color-accent);background-image:repeating-linear-gradient(0deg,rgb(255 255 255 / .4) 0 8px,transparent 8px 16px),repeating-linear-gradient(90deg,rgb(255 255 255 / .4) 0 8px,transparent 8px 16px)" aria-hidden="true"></div></div>
+        <div class="card"><img src="web/g-03-tan-pomeranian-bandana.jpg" alt="A smiling Pomeranian with a plaid bandana"><div><h3>Sample card</h3><p>Card and image corners at the 16px radius.</p></div></div>
+      </div>
+      <p class="why">Teal-blue from the plaid bandanas on the Yorkie and corgi, with the tangerine of the French bulldog&#x27;s bone-print bandana.</p>
+    </div>
+    <p class="notes">All three palettes pass 4.5:1 on every pair in DESIGN-RULES.md: on-primary on primary, on-accent on accent, text and muted on page and tint, and hero text on the primary panel (the hero copy sits on the panel beside the photo; the overlay alone also passes over pure white). Lowest ratios: C1 5.54, C2 5.35, C3 5.46.</p>
+  </section>
+</div>
+</body>
+</html>
