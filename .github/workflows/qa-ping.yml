@@ -1,0 +1,31 @@
+name: Ping Grok QA
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: qa-ping
+  cancel-in-progress: false
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find mockups waiting for QA
+        id: find
+        run: |
+          slugs=$(grep -l -E '^Status: BUILT$' */pack.md 2>/dev/null | cut -d/ -f1 | grep -v '^_' | paste -sd, - || true)
+          echo "slugs=$slugs" >> "$GITHUB_OUTPUT"
+          echo "Waiting for QA: ${slugs:-none}"
+      - name: Wait for GitHub Pages to publish
+        if: steps.find.outputs.slugs != ''
+        run: sleep 90
+      - name: Ping the QA webhook
+        if: steps.find.outputs.slugs != '' && env.QA_URL != ''
+        env:
+          QA_URL: ${{ secrets.GROK_QA_WEBHOOK_URL }}
+          QA_KEY: ${{ secrets.GROK_QA_WEBHOOK_KEY }}
+        run: |
+          curl -sS -o /dev/null -w "%{http_code}\n" -X POST "$QA_URL" \
+            -H "Authorization: Bearer $QA_KEY" -H "Content-Type: application/json" \
+            -d "{\"slugs\": \"${{ steps.find.outputs.slugs }}\"}"
