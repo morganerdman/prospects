@@ -1,6 +1,6 @@
 # Prospect: Canine Carrousel
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/canine-carrousel/
 
@@ -121,49 +121,71 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Colors:
-- Header font:
-- Body font:
-- Corner radius:
-- Logo:
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Young Serif 400 (single weight; h1 and headings both 400, tracking -0.01em)
+- Body font in use: Figtree 400, 500, 600
+- Colors in use: primary #134E57 (peacock teal), accent #E3A72F (brass), heading #10333A, text #2C3D40, tint #E8F1EE. Source: palette C1
+- Corner radius: 14px
+- Logo: none, use wordmark
+
+## Style options (Morgan picks one of each on the review page)
+- H1: Young Serif | A warm, old shop-sign serif that suits a long-running neighborhood salon without looking like a costume.   H2: Shrikhand | Fairground lettering straight off a carousel canopy; the boldest nod to the name.   H3: Bricolage Grotesque (600/700) | A friendly modern grotesque with a little quirk, for a fresher, less nostalgic take.
+- B1: Figtree | Clean and round-shouldered, easy to read on a phone, and calm next to a characterful heading.   B2: Literata | A bookish reading serif that matches the quiet, unhurried salon customers describe.   B3: Atkinson Hyperlegible | Built for legibility, a kind choice for long-time customers who may be reading on small screens.
+- C1 "Painted pony": primary #134E57, accent #E3A72F (on-accent #231A06), ink #10333A / text #2C3D40 / muted #4D6064, surface #FFFFFF, tint #E8F1EE, line #C9D9D5 | Peacock teal and brass, the paint and fittings of an old merry-go-round, and a match for the golden cocker in the photos.
+- C2 "Candy stripe": primary #8E1630, accent #F6C9D0 (on-accent #5A0C1F), ink #3B0D19 / text #3F2A2F / muted #6B4F56, surface #FFFFFF, tint #FCEEF0, line #EFD3D8 | Carousel-canopy cherry red with sugar pink: playful and affectionate, in step with the bows-and-princess tone of the reviews.
+- C3 "Plum and lilac": primary #4A2257, accent #CDB8F0 (on-accent #2A1236), ink #2E1538 / text #3A3040 / muted #5F5466, surface #FFFFFF, tint #F4EFFA, line #E1D6EC | A softer boutique direction: deep plum and lilac read gentle and grown-up, with no circus at all.
+- All three: on-primary and on-hero #FFFFFF; hero overlay is a light 12% tint because the hero text sits on the solid primary color beside the photo (above it on phones), never on the photo. Contrast (WCAG) minimum across required pairs: C1 5.75, C2 6.47, C3 6.30.
 
 ## Hero
-- Headline:
-- Subhead:
-- Hero image:
+- Headline: Dog grooming in Richardson, Texas
+- Subhead: Full service grooming, styling, bath and blow dry, nail trims and ear cleaning, on East Arapaho Road.
+- Hero image: web/hero-cocker-spaniel-closeup.jpg (from photos/03-cocker-spaniel-closeup.jpg, Google, 1920px). Composition: text on solid primary at left, photo filling the right half on tablet/desktop, photo above the text on phones. Hero ends in a scalloped "carousel canopy" edge in primary and accent.
 
 ## Page content
-- Service areas:
+- Service areas: Richardson, Garland, Plano, Dallas (no Yelp service area listed, so nearby cities around the address)
 - Testimonials on page (1 to 2):
+  1. "I have been using Canine Carrousel for years. Paul is absolutely amazing with my senior babies. I will never go anywhere else. His grooming is exceptional and treatment of my fur babies exceeds perfection." - olivia G. (Google)
+  2. "I just love Paul. He’s so sweet to my little Remi. She always looks fabulous and smells great. Remi loves him as well.❤️" - Melissa B. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name:
-- License line:
-- Email:
-- Thumbtack:
-- Trust stat 2:
-- Trust stat 3:
+- Legal name: MISSING (footer falls back to the display name, Canine Carrousel)
+- License line: MISSING
+- Email: MISSING
+- Thumbtack: none found
+- Trust stat 2: MISSING (Yelp rating 4.0 is under 4.5; Yelp Established in is empty)
+- Trust stat 3: MISSING
 
 Written by designer:
-- Page title:
-- Page description:
-- Services heading:
-- Service blurbs:
-- About heading:
-- About body:
-- Footer tagline:
+- Page title: Dog Grooming in Richardson, TX | Canine Carrousel
+- Page description: Canine Carrousel is a dog grooming salon at 800 E Arapaho Rd in Richardson, TX: grooming, styling, bath and blow dry, nail trims and ear cleaning.
+- Services heading: Dog grooming | in Richardson
+- Service blurbs: 1. Dog Grooming: Regular grooming visits to keep your dog's coat neat and clean. 2. Dog Full Service Grooming: A bath, haircut and the finishing details in one appointment. 3. Dog Grooming and Styling: Haircuts styled to your dog's breed or the look you prefer. 4. Dog Bathing and Blow Dry: A bath and blow dry that leaves the coat clean and fluffy.
+- About heading: A grooming salon on East Arapaho Road
+- About body: Canine Carrousel is a dog grooming salon at 800 E Arapaho Rd #109 in Richardson. Services include full service grooming, grooming and styling, bathing and blow dry, nail trimming, ear cleaning and anal gland expression. Call (972) 231-6405 to talk about your dog’s next groom.
+- Footer tagline: Dog grooming at 800 E Arapaho Rd #109 in Richardson, Texas.
 - FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities):
+  1. What services do you offer? | Dog grooming, full service grooming, grooming and styling, bathing and blow dry, nail trimming, ear cleaning and anal gland expression. (Services list, Google review tags)
+  2. Do you trim nails and clean ears? | Yes. Dog nail trimming and dog ear cleaning are both on our list of services. (Services list)
+  3. Where are you located? | 800 E Arapaho Rd #109, Richardson, TX 75081. (Google address)
+  4. MISSING (hours unknown on Google and Yelp, so no hours question)
 
 Photo picks (path + short description; a photo can be reused):
-- Services:
-- About:
-- Gallery, up to 6:
-- Hero image description:
+- Services: none (only 3 photos exist, all customer dog photos; cards are text-only with a brass top rule rather than repeating the same three photos)
+- About: none (text takes the full row)
+- Gallery, up to 6: web/gallery-cocker-spaniel-by-tree.jpg (from photos/01-cocker-spaniel-by-christmas-tree.jpg), web/gallery-black-schnauzer-on-rug.jpg (from photos/02-black-schnauzer-on-rug.jpg) | Customer photos: a golden cocker spaniel by a Christmas tree and a black schnauzer puppy on a rug
+- Hero image description: Close-up of a golden cocker spaniel resting its chin on the edge of a dog bed
 
 ## Pitch notes (not on the page)
-- What their web presence is missing:
-- Hook to open with:
+- What their web presence is missing: No website at all, and both the Google and Yelp listings are unclaimed. Neither listing has hours, a services list, or shop photos (Google has 3 customer dog photos, Yelp has 0). No Facebook page. Customers who hear about them by referral have nothing to look at beyond a 4.3 Google rating and a 4.0 Yelp rating.
+- Hook to open with: "You showed up in 4,111 Yelp searches with no website to send people to, and your customers are writing reviews about Lynn and Paul by name; let's give them a page that looks as good as the dogs do."
 - Questions to ask in person:
+  - Who owns the shop? Reviews name Lynn, Paul and Miss Terry, but no owner is confirmed (a Chamber of Commerce listing names "Jo Parr" as a contact, unverified).
+  - Spelling: the listings say "Canine Carrousel", but many customers write "Canine Carousel". Which do you want on the site, and do you want the other spelling to find you too?
+  - Are you still taking new clients only by referral? Google (1-star review) and Yelp (Debbie R.) both say so; if true, the page should say how to get on the list instead of "Get Free Quote".
+  - What are your hours? Both Google and Yelp are empty.
+  - Do you want to claim the Google and Yelp listings? (Both unclaimed.)
+  - How long have you been open? A directory says 15 years and a review mentions customers of 30+ years, but nothing is verified, so no "since" stat is on the page.
+  - Can we take a few photos of the shop and of freshly groomed dogs? Only 3 customer photos exist, so service cards are text-only for now.

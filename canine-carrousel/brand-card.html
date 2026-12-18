@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Canine Carrousel brand card</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif:wght@400&family=Shrikhand:wght@400&family=Bricolage+Grotesque:wght@600;700&family=Figtree:wght@400;500;600&family=Literata:wght@400;500;600&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+:root { --primary:#134E57; --accent:#E3A72F; --on-accent:#231A06; --heading:#10333A; --text:#2C3D40; --muted:#4D6064; --tint:#E8F1EE; --line:#C9D9D5; --radius:14px; }
+*,*::before,*::after { box-sizing:border-box; }
+body { margin:0; background:#FFFFFF; color:var(--text); font:400 1rem/1.5 "Figtree", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing:antialiased; }
+.wrap { width:min(100% - 32px, 1040px); margin-inline:auto; padding-block:40px 64px; }
+h1,h2 { margin:0; color:var(--heading); font-family:"Young Serif", Georgia, serif; font-weight:400; letter-spacing:-0.01em; }
+h1 { font-size:2.25rem; line-height:1.1; }
+h2 { font-size:1.5rem; margin:48px 0 16px; padding-top:24px; border-top:1px solid var(--line); }
+p { margin:0; }
+.lede { margin-top:8px; color:var(--muted); max-width:62ch; }
+.grid { display:grid; gap:16px; }
+.opt { display:grid; gap:10px; padding:20px; border:1px solid var(--line); border-radius:var(--radius); background:#FFF; }
+.tag { color:var(--muted); font-size:0.875rem; font-weight:600; }
+.tag b { margin-left:6px; padding:2px 8px; border-radius:999px; background:var(--tint); color:var(--heading); font-weight:600; }
+.hsample { color:var(--heading); font-size:clamp(2rem, 8vw, 3.25rem); line-height:1.05; overflow-wrap:anywhere; }
+.bsample { font-size:1.0625rem; max-width:62ch; }
+.why { color:var(--muted); font-size:0.9375rem; }
+.swatches { display:grid; grid-template-columns:repeat(auto-fill, minmax(140px, 1fr)); gap:8px; margin:0; padding:0; list-style:none; }
+.swatches li { display:grid; grid-template-columns:36px 1fr; grid-template-rows:auto auto; column-gap:10px; align-items:center; font-size:0.8125rem; }
+.chip { grid-row:span 2; width:36px; height:36px; border-radius:calc(var(--radius) / 2); border:1px solid rgb(0 0 0 / 0.12); }
+.swatches code, .mini code { font-size:0.8125rem; }
+.mini { color:var(--muted); font-size:0.8125rem; }
+.demo { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding:16px; border-radius:var(--radius); font-family:"Young Serif", Georgia, serif; font-size:1.25rem; }
+.btnq { display:inline-flex; align-items:center; gap:30px; min-height:50px; padding:5px 5px 5px 20px; border-radius:var(--radius); font:600 0.9375rem/1.2 "Figtree", "Helvetica Neue", Arial, sans-serif; }
+.btnq i { width:39px; height:39px; border-radius:calc(var(--radius) / 2); background:#FFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b1b1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 18px no-repeat; }
+.samples { display:flex; flex-wrap:wrap; gap:24px; align-items:flex-start; padding:24px; border-radius:var(--radius); background:var(--tint); }
+.card { width:min(100%, 300px); padding:30px 20px; border-top:4px solid var(--accent); border-radius:var(--radius); background:#FFF; }
+.card h3 { margin:0 0 10px; color:var(--heading); font:400 1.25rem/1.2 "Young Serif", Georgia, serif; }
+.card p { color:var(--muted); }
+.canopy { height:16px; margin-top:16px; background: radial-gradient(circle at 16px 0, var(--primary) 15px, transparent 15.5px) 0 0 / 64px 16px repeat-x, radial-gradient(circle at 16px 0, var(--accent) 15px, transparent 15.5px) 32px 0 / 64px 16px repeat-x; }
+@media (min-width: 810px) { .grid.three { grid-template-columns:repeat(3, minmax(0, 1fr)); } h1 { font-size:3rem; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Canine Carrousel brand card</h1>
+  <p class="lede">Style options for the Richardson dog grooming salon. The live mockup is built with H1 + B1 + C1. Corner radius 14px. No logo on file, so the header uses a wordmark in the header font.</p>
+
+  <h2>Header fonts</h2>
+  <div class="grid"><article class="opt"><p class="tag">H1 &middot; Young Serif <b>default</b></p>
+<p class="hsample" style="font-family:&quot;Young Serif&quot;, Georgia, serif;font-weight:400;letter-spacing:-0.01em">Canine Carrousel</p>
+<p class="why">A warm, old shop-sign serif that suits a long-running neighborhood salon without looking like a costume.</p></article><article class="opt"><p class="tag">H2 &middot; Shrikhand</p>
+<p class="hsample" style="font-family:&quot;Shrikhand&quot;, Georgia, serif;font-weight:400;letter-spacing:0em">Canine Carrousel</p>
+<p class="why">Fairground lettering straight off a carousel canopy; the boldest nod to the name.</p></article><article class="opt"><p class="tag">H3 &middot; Bricolage Grotesque</p>
+<p class="hsample" style="font-family:&quot;Bricolage Grotesque&quot;, &quot;Arial Narrow&quot;, sans-serif;font-weight:700;letter-spacing:-0.03em">Canine Carrousel</p>
+<p class="why">A friendly modern grotesque with a little quirk, for a fresher, less nostalgic take.</p></article></div>
+
+  <h2>Body fonts</h2>
+  <div class="grid three"><article class="opt"><p class="tag">B1 &middot; Figtree <b>default</b></p>
+<p class="bsample" style="font-family:&quot;Figtree&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif">Canine Carrousel is a dog grooming salon at 800 E Arapaho Rd #109 in Richardson. Full service grooming, styling, bath and blow dry, nail trims and ear cleaning.</p>
+<p class="why">Clean and round-shouldered, easy to read on a phone, and calm next to a characterful heading.</p></article><article class="opt"><p class="tag">B2 &middot; Literata</p>
+<p class="bsample" style="font-family:&quot;Literata&quot;, Georgia, serif">Canine Carrousel is a dog grooming salon at 800 E Arapaho Rd #109 in Richardson. Full service grooming, styling, bath and blow dry, nail trims and ear cleaning.</p>
+<p class="why">A bookish reading serif that matches the quiet, unhurried salon customers describe.</p></article><article class="opt"><p class="tag">B3 &middot; Atkinson Hyperlegible</p>
+<p class="bsample" style="font-family:&quot;Atkinson Hyperlegible&quot;, Arial, sans-serif">Canine Carrousel is a dog grooming salon at 800 E Arapaho Rd #109 in Richardson. Full service grooming, styling, bath and blow dry, nail trims and ear cleaning.</p>
+<p class="why">Built for legibility, a kind choice for long-time customers who may be reading on small screens.</p></article></div>
+
+  <h2>Color palettes</h2>
+  <div class="grid"><article class="opt"><p class="tag">C1 &middot; Painted pony <b>default</b></p>
+<ul class="swatches"><li><span class="chip" style="background:#134E57"></span><b>Primary</b><code>#134E57</code></li><li><span class="chip" style="background:#FFFFFF"></span><b>On primary</b><code>#FFFFFF</code></li><li><span class="chip" style="background:#E3A72F"></span><b>Accent</b><code>#E3A72F</code></li><li><span class="chip" style="background:#231A06"></span><b>On accent</b><code>#231A06</code></li><li><span class="chip" style="background:#10333A"></span><b>Heading</b><code>#10333A</code></li><li><span class="chip" style="background:#2C3D40"></span><b>Text</b><code>#2C3D40</code></li><li><span class="chip" style="background:#4D6064"></span><b>Muted</b><code>#4D6064</code></li><li><span class="chip" style="background:#FFFFFF"></span><b>Page</b><code>#FFFFFF</code></li><li><span class="chip" style="background:#E8F1EE"></span><b>Tint</b><code>#E8F1EE</code></li><li><span class="chip" style="background:#C9D9D5"></span><b>Line</b><code>#C9D9D5</code></li><li><span class="chip" style="background:#FFFFFF"></span><b>On hero</b><code>#FFFFFF</code></li></ul><p class="mini">Hero overlay: <code>rgb(8 30 34 / 0.12)</code> (photo sits beside the hero text, never behind it)</p>
+<div class="demo" style="background:#134E57;color:#FFFFFF"><span>Canine Carrousel</span><span class="btnq" style="background:#E3A72F;color:#231A06">Get Free Quote<i></i></span></div>
+<p class="why">Peacock teal and brass, the paint and fittings of an old merry-go-round, and a match for the golden cocker in the photos.</p></article><article class="opt"><p class="tag">C2 &middot; Candy stripe</p>
+<ul class="swatches"><li><span class="chip" style="background:#8E1630"></span><b>Primary</b><code>#8E1630</code></li><li><span class="chip" style="background:#FFFFFF"></span><b>On primary</b><code>#FFFFFF</code></li><li><span class="chip" style="background:#F6C9D0"></span><b>Accent</b><code>#F6C9D0</code></li><li><span class="chip" style="background:#5A0C1F"></span><b>On accent</b><code>#5A0C1F</code></li><li><span class="chip" style="background:#3B0D19"></span><b>Heading</b><code>#3B0D19</code></li><li><span class="chip" style="background:#3F2A2F"></span><b>Text</b><code>#3F2A2F</code></li><li><span class="chip" style="background:#6B4F56"></span><b>Muted</b><code>#6B4F56</code></li><li><span class="chip" style="background:#FFFFFF"></span><b>Page</b><code>#FFFFFF</code></li><li><span class="chip" style="background:#FCEEF0"></span><b>Tint</b><code>#FCEEF0</code></li><li><span class="chip" style="background:#EFD3D8"></span><b>Line</b><code>#EFD3D8</code></li><li><span class="chip" style="background:#FFFFFF"></span><b>On hero</b><code>#FFFFFF</code></li></ul><p class="mini">Hero overlay: <code>rgb(40 6 14 / 0.12)</code> (photo sits beside the hero text, never behind it)</p>
+<div class="demo" style="background:#8E1630;color:#FFFFFF"><span>Canine Carrousel</span><span class="btnq" style="background:#F6C9D0;color:#5A0C1F">Get Free Quote<i></i></span></div>
+<p class="why">Carousel-canopy cherry red with sugar pink: playful and affectionate, in step with the bows-and-princess tone of the reviews.</p></article><article class="opt"><p class="tag">C3 &middot; Plum and lilac</p>
+<ul class="swatches"><li><span class="chip" style="background:#4A2257"></span><b>Primary</b><code>#4A2257</code></li><li><span class="chip" style="background:#FFFFFF"></span><b>On primary</b><code>#FFFFFF</code></li><li><span class="chip" style="background:#CDB8F0"></span><b>Accent</b><code>#CDB8F0</code></li><li><span class="chip" style="background:#2A1236"></span><b>On accent</b><code>#2A1236</code></li><li><span class="chip" style="background:#2E1538"></span><b>Heading</b><code>#2E1538</code></li><li><span class="chip" style="background:#3A3040"></span><b>Text</b><code>#3A3040</code></li><li><span class="chip" style="background:#5F5466"></span><b>Muted</b><code>#5F5466</code></li><li><span class="chip" style="background:#FFFFFF"></span><b>Page</b><code>#FFFFFF</code></li><li><span class="chip" style="background:#F4EFFA"></span><b>Tint</b><code>#F4EFFA</code></li><li><span class="chip" style="background:#E1D6EC"></span><b>Line</b><code>#E1D6EC</code></li><li><span class="chip" style="background:#FFFFFF"></span><b>On hero</b><code>#FFFFFF</code></li></ul><p class="mini">Hero overlay: <code>rgb(30 10 36 / 0.12)</code> (photo sits beside the hero text, never behind it)</p>
+<div class="demo" style="background:#4A2257;color:#FFFFFF"><span>Canine Carrousel</span><span class="btnq" style="background:#CDB8F0;color:#2A1236">Get Free Quote<i></i></span></div>
+<p class="why">A softer boutique direction: deep plum and lilac read gentle and grown-up, with no circus at all.</p></article></div>
+
+  <h2>Button and card at 14px radius</h2>
+  <div class="samples">
+    <span class="btnq" style="background:var(--accent);color:var(--on-accent)">Get Free Quote<i></i></span>
+    <article class="card"><h3>Dog Bathing and Blow Dry</h3><p>A bath and blow dry that leaves the coat clean and fluffy.</p></article>
+  </div>
+  <p class="why" style="margin-top:12px">Accent detail: the hero ends in a scalloped canopy edge, like the valance on a carousel roof, alternating primary and accent.</p>
+  <div class="canopy" role="img" aria-label="Canopy edge sample"></div>
+</main>
+</body>
+</html>
