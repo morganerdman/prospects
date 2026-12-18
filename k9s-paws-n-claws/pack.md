@@ -1,6 +1,6 @@
 # Prospect: K9's Paws 'n Claws
 
-Status: QA IN PROGRESS
+Status: READY FOR REVIEW
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/k9s-paws-n-claws/
 

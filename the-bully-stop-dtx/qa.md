@@ -1,0 +1,13 @@
+PASS
+
+No problems found.
+
+Checked (live page https://morganerdman.github.io/prospects/the-bully-stop-dtx/, no URL params; HTTP 200, identical to repo index.html):
+- Google facts match the live Google profile (headless browser + Apify Google Maps data): name "The Bully Stop DTX", category Pet store, phone (469) 845-5775, address 11441 I-35 Service Rd, Dallas, TX 75229, rating 4.4 from 7 reviews, hours Mon 10 AM-6 PM, Tue-Wed 9 AM-6:30 PM, Thu-Sat 9 AM-6 PM, Sun 11 AM-5:30 PM; owner description "Small pet store, we are here to help you with all your pet needs."; wheelchair accessible entrance and parking lot; review tags raw pet food, dog food, helpful staff. Hero stat shows "4.4 from 7 Google reviews" only. Footer hours and FAQ answers match.
+- Testimonials: "The Bully Stop is my One Stop Shop for all my Pets Raw Food Needs, 5 + Customer Service." - Anthony M. matches the live Google review by Anthony Montiel Lopez (5 stars) word for word. "From the moment I walked in, the staff was friendly and helpful!" - Estephany H. matches the live Google review by Estephany Hernandez (5 stars) word for word. Checked against all 7 Google reviews.
+- Facebook (facebook.com/TheBullyStopLLC) About page loaded live: "The Bully Stop, LLC", Pet Service, 11441 n Stemmons Fwy, Dallas, TX 75229, phone (817) 386-9731, service area Fort Worth. Same shared brand page as in pack.md. The Fort Worth phone, "Northside of Fort Worth" description, Suite 119 and old Facebook hours are not on the page; the page uses Google's phone, address and hours. The copyright line "The Bully Stop, LLC" matches pack.md.
+- Yelp: pack says no Yelp listing found; no Yelp link or content on the page.
+- Services: Raw Pet Food, Dog Food, Self-Wash Dog Wash, Pet Treats, as in pack.md.
+- No invented years, stats, awards or license claims. No {{tokens}}, MISSING, or placeholder text visible. Empty logo, email and Yelp icon are hidden cleanly. fb-cover.jpg (Fort Worth) is not used.
+- All 12 web images return 200, are real JPEGs and match the repo files. One image (dallas-storefront-suite-119.jpg) returned a 503 once during rendering; it returned 200 on every retry and loads in the About section on desktop and mobile. The map embed loads and shows I-35E with the pin for The Bully Stop DTX. Hero (1920x1354 four bullies outside the Dallas shop) is sharp and not stretched; on desktop it is a wide band that crops top and bottom as the pack's poster layout intends, with all four dogs visible; on mobile all four dogs and the sign show. Wordmark is undistorted.
+- At 390px: scrollWidth 390 (no horizontal overflow), text readable, mobile call bar "Call (469) 845-5775" fixed at the bottom. All tel: links are tel:+14698455775.
