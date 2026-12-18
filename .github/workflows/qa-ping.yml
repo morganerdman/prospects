@@ -14,10 +14,21 @@ jobs:
       QA_KEY: ${{ secrets.GROK_QA_WEBHOOK_KEY }}
     steps:
       - uses: actions/checkout@v4
-      - name: Find mockups waiting for QA
+        with:
+          fetch-depth: 0
+      - name: Find mockups this push marked BUILT
         id: find
         run: |
-          slugs=$(grep -l -E '^Status: BUILT$' */pack.md 2>/dev/null | cut -d/ -f1 | grep -v '^_' | paste -sd, - || true)
+          before="${{ github.event.before }}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ -z "$before" ] || [ "$before" = "0000000000000000000000000000000000000000" ]; then
+            # Manual run: ping for everything currently BUILT
+            slugs=$(grep -l -E '^Status: BUILT$' */pack.md 2>/dev/null | cut -d/ -f1 | grep -v '^_' | paste -sd, - || true)
+          else
+            # Push: only businesses whose pack changed to BUILT in this push
+            slugs=$(git diff --name-only "$before" "${{ github.sha }}" -- '*/pack.md' | while read f; do
+              [ -f "$f" ] && grep -q -E '^Status: BUILT$' "$f" && git diff "$before" "${{ github.sha }}" -- "$f" | grep -q -E '^\+Status: BUILT$' && dirname "$f"
+            done | grep -v '^_' | paste -sd, - || true)
+          fi
           echo "slugs=$slugs" >> "$GITHUB_OUTPUT"
           echo "Waiting for QA: ${slugs:-none}"
       - name: Wait for GitHub Pages to publish
