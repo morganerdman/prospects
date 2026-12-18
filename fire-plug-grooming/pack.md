@@ -1,6 +1,6 @@
 # Prospect: Fire Plug Grooming
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/fire-plug-grooming/
 
