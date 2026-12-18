@@ -1,6 +1,6 @@
 # Prospect: David's Pet Grooming
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/davids-pet-grooming/
 
@@ -177,49 +177,64 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Colors:
-- Header font:
-- Body font:
-- Corner radius:
-- Logo:
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Lilita One 400 (single weight; h1 and headings both 400, tracking 0.005em)
+- Body font in use: Onest 400, 500, 600
+- Colors in use: primary #22395E (smock slate blue), accent #D2DB3C (grooming-room chartreuse, text on it #1F2410), heading #1A2C49, text #2E3746, muted #56617A, page #FFFFFF, tint #F2F5E1, line #DCE2C4. Source: palette C1
+- Corner radius: 10px (cards 15px)
+- Logo: none in manual/, use wordmark in the header font (fb-logo-source.jpg is a photo of David with a dog, not a logo; not used)
+- Hero treatment: text on solid primary, photo beside it from 810px (right 44%, full height) and above it on phones; a 10px accent band where photo meets panel. Hero text never sits on the photo, so the overlay is a light 12% tint.
+
+## Style options (Morgan picks one of each on the review page)
+- H1: Lilita One 400 | Chunky, rounded cut-out letters like the bright name lettered on their shop window; friendly and loud enough to read across a parking lot.   H2: Bree Serif 400 | A soft, upright slab serif with a hand-lettered warmth: the steady, been-here-for-years family shop.   H3: Gabarito 700/800 | A sturdy modern geometric sans for a cleaner, more current salon look.
+- B1: Onest 400/500/600 | Clear, open and slightly warm; quiet next to a chunky header and easy to read on a phone.   B2: Lexend 400/500/600 | Built for reading ease, with wide, open letters; easy reading for customers of every age.   B3: Petrona 400/500/600 | A warm text serif for a homier, more personal page; pairs best with Bree Serif.
+- C1 "Grooming room": primary #22395E, on-primary #FFFFFF, accent #D2DB3C, on-accent #1F2410, heading #1A2C49, text #2E3746, muted #56617A, page #FFFFFF, tint #F2F5E1, line #DCE2C4, on-hero #FFFFFF, overlay rgb(18 30 50 / 0.12) | Slate blue from David's grooming smock and chartreuse from the walls of the grooming room, as seen in their own photos.
+- C2 "Storefront": primary #3A2E26, on-primary #FFFFFF, accent #EE7B30, on-accent #241105, heading #2A211B, text #3A332E, muted #655C55, page #FFFFFF, tint #EFEDEA, line #DAD5CF, on-hero #FFFFFF, overlay rgb(40 30 24 / 0.12) | The dark bronze window frames of their storefront with the orange paw print painted next to the name on the glass.
+- C3 "Purple bandana": primary #4A2A6B, on-primary #FFFFFF, accent #9AD368, on-accent #1A2B0E, heading #32194D, text #3A3145, muted #645A70, page #FFFFFF, tint #F4F0F8, line #E0D7EA, on-hero #FFFFFF, overlay rgb(40 20 60 / 0.12) | The purple bandanas and green-and-purple bows that show up again and again on their finished dogs.
+- Contrast (WCAG, pairs from DESIGN-RULES.md; hero text is measured on solid primary because it never sits on the photo): C1 min 5.59 (muted/tint), on-primary 11.57, on-accent 10.57; C2 min 5.59 (muted/tint), on-primary 13.14, on-accent 6.49; C3 min 5.76 (muted/tint), on-primary 11.45, on-accent 8.52.
+- All six fonts verified on npm as @fontsource packages. Defaults H1 Lilita One and B1 Onest are not used by any other business.
 
 ## Hero
-- Headline:
-- Subhead:
-- Hero image:
+- Headline: Family-run dog and cat grooming in Lewisville
+- Subhead: Every groom comes with a bath, nail trim, ear cleaning, haircut, and a bow or bandana to go home in. Open Tuesday to Saturday from 7 AM.
+- Hero image: web/hero.jpg (from photos/01-white-doodle-fresh-groom.jpg, Google, 2000px source, saved at 1200px wide because it fills under half the screen)
 
 ## Page content
-- Service areas:
-- Testimonials on page (1 to 2):
+- Service areas: Lewisville, Flower Mound, Highland Village, Carrollton (Yelp service area MISSING, so nearby cities around the address)
+- Testimonials on page (1 to 2): "I’ve been bringing my standard poodle here for almost five years, [...] I truly can’t recommend them enough" - Victoria M. (Google, quoted in full on the page); "Been using this groomer since they took over the previous groomer. [...] Turn around times are very fast." - Keith J. (Google, quoted in full on the page)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name:
-- License line:
-- Email:
-- Thumbtack:
-- Trust stat 2:
-- Trust stat 3:
+- Legal name: David's Pet Grooming
+- License line: MISSING
+- Email: MISSING (Davidspetgrooming@yahoo.com appears only on the outdated Wix site, not on Google, Facebook or Yelp)
+- Thumbtack: none found
+- Trust stat 2: MISSING (Yelp rating 4.3 is under 4.5; Yelp Established in is MISSING)
+- Trust stat 3: MISSING
 
 Written by designer:
-- Page title:
-- Page description:
-- Services heading:
-- Service blurbs:
-- About heading:
-- About body:
-- Footer tagline:
+- Page title: Dog & Cat Grooming in Lewisville, TX | David's Pet Grooming
+- Page description: Family-owned dog and cat grooming on N Valley Pkwy in Lewisville, TX. Every groom includes a bath, nail trim, ears and haircut.
+- Services heading: Grooming for | dogs and cats
+- Service blurbs: 1. Nail Trim: Part of every full groom, and done with patience for nervous dogs. 2. Dog Wash: A full bath, clean ears and a spritz of perfume before pickup. 3. Trims: Haircuts for doodles, poodles, Yorkies and more, cut the way you ask. 4. German Shepherd Grooming: Big dogs welcome, from 90-pound German Shepherds to Huskies. (Services from Google review tags in pack order; blurbs from Yelp Specialties and Google reviews.)
+- About heading: Family-owned by David and Tonya
+- About body: David started grooming at Pet Supplies Plus, then moved to the shop that is now David's Pet Grooming. He and his wife Tonya bought it, and it has been family-owned ever since. We groom dogs and cats, and every groom includes a bath, nail trim, anal gland expression, ear cleaning, a haircut, and a bow or bandana with perfume. (Yelp owner bio + Yelp Specialties. The bio's "15 years", "5 years" and the April 2015 purchase date are left off per Research notes; the former name Doggy Style Grooming is left off too.)
+- Footer tagline: Family-owned dog and cat grooming on N Valley Pkwy in Lewisville, TX.
 - FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities):
+  1. What are your hours? | Tuesday through Saturday, 7 AM to 4 PM. We are closed Sunday and Monday. (Google hours)
+  2. What comes with a groom? | Every groom includes a bath, nail trim, anal gland expression, ear cleaning, a haircut, and a bow or bandana with perfume. (Yelp Specialties)
+  3. Do you groom cats? | Yes. We groom both dogs and cats. (Yelp Specialties)
+  4. Where are you located? | 401 N Valley Pkwy #330, Lewisville, TX 75067. (Google address)
 
 Photo picks (path + short description; a photo can be reused):
-- Services:
-- About:
-- Gallery, up to 6:
-- Hero image description:
+- Services: 1. web/service-nail-trim.jpg (fb-photos/14) | David trimming a white dog at the grooming table 2. web/service-dog-wash.jpg (fb-photos/06) | Fluffy white dog, washed and dried, in a purple shirt 3. web/service-trims.jpg (yelp-photos/07) | White doodle with a fresh trim standing in the grass 4. web/service-large-dogs.jpg (fb-photos/03) | David grooming a large dog on the table
+- About: web/about.jpg (fb-photos/15) | David scissoring a white dog at the grooming table
+- Gallery, up to 6: web/gallery-1.jpg (photos/02), web/gallery-2.jpg (yelp-photos/12), web/gallery-3.jpg (fb-photos/07), web/gallery-4.jpg (yelp-photos/24), web/gallery-5.jpg (fb-photos/01), web/gallery-6.jpg (yelp-photos/29) | Dogs freshly groomed at David's Pet Grooming in Lewisville
+- Hero image description: White doodle lying on the carpet, smiling after a fresh groom
 
 ## Pitch notes (not on the page)
-- What their web presence is missing:
-- Hook to open with:
-- Questions to ask in person:
+- What their web presence is missing: Google lists no website at all. The only site is a free Wix subdomain (davidspetgrooming.wixsite.com/davidspetgrooming) with the Wix ad banner, a footer that still reads "© 2023 by Dog Day Care" from the template, an empty Monthly Specials page, a mobile menu that drops the Grooming page, no meta description, and hours (Mon-Sat 7am-5:30pm) that contradict Google and Yelp. The root wixsite URL 404s, and the davidspetgrooming.com address on Facebook doesn't load. No online booking: booking is by phone or text, and a Google reviewer wrote "Really wish they had online booking tho!" They showed up in 2,277 Yelp searches with no real website to send people to.
+- Hook to open with: "You've got 281 Google reviews at 4.7 stars, and people drive across DFW to see David, but Google has no website to send them to. Here's what yours could look like."
+- Questions to ask in person: Should Saturday close at 4 PM (Google) or 3 PM (Yelp)? The old website's Mon-Sat 7-5:30 hours should come down too. Is 972-358-5690 still the number to text for appointments, and is Davidspetgrooming@yahoo.com still checked (both only on the Wix site)? Does davidspetgrooming.com still belong to you? OK to mention the April 2015 purchase, how long David has been grooming, and the former Doggy Style Grooming name on the site (Yelp bio looks dated)? Are free Thursday nail trims (on the old site) still offered? Any prices to show? Do you want a German Shepherd or large-dog photo for that service card (none in the public photos)? Would you like a Spanish version, since reviewers mention you're bilingual?
