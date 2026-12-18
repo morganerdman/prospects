@@ -61,5 +61,6 @@ One row per business: name, city, live mockup link (`https://morganerdman.github
 
 ## Never
 - Touch `_template/` unless Morgan asks.
+- Touch `_queue/`. That's Grok's research list.
 - Delete anything in `manual/`, `photos/`, `fb-photos/`, `yelp-photos/`.
 - Remove the `noindex` tag.
