@@ -1,6 +1,6 @@
 # Prospect: Fire Plug Grooming
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/fire-plug-grooming/
 
@@ -140,49 +140,73 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Colors:
-- Header font:
-- Body font:
-- Corner radius:
-- Logo:
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Zilla Slab 700 (headline), 600 (other headings)
+- Body font in use: Figtree 400, 500, 600
+- Colors in use: primary #A51C24, accent #FFC9D6 (on-accent #5C0B14), heading #2B1416, text #3D2C2E, page #FFFFFF, tint #FBF0F1. Source: palette C1
+- Corner radius: 12px (hero photo uses an arched top over the same 12px bottom corners)
+- Logo: none, use wordmark
+
+## Style options (Morgan picks one of each on the review page)
+- H1: Zilla Slab 600/700 | Sturdy slab serif with the feel of hand-lettered fire-station and storefront signs; friendly but solid for a long-running neighborhood shop.   H2: Fredoka 500/600 | Soft, rounded letters as fluffy as a fresh blow dry; the most playful option.   H3: DM Serif Display 400 | Elegant high-contrast serif for a boutique-salon feel, matching the bows, bowties and bandanas in their photos.
+- B1: Figtree 400/500/600 | Clean, warm geometric sans that stays very readable on phones and pairs with any of the three headers.   B2: Karla 400/500/600 | Slightly quirky grotesque with a hand-made warmth that suits a small owner-run shop.   B3: Literata 400/500/600 | A readable book serif for a calmer, more traditional page; easy on older eyes.
+- C1 Hydrant red & bow pink: primary #A51C24, on-primary #FFFFFF, accent #FFC9D6, on-accent #5C0B14, heading #2B1416, text #3D2C2E, muted #6A5658, page #FFFFFF, tint #FBF0F1, line #EBD9DB, on-hero #FFFFFF, overlay rgb(64 8 12 / 0.62) | Fire-hydrant red for the name, with the hot-pink bows this salon puts on so many dogs softened into a button pink.
+- C2 Fire station navy & hydrant yellow: primary #1F3252, on-primary #FFFFFF, accent #F5C242, on-accent #1C1A14, heading #16233A, text #303846, muted #596273, page #FFFFFF, tint #EFF3F8, line #D6DEE8, on-hero #FFFFFF, overlay rgb(18 30 52 / 0.62) | Fire-station navy with hydrant yellow: the name's other half, calmer and more classic, with a strong yellow call to action.
+- C3 Doodle caramel & sky: primary #7A4219, on-primary #FFFFFF, accent #A9D8F2, on-accent #0F2F45, heading #2E1D10, text #43352A, muted #6B5A4C, page #FFFFFF, tint #EDF5FA, line #D5E3EC, on-hero #FFFFFF, overlay rgb(60 32 12 / 0.68) | Caramel from the doodle and spaniel coats in their photos with a soft sky blue: warm, homey and not tied to the hydrant theme.
+- Contrast (WCAG, all pairs from DESIGN-RULES.md plus on-hero over the overlay on white): C1 min 5.04, C2 min 4.72, C3 min 5.36. The hero text sits on solid primary (photo beside it), where on-hero/primary is C1 7.52, C2 12.83, C3 8.01.
 
 ## Hero
-- Headline:
-- Subhead:
-- Hero image:
+- Headline: Dog Grooming in Dallas at Coit & Belt Line
+- Subhead: Full service grooming, baths with blow dry, and nail trims in the Spring Creek Shopping Center. Open Tuesday through Saturday.
+- Hero image: web/hero.jpg (from photos/07-cocker-spaniel-pink-bows.jpg, Google, 1440px source). Shown beside the copy in an arched frame (below the copy on phones).
 
 ## Page content
-- Service areas:
+- Service areas: Dallas, Richardson, Addison, Plano (Yelp lists no service area; nearby cities around 7989 Belt Line Rd, 75248)
 - Testimonials on page (1 to 2):
+  1. "I’ve been using Fire Plug for over 20 years and wouldn’t go anywhere else. Paula and her team are absolutely great. I have miniature poodle whose hair gets matted when it gets longer and we have periods of raining weather. I go to Paula and her team at Fire Plug to help clean my little Samantha up." - Terry D. (Google)
+  2. "We love fire plug! Paula and her team are always so attentive and professional.  We’re incredibly picky with how our Cavalier King Charles is groomed and they always do an excellent job!" - Lauren S. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name:
-- License line:
-- Email:
-- Thumbtack:
-- Trust stat 2:
-- Trust stat 3:
+- Legal name: Fire Plug Grooming
+- License line: MISSING
+- Email: MISSING
+- Thumbtack: none found
+- Trust stat 2: 4.5 | from 56 Yelp reviews
+- Trust stat 3: MISSING
 
 Written by designer:
-- Page title:
-- Page description:
-- Services heading:
-- Service blurbs:
-- About heading:
-- About body:
-- Footer tagline:
+- Page title: Dog Grooming in Dallas, TX | Fire Plug Grooming
+- Page description: Dog grooming, baths and nail trims at 7989 Belt Line Rd #144 in Dallas. Open Tuesday to Saturday. Call (972) 233-2336.
+- Services heading: Grooming, Baths | & Nail Trims
+- Service blurbs: 1. Dog Full Service Grooming: A complete groom for your dog, from the bath to the haircut. 2. Dog Bathing and Blow Dry: A bath and blow dry that leaves your dog clean and fluffy. 3. Dog Nail Trimming: Nail trims to keep your dog’s paws tidy and comfortable. 4. MISSING (only 3 services in Part 1)
+- About heading: A Grooming Salon at Coit & Belt Line
+- About body: Fire Plug Grooming is a dog grooming salon in the Spring Creek Shopping Center at Coit Road and Belt Line Road in Dallas. We offer full service grooming, baths with blow dry, and nail trims, Tuesday through Saturday.
+- Footer tagline: Dog grooming at Coit & Belt Line in Dallas, Tuesday through Saturday.
 - FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities):
+  1. What are your hours? | Tuesday to Friday, 7:30 AM to 5:30 PM, and Saturday, 8 AM to 3 PM. We are closed Sunday and Monday. (Google hours)
+  2. What services do you offer? | Dog full service grooming, dog bathing and blow dry, and dog nail trimming. (Services list, Google review tags)
+  3. Where are you located? | 7989 Belt Line Rd #144, Dallas, TX 75248, in the Spring Creek Shopping Center at Coit and Belt Line. (Google address + business card photo on Google)
+  4. MISSING (payment policy, booking and pricing are not verified)
 
 Photo picks (path + short description; a photo can be reused):
-- Services:
-- About:
-- Gallery, up to 6:
-- Hero image description:
+- Services: 1. web/service-1.jpg (photos/04-schnauzer-pink-bandana.jpg) | Groomed schnauzer wearing a pink bandana 2. web/service-2.jpg (yelp-photos/07-white-maltese-pink-bows.jpg) | Fluffy white dog with pink bows sitting in a car seat 3. web/service-3.jpg (yelp-photos/03-goldendoodle-gray-bandana.jpg) | Goldendoodle in a patterned bandana resting on a wood floor 4. none
+- About: web/about.jpg (photos/08-grooming-table-black-dogs.jpg) | Freshly groomed black dog in a bone-print bandana on the grooming table inside the salon
+- Gallery, up to 6: web/gallery-1.jpg (photos/01-white-bichon-blue-bowtie.jpg), web/gallery-2.jpg (photos/06-yorkie-pink-bow.jpg), web/gallery-3.jpg (photos/05-two-black-dogs-bandanas.jpg), web/gallery-4.jpg (photos/02-small-white-dog-shirt-tie.jpg), web/gallery-5.jpg (yelp-photos/02-brown-doodle-red-bandana.jpg), web/gallery-6.jpg (yelp-photos/10-shih-tzu-pink-bow.jpg) | A dog after a groom at Fire Plug Grooming
+- Hero image description: Groomed cocker spaniel wearing pink pom-pom bows, standing on grass
 
 ## Pitch notes (not on the page)
-- What their web presence is missing:
-- Hook to open with:
+- What their web presence is missing: No website at all and no Facebook page. The Yelp listing is unclaimed. Google has no Services list, so customers only see services through review tags. MapQuest shows a "Website" link to northdallasdogrescue.org, which looks like a data mix-up, so some people searching for them land on a rescue group's site. Their photos (the pink pom-pom bows, bandanas and bowties) are great and nobody sees them outside Google and Yelp.
+- Hook to open with: "Paula, you showed up in 3,746 Yelp searches with no website to send people to, and MapQuest is sending your 'Website' clicks to a dog rescue's site."
 - Questions to ask in person:
+  - Owner names: reviews call the owner Paula and the business card on Google reads "Paula and Steven Ward". Confirm before putting a name on the page.
+  - Exact business name: Google and Yelp say "Fire Plug Grooming", the business card says "Fire Plug Grooming Salon", and many reviewers write "Fireplug". Which do they want?
+  - Address: Google lists "7989 Belt Line Rd #144", Yelp lists "144 Spring Creek Vlg". Same spot; which should customers see?
+  - MapQuest website link points to northdallasdogrescue.org. Is that connected to them, or an error to fix?
+  - Payment: reviews say cash or check only. Is that still true, and do they want it stated on the site?
+  - Booking: phone only? Reviews mention leaving a message and waiting for a call back; would a request form or online booking help?
+  - Do they groom cats or offer anything beyond grooming, baths and nail trims (Yelp related searches include cat grooming and flea baths)? Any prices to list?
+  - Want help claiming the Yelp listing and filling in the Google Services list?
+  - Reputation: Google is 4.2 (with 19 one-star reviews) while Yelp is 4.5; a site with real reviews and photos helps balance that.

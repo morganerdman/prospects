@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | Fire Plug Grooming</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Fredoka:wght@500;600&family=DM+Serif+Display&family=Figtree:wght@400;500;600&family=Karla:wght@400;500;600&family=Literata:wght@400;500;600&display=swap">
+<style>
+:root { --fh: "Zilla Slab", Rockwell, Georgia, serif; --fb: "Figtree", "Helvetica Neue", Arial, sans-serif; --radius: 12px;
+  --primary: #A51C24; --accent: #FFC9D6; --on-accent: #5C0B14;
+  --heading: #2B1416; --text: #3D2C2E; --muted: #6A5658; --tint: #FBF0F1; --line: #EBD9DB; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: #FFFFFF; color: var(--text); font: 400 1rem/1.55 var(--fb); }
+main { width: min(100% - 32px, 1000px); margin: 0 auto; padding: 40px 0 80px; }
+h1, h2 { margin: 0; color: var(--heading); font-family: var(--fh); font-weight: 700; letter-spacing: -0.01em; line-height: 1.1; }
+h1 { font-size: clamp(1.75rem, 5vw, 2.5rem); color: var(--primary); }
+h2 { margin: 48px 0 16px; font-size: 1.5rem; }
+p { margin: 0; }
+.lede { margin-top: 8px; color: var(--muted); }
+.grid { display: grid; gap: 16px; }
+@media (min-width: 810px) { .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.opt { display: grid; gap: 12px; align-content: start; padding: 20px; border: 1px solid var(--line); border-radius: calc(var(--radius) * 1.5); }
+.meta { font-size: 0.9375rem; color: var(--heading); }
+.meta b { color: var(--primary); margin-right: 4px; }
+.tag { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 99px; background: var(--tint); color: var(--primary); font-size: 0.8125rem; font-weight: 600; }
+.sample-h { color: var(--heading); font-size: clamp(1.75rem, 6vw, 2.25rem); line-height: 1.05; overflow-wrap: anywhere; }
+.sample-b { color: var(--text); font-size: 1.0625rem; }
+.why { color: var(--muted); font-size: 0.9375rem; }
+.hero-demo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 18px; border-radius: var(--radius); }
+.btnq { padding: 10px 16px; border-radius: var(--radius); font-weight: 600; font-size: 0.9375rem; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; font-size: 0.8125rem; }
+.swatches li { display: flex; align-items: center; gap: 8px; }
+.chip { flex: none; width: 36px; height: 36px; border-radius: 8px; box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.15); }
+code { font-family: inherit; font-weight: 600; }
+.overlay { font-size: 0.8125rem; color: var(--muted); }
+.demo-row { display: grid; gap: 24px; align-items: start; }
+@media (min-width: 810px) { .demo-row { grid-template-columns: auto minmax(0, 340px); } }
+.btn-quote { justify-self: start; display: inline-flex; align-items: center; gap: 30px; min-height: 50px; padding: 5px 5px 5px 20px; border-radius: var(--radius); background: var(--accent); color: var(--on-accent); font: 600 0.9375rem/1.2 var(--fb); text-decoration: none; }
+.btn-quote::after { content: ""; width: 39px; height: 39px; border-radius: calc(var(--radius) / 2);
+  background: #FFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b1b1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 18px no-repeat; }
+.card-demo { padding: 7px 7px 20px; border-radius: calc(var(--radius) * 1.5); background: #FFF; box-shadow: 0 0 0 1px var(--line); }
+.card-demo img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 30%; border-radius: var(--radius); background: var(--line); }
+.card-demo h3 { margin: 15px 9px 6px; color: var(--heading); font: 600 1.25rem/1.2 var(--fh); letter-spacing: -0.01em; }
+.card-demo p { margin: 0 9px; color: var(--muted); }
+.arch { width: 140px; aspect-ratio: 4 / 5; border-radius: 999px 999px var(--radius) var(--radius); overflow: hidden; box-shadow: 0 0 0 5px var(--accent); }
+.arch img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.notes { display: grid; gap: 16px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Fire Plug Grooming</h1>
+<p class="lede">Brand card for the home page mockup. Defaults are H1 + B1 + C1. Corner radius 12px. Logo: none, the name is set as a wordmark in the header font.</p>
+
+<h2>Header fonts</h2>
+<div class="grid three"><article class="opt"><p class="meta"><b>H1</b> Zilla Slab <span class="tag">Default</span></p>
+<p class="sample-h" style="font-family:&quot;Zilla Slab&quot;, Rockwell, Georgia, serif;font-weight:700;letter-spacing:-0.01em">Fire Plug Grooming</p>
+<p class="why">Sturdy slab serif with the feel of hand-lettered fire-station and storefront signs; friendly but solid for a long-running neighborhood shop.</p></article><article class="opt"><p class="meta"><b>H2</b> Fredoka</p>
+<p class="sample-h" style="font-family:&quot;Fredoka&quot;, &quot;Arial Rounded MT Bold&quot;, Arial, sans-serif;font-weight:600;letter-spacing:-0.01em">Fire Plug Grooming</p>
+<p class="why">Soft, rounded letters as fluffy as a fresh blow dry; the most playful option.</p></article><article class="opt"><p class="meta"><b>H3</b> DM Serif Display</p>
+<p class="sample-h" style="font-family:&quot;DM Serif Display&quot;, Georgia, serif;font-weight:400;letter-spacing:-0.01em">Fire Plug Grooming</p>
+<p class="why">Elegant high-contrast serif for a boutique-salon feel, matching the bows, bowties and bandanas in their photos.</p></article></div>
+
+<h2>Body fonts</h2>
+<div class="grid three"><article class="opt"><p class="meta"><b>B1</b> Figtree <span class="tag">Default</span></p>
+<p class="sample-b" style="font-family:&quot;Figtree&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif">Fire Plug Grooming offers full service grooming, baths with blow dry, and nail trims at Coit &amp; Belt Line in Dallas. Open Tuesday through Saturday.</p>
+<p class="why">Clean, warm geometric sans that stays very readable on phones and pairs with any of the three headers.</p></article><article class="opt"><p class="meta"><b>B2</b> Karla</p>
+<p class="sample-b" style="font-family:&quot;Karla&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif">Fire Plug Grooming offers full service grooming, baths with blow dry, and nail trims at Coit &amp; Belt Line in Dallas. Open Tuesday through Saturday.</p>
+<p class="why">Slightly quirky grotesque with a hand-made warmth that suits a small owner-run shop.</p></article><article class="opt"><p class="meta"><b>B3</b> Literata</p>
+<p class="sample-b" style="font-family:&quot;Literata&quot;, Georgia, serif">Fire Plug Grooming offers full service grooming, baths with blow dry, and nail trims at Coit &amp; Belt Line in Dallas. Open Tuesday through Saturday.</p>
+<p class="why">A readable book serif for a calmer, more traditional page; easy on older eyes.</p></article></div>
+
+<h2>Color palettes</h2>
+<div class="grid"><article class="opt"><p class="meta"><b>C1</b> Hydrant red &amp; bow pink <span class="tag">Default</span></p>
+<div class="hero-demo" style="background:#A51C24;color:#FFFFFF"><span style="font-family:var(--fh);font-weight:700;font-size:1.25rem">Dog Grooming in Dallas</span>
+<span class="btnq" style="background:#FFC9D6;color:#5C0B14">Get Free Quote</span></div>
+<ul class="swatches"><li><span class="chip" style="background:#A51C24"></span><span>Primary<br><code>#A51C24</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>On primary<br><code>#FFFFFF</code></span></li><li><span class="chip" style="background:#FFC9D6"></span><span>Accent<br><code>#FFC9D6</code></span></li><li><span class="chip" style="background:#5C0B14"></span><span>On accent<br><code>#5C0B14</code></span></li><li><span class="chip" style="background:#2B1416"></span><span>Heading<br><code>#2B1416</code></span></li><li><span class="chip" style="background:#3D2C2E"></span><span>Text<br><code>#3D2C2E</code></span></li><li><span class="chip" style="background:#6A5658"></span><span>Muted<br><code>#6A5658</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>Page<br><code>#FFFFFF</code></span></li><li><span class="chip" style="background:#FBF0F1"></span><span>Tint<br><code>#FBF0F1</code></span></li><li><span class="chip" style="background:#EBD9DB"></span><span>Line<br><code>#EBD9DB</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>On hero<br><code>#FFFFFF</code></span></li></ul><p class="overlay">Hero overlay (if the photo ever sits behind text): <code>rgb(64 8 12 / 0.62)</code></p>
+<p class="why">Fire-hydrant red for the name, with the hot-pink bows this salon puts on so many dogs softened into a button pink.</p></article><article class="opt"><p class="meta"><b>C2</b> Fire station navy &amp; hydrant yellow</p>
+<div class="hero-demo" style="background:#1F3252;color:#FFFFFF"><span style="font-family:var(--fh);font-weight:700;font-size:1.25rem">Dog Grooming in Dallas</span>
+<span class="btnq" style="background:#F5C242;color:#1C1A14">Get Free Quote</span></div>
+<ul class="swatches"><li><span class="chip" style="background:#1F3252"></span><span>Primary<br><code>#1F3252</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>On primary<br><code>#FFFFFF</code></span></li><li><span class="chip" style="background:#F5C242"></span><span>Accent<br><code>#F5C242</code></span></li><li><span class="chip" style="background:#1C1A14"></span><span>On accent<br><code>#1C1A14</code></span></li><li><span class="chip" style="background:#16233A"></span><span>Heading<br><code>#16233A</code></span></li><li><span class="chip" style="background:#303846"></span><span>Text<br><code>#303846</code></span></li><li><span class="chip" style="background:#596273"></span><span>Muted<br><code>#596273</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>Page<br><code>#FFFFFF</code></span></li><li><span class="chip" style="background:#EFF3F8"></span><span>Tint<br><code>#EFF3F8</code></span></li><li><span class="chip" style="background:#D6DEE8"></span><span>Line<br><code>#D6DEE8</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>On hero<br><code>#FFFFFF</code></span></li></ul><p class="overlay">Hero overlay (if the photo ever sits behind text): <code>rgb(18 30 52 / 0.62)</code></p>
+<p class="why">Fire-station navy with hydrant yellow: the name&#x27;s other half, calmer and more classic, with a strong yellow call to action.</p></article><article class="opt"><p class="meta"><b>C3</b> Doodle caramel &amp; sky</p>
+<div class="hero-demo" style="background:#7A4219;color:#FFFFFF"><span style="font-family:var(--fh);font-weight:700;font-size:1.25rem">Dog Grooming in Dallas</span>
+<span class="btnq" style="background:#A9D8F2;color:#0F2F45">Get Free Quote</span></div>
+<ul class="swatches"><li><span class="chip" style="background:#7A4219"></span><span>Primary<br><code>#7A4219</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>On primary<br><code>#FFFFFF</code></span></li><li><span class="chip" style="background:#A9D8F2"></span><span>Accent<br><code>#A9D8F2</code></span></li><li><span class="chip" style="background:#0F2F45"></span><span>On accent<br><code>#0F2F45</code></span></li><li><span class="chip" style="background:#2E1D10"></span><span>Heading<br><code>#2E1D10</code></span></li><li><span class="chip" style="background:#43352A"></span><span>Text<br><code>#43352A</code></span></li><li><span class="chip" style="background:#6B5A4C"></span><span>Muted<br><code>#6B5A4C</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>Page<br><code>#FFFFFF</code></span></li><li><span class="chip" style="background:#EDF5FA"></span><span>Tint<br><code>#EDF5FA</code></span></li><li><span class="chip" style="background:#D5E3EC"></span><span>Line<br><code>#D5E3EC</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>On hero<br><code>#FFFFFF</code></span></li></ul><p class="overlay">Hero overlay (if the photo ever sits behind text): <code>rgb(60 32 12 / 0.68)</code></p>
+<p class="why">Caramel from the doodle and spaniel coats in their photos with a soft sky blue: warm, homey and not tied to the hydrant theme.</p></article></div>
+
+<h2>Button, card and hero frame at the chosen radius (H1 + B1 + C1)</h2>
+<div class="demo-row">
+  <div class="notes">
+    <a class="btn-quote" href="#">Get Free Quote</a>
+    <div class="arch"><img src="web/hero.jpg" alt="Groomed cocker spaniel wearing pink pom-pom bows"></div>
+    <p class="why">The hero photo sits beside the headline in an arched frame, a nod to the dome of a fire hydrant, ringed in the accent color.</p>
+  </div>
+  <article class="card-demo"><img src="web/service-1.jpg" alt="Groomed schnauzer wearing a pink bandana"><h3>Dog Full Service Grooming</h3><p>A complete groom for your dog, from the bath to the haircut.</p></article>
+</div>
+</main>
+</body>
+</html>
