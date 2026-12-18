@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | K9's Paws 'n Claws</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@600;700&family=Playfair+Display:wght@600;700&family=Grandstander:wght@600;700&family=Mulish:wght@400;500;600;700&family=Cabin:wght@400;500;600;700&family=Vollkorn:wght@400;500;600;700&display=swap");
+:root {
+  --color-primary: #0F4F57; --color-on-primary: #FFFFFF; --color-accent: #F4A3B6; --color-on-accent: #3A0D1D;
+  --color-heading: #0B3A40; --color-text: #26393C; --color-muted: #4A6064; --color-page: #FFFFFF;
+  --color-tint: #E6F5F6; --color-line: #C3E1E4; --radius: 16px;
+  --font-heading: "League Spartan", "Futura", "Trebuchet MS", Arial, sans-serif;
+  --font-body: "Mulish", "Helvetica Neue", Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-tint); color: var(--color-text); font: 400 1rem/1.5 var(--font-body); -webkit-font-smoothing: antialiased; font-variant-numeric: lining-nums; }
+h1, h2, h3, p { margin: 0; }
+.wrap { width: min(100% - 32px, 1040px); margin: 0 auto; padding: 40px 0 64px; display: grid; gap: 40px; }
+header { display: grid; gap: 8px; }
+header h1 { color: var(--color-heading); font: 700 2rem/1.1 var(--font-heading); letter-spacing: -0.02em; }
+header p { color: var(--color-muted); max-width: 66ch; }
+section { display: grid; gap: 14px; }
+section > h2 { color: var(--color-heading); font: 600 1.375rem/1.2 var(--font-heading); }
+.opt { display: grid; gap: 10px; padding: 20px; border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-page); }
+.opt.default { border: 2px solid var(--color-primary); }
+.meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; font-size: 0.875rem; color: var(--color-muted); }
+.meta b { color: var(--color-heading); font-size: 0.9375rem; }
+.tag { padding: 2px 9px; border-radius: 999px; background: var(--color-accent); color: var(--color-on-accent); font-size: 0.75rem; font-weight: 700; }
+.why { color: var(--color-muted); font-size: 0.9375rem; }
+.sample-h { color: var(--color-heading); font-size: clamp(1.75rem, 6vw, 2.75rem); line-height: 1.08; overflow-wrap: anywhere; }
+.sample-h.small { font-size: 1.375rem; }
+.sample-b { color: var(--color-text); font-size: 1.0625rem; max-width: 62ch; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(88px, 1fr)); gap: 8px; }
+.sw { display: grid; gap: 4px; font-size: 0.75rem; color: var(--color-muted); }
+.sw i { display: block; height: 48px; border-radius: calc(var(--radius) / 2); border: 1px solid rgb(0 0 0 / 0.1); }
+.sw code { font: 600 0.75rem/1.2 var(--font-body); color: var(--color-heading); }
+.mini { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; border-radius: var(--radius); font-weight: 600; }
+.mini-btn { padding: 10px 18px; border-radius: var(--radius); font-size: 0.875rem; font-weight: 700; }
+.demo { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.btn-quote { display: inline-flex; align-items: center; gap: 30px; min-height: 50px; padding: 5px 5px 5px 20px; border-radius: var(--radius); background: var(--color-accent); color: var(--color-on-accent); font: 600 0.9375rem/1.2 var(--font-body); text-decoration: none; }
+.btn-quote::after { content: ""; width: 39px; height: 39px; border-radius: calc(var(--radius) / 2); background: #FFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b1b1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 18px no-repeat; }
+.card { width: min(100%, 300px); padding: 7px 7px 20px; border-radius: calc(var(--radius) * 1.5); background: var(--color-page); }
+.card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); background: var(--color-line); }
+.card div { display: grid; gap: 7px; padding: 15px 9px 0; }
+.card h3 { color: var(--color-heading); font: 600 1.25rem/1.2 var(--font-heading); }
+.card p { color: var(--color-muted); }
+.panel { display: grid; justify-items: start; gap: 12px; padding: 24px; border-radius: var(--radius); }
+.tub { position: relative; width: min(100%, 300px); margin-top: 28px; aspect-ratio: 4 / 3; }
+.tub img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 38% 50%; border-radius: 6px 6px 50% 50% / 6px 6px 36% 36%; }
+.tub::after { content: ""; position: absolute; inset: -8px -5% auto; height: 16px; border-radius: 999px; background: var(--color-accent); }
+.notes { font-size: 0.9375rem; color: var(--color-muted); max-width: 70ch; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>K9’s Paws ’n Claws</h1>
+    <p>Brand card for the home page mockup. Defaults are H1 + B1 + C1 (outlined). Radius 16px. Logo: none in manual/, so the business name is set as a wordmark in the header font. The hero photo sits in a clawfoot-tub frame (pink rim, rounded basin, bubbles) taken from the watercolor tub on their Facebook banner.</p>
+  </header>
+
+  <section>
+    <h2>Header fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>H1 League Spartan 700 / 600</b><span class="tag">Default</span></div>
+      <p class="sample-h" style="font-family:'League Spartan', 'Futura', 'Trebuchet MS', Arial, sans-serif;font-weight:700;letter-spacing:-0.02em">K9’s Paws ’n Claws</p>
+      <p class="why">Bold geometric letters like the hand-set caps of “K9’S PAWS &amp; CLAWS” on their banner; strong and easy to read on a phone.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H2 Playfair Display 700 / 600</b></div>
+      <p class="sample-h" style="font-family:'Playfair Display', Georgia, 'Times New Roman', serif;font-weight:700;letter-spacing:-0.01em">K9’s Paws ’n Claws</p>
+      <p class="why">The curvy high-contrast serif their banner already uses for the phone number; a boutique-salon take.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H3 Grandstander 700 / 600</b></div>
+      <p class="sample-h" style="font-family:'Grandstander', 'Trebuchet MS', Arial, sans-serif;font-weight:700;letter-spacing:-0.01em">K9’s Paws ’n Claws</p>
+      <p class="why">Bouncy, hand-made letters with the bath-time fun of the bubbles and pink bows.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Body fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>B1 Mulish 400 / 500 / 600 / 700</b><span class="tag">Default</span></div>
+      <p class="sample-h small" style="font-family:'Mulish', 'Helvetica Neue', Arial, sans-serif;font-weight:600">K9’s Paws ’n Claws</p><p class="sample-b" style="font-family:'Mulish', 'Helvetica Neue', Arial, sans-serif">K9’s Paws ’n Claws is a family-run grooming shop at 4012 N Jupiter Rd in Garland, open Tuesday through Saturday. Full grooms, baths, haircuts and nail trims.</p>
+      <p class="why">A clean, open sans that stays quiet next to bold headings and reads easily at small sizes.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B2 Cabin 400 / 500 / 600 / 700</b></div>
+      <p class="sample-h small" style="font-family:'Cabin', 'Trebuchet MS', Arial, sans-serif;font-weight:600">K9’s Paws ’n Claws</p><p class="sample-b" style="font-family:'Cabin', 'Trebuchet MS', Arial, sans-serif">K9’s Paws ’n Claws is a family-run grooming shop at 4012 N Jupiter Rd in Garland, open Tuesday through Saturday. Full grooms, baths, haircuts and nail trims.</p>
+      <p class="why">A warmer, rounder humanist sans with a friendly neighborhood-shop feel.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B3 Vollkorn 400 / 500 / 600 / 700</b></div>
+      <p class="sample-h small" style="font-family:'Vollkorn', Georgia, serif;font-weight:600">K9’s Paws ’n Claws</p><p class="sample-b" style="font-family:'Vollkorn', Georgia, serif;line-height:1.65">K9’s Paws ’n Claws is a family-run grooming shop at 4012 N Jupiter Rd in Garland, open Tuesday through Saturday. Full grooms, baths, haircuts and nail trims.</p>
+      <p class="why">A sturdy book serif for a softer, more storybook tone that suits the watercolor banner.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Color palettes</h2>
+    <div class="opt default">
+      <div class="meta"><b>C1 Clawfoot tub</b><span class="tag">Default</span></div>
+      <div class="swatches">
+        <div class="sw"><i style="background:#0F4F57"></i><code>#0F4F57</code>primary</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on primary</div>
+        <div class="sw"><i style="background:#F4A3B6"></i><code>#F4A3B6</code>accent</div>
+        <div class="sw"><i style="background:#3A0D1D"></i><code>#3A0D1D</code>on accent</div>
+        <div class="sw"><i style="background:#0B3A40"></i><code>#0B3A40</code>heading</div>
+        <div class="sw"><i style="background:#26393C"></i><code>#26393C</code>text</div>
+        <div class="sw"><i style="background:#4A6064"></i><code>#4A6064</code>muted</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div>
+        <div class="sw"><i style="background:#E6F5F6"></i><code>#E6F5F6</code>tint</div>
+        <div class="sw"><i style="background:#C3E1E4"></i><code>#C3E1E4</code>line</div>
+      </div>
+      <div class="mini" style="background:#0F4F57;color:#FFFFFF"><span>Hero panel and footer</span><span class="mini-btn" style="background:#F4A3B6;color:#3A0D1D">Get Free Quote</span></div>
+      <p class="why">Deep teal from the aqua tub and turquoise shop wall, with a blush-pink button like their roses and bows. Hero overlay (photo-behind fallback): rgb(9 52 58 / 0.66).</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C2 Pink bow</b></div>
+      <div class="swatches">
+        <div class="sw"><i style="background:#7A1F4E"></i><code>#7A1F4E</code>primary</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on primary</div>
+        <div class="sw"><i style="background:#4CC7D0"></i><code>#4CC7D0</code>accent</div>
+        <div class="sw"><i style="background:#0A2B30"></i><code>#0A2B30</code>on accent</div>
+        <div class="sw"><i style="background:#5A1239"></i><code>#5A1239</code>heading</div>
+        <div class="sw"><i style="background:#3D2932"></i><code>#3D2932</code>text</div>
+        <div class="sw"><i style="background:#6A535E"></i><code>#6A535E</code>muted</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div>
+        <div class="sw"><i style="background:#FCEEF3"></i><code>#FCEEF3</code>tint</div>
+        <div class="sw"><i style="background:#F0D2DE"></i><code>#F0D2DE</code>line</div>
+      </div>
+      <div class="mini" style="background:#7A1F4E;color:#FFFFFF"><span>Hero panel and footer</span><span class="mini-btn" style="background:#4CC7D0;color:#0A2B30">Get Free Quote</span></div>
+      <p class="why">Flipped: raspberry from the bows on nearly every groomed dog, with a turquoise button the color of the shop wall. Hero overlay (photo-behind fallback): rgb(70 16 45 / 0.66).</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C3 Garden bouquet</b></div>
+      <div class="swatches">
+        <div class="sw"><i style="background:#2E4A3B"></i><code>#2E4A3B</code>primary</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on primary</div>
+        <div class="sw"><i style="background:#F5B48E"></i><code>#F5B48E</code>accent</div>
+        <div class="sw"><i style="background:#3A1A0B"></i><code>#3A1A0B</code>on accent</div>
+        <div class="sw"><i style="background:#22382C"></i><code>#22382C</code>heading</div>
+        <div class="sw"><i style="background:#2F3A33"></i><code>#2F3A33</code>text</div>
+        <div class="sw"><i style="background:#56635A"></i><code>#56635A</code>muted</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div>
+        <div class="sw"><i style="background:#F0F5EE"></i><code>#F0F5EE</code>tint</div>
+        <div class="sw"><i style="background:#D3E0CF"></i><code>#D3E0CF</code>line</div>
+      </div>
+      <div class="mini" style="background:#2E4A3B;color:#FFFFFF"><span>Hero panel and footer</span><span class="mini-btn" style="background:#F5B48E;color:#3A1A0B">Get Free Quote</span></div>
+      <p class="why">Leaf green and peach rose from the watercolor flowers on their banner; calmer and more grown-up. Hero overlay (photo-behind fallback): rgb(29 49 39 / 0.66).</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Button, card and hero frame at the chosen radius (16px)</h2>
+    <div class="demo">
+      <div class="panel" style="background:var(--color-primary)">
+        <a class="btn-quote" href="#">Get Free Quote</a>
+        <div class="tub"><img src="web/hero-g01-aussie-turquoise-wall.jpg" alt="A blue merle Australian Shepherd on the grooming table against the shop’s turquoise wall"></div>
+      </div>
+      <article class="card">
+        <img src="web/fb14-two-maltese-bows.jpg" style="object-position:50% 70%" alt="Two freshly bathed white Maltese with red bows on the grooming table">
+        <div><h3>Bath and Groom Only</h3><p>A bath and brush-out for visits that don’t need a haircut.</p></div>
+      </article>
+    </div>
+    <p class="notes">All three palettes pass 4.5:1 for text on primary, button text on accent, body and muted text on page and tint, and hero text on its panel or on the photo overlay (lowest pair: C1 4.67, C2 5.30, C3 4.68).</p>
+  </section>
+</div>
+</body>
+</html>

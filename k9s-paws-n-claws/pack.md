@@ -1,6 +1,6 @@
 # Prospect: K9's Paws 'n Claws
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/k9s-paws-n-claws/
 
@@ -158,49 +158,73 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Colors: {{primary #HEX}}, {{secondary #HEX}}. Source: {{logo in manual/ / proposed}}
-- Header font: {{Google Font + weight}}
-- Body font: {{Google Font + weights}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: League Spartan 700 (H1) / 600 (other headings, wordmark)
+- Body font in use: Mulish 400, 500, 600, 700
+- Colors in use: primary #0F4F57, accent #F4A3B6 (heading #0B3A40, text #26393C, tint #E6F5F6). Source: palette C1 (proposed; no logo in manual/)
+- Corner radius: 16px
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg and fb-cover.jpg show their watercolor banner: an aqua clawfoot tub of dogs with blush roses, "K9'S PAWS & CLAWS" in bold geometric caps and the phone number in a curvy serif. Used only as color, type and motif reference, never on the page)
+
+## Style options (Morgan picks one of each on the review page)
+- H1: League Spartan 700/600 | Bold geometric letters like the caps of "K9'S PAWS & CLAWS" on their banner; strong and easy to read on a phone.   H2: Playfair Display 700/600 | The curvy high-contrast serif their banner already uses for the phone number; a boutique-salon take.   H3: Grandstander 700/600 | Bouncy, hand-made letters with the bath-time fun of the bubbles and pink bows.
+- B1: Mulish 400/500/600/700 | Clean, open sans that stays quiet next to bold headings and reads easily at small sizes.   B2: Cabin 400/500/600/700 | Warmer, rounder humanist sans with a friendly neighborhood-shop feel.   B3: Vollkorn 400/500/600/700 | Sturdy book serif for a softer, storybook tone that suits the watercolor banner.
+- C1 Clawfoot tub: primary #0F4F57, accent #F4A3B6 (text on it #3A0D1D), heading #0B3A40, text #26393C, muted #4A6064, page #FFFFFF, tint #E6F5F6, line #C3E1E4, on-primary/on-hero #FFFFFF, overlay rgb(9 52 58 / 0.66) | Deep teal from the aqua tub and the turquoise shop wall, blush-pink button like their roses and the bows on the dogs.
+- C2 Pink bow: primary #7A1F4E, accent #4CC7D0 (text on it #0A2B30), heading #5A1239, text #3D2932, muted #6A535E, page #FFFFFF, tint #FCEEF3, line #F0D2DE, on-primary/on-hero #FFFFFF, overlay rgb(70 16 45 / 0.66) | Flipped: raspberry from the bows on nearly every groomed dog, with a turquoise button the color of the shop wall.
+- C3 Garden bouquet: primary #2E4A3B, accent #F5B48E (text on it #3A1A0B), heading #22382C, text #2F3A33, muted #56635A, page #FFFFFF, tint #F0F5EE, line #D3E0CF, on-primary/on-hero #FFFFFF, overlay rgb(29 49 39 / 0.66) | Leaf green and peach rose from the watercolor flowers on their banner; calmer and more grown-up.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (min ratios: C1 4.67, C2 5.30, C3 4.68; the minimum in each is white hero text on the overlay over a pure-white photo).
+- None of the six fonts is used by any other business in the repo.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Family-run pet grooming in Garland, TX
+- Subhead: Full grooms, baths, haircuts and nail trims on North Jupiter Road, Tuesday through Saturday from 8 AM to 5 PM.
+- Hero image: web/hero-g01-aussie-turquoise-wall.jpg (from photos/google-01.jpg, 1440px). Composition: photo beside the copy, not behind it, set in a clawfoot-tub frame (accent-colored rim, rounded basin, a few bubbles) from the tub on their banner, so the turquoise shop wall stays uncovered. Right side on desktop, above the copy on mobile, copy on the solid primary panel.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Garland, Richardson, Sachse, Plano (Yelp service area is MISSING, so nearby cities around 4012 N Jupiter Rd, 75044; a Google reviewer mentions coming from Richardson)
+- Testimonials on page (1 to 2): "Our fur baby enjoys visiting. They accept walk-ins before 1pm, but I prefer to call ahead of time, as a courtesy. Maria is a great groomer, and it's obvious that she enjoys her job. Vanessa is great at the front desk, and is very pleasant over the phone. My dog has never appeared stressed before or after grooming, and they always make him look good! I will continue to support this family owned business." - Frank N. (Google); "I took my 6 year old Staffy in for a long overdue nail trim. I tried 6 months ago to take him to the vet for a nail trim and it didn't work out at all. I've tried doing it at home and that was a big fail. I was so nervous trying again but had to. I took Amos to Paw and Claws and they did it!!! They worked with Amos and did a great job. I would highly recommend them and I will be back with my two other dogs." - Cris H. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: K9's Paws 'n Claws (display name; the Square URL suggests an LLC, unverified)
+- License line: MISSING
+- Email: MISSING (Facebook's k9pawsnclawsgarland@gmail.com conflicts with the Square site's K9pawnclawsgarland@gmail.com; Research notes list it under conflicts and say keep it off unless verified)
+- Thumbtack: none found
+- Trust stat 2: MISSING (Yelp rating 3.9 is under 4.5; no Yelp "Established in")
+- Trust stat 3: MISSING
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Pet Grooming in Garland, TX | K9's Paws 'n Claws
+- Page description: Family-run pet grooming on N Jupiter Rd in Garland, TX: full grooms, baths, haircuts and nail trims. Call (972) 530-8116.
+- Services heading: Baths, haircuts | and nail trims
+- Services on page: 1. Bath and Groom Only 2. Full Grooming 3. Pet Haircut (Yelp Services Offered, in the pack's order; Google has no Services list) 4. Nail Trimming (Google review tag "nail trimming", 13 mentions, next source in the fallback order)
+- Service blurbs: 1. A bath and brush-out for visits that don't need a haircut. 2. Bath, haircut and finishing touches in one visit, done the way you ask. 3. A haircut in the length and style you want for your dog. 4. Nails trimmed short and neat, with patience for nervous dogs.
+- About heading: A family grooming shop on Jupiter Road
+- About body: K9's Paws 'n Claws is a family-run grooming shop at 4012 N Jupiter Rd in Garland, open Tuesday through Saturday. We offer full grooms, baths, haircuts and nail trims, all with one goal: making the world beautiful, one pet at a time. (Sources: Google review tag "family business" and several reviews; Google address and hours; Yelp services plus review tag; Facebook description "MAKING THE WORLD BEAUTIFUL ONE PET AT A TIME!")
+- Footer tagline: Making the world beautiful, one pet at a time. (Facebook description)
+- FAQ 1: When are you open? | Tuesday through Saturday, 8 AM to 5 PM. Closed Sunday and Monday. (Google hours; Yelp agrees)
+- FAQ 2: What grooming services do you offer? | Full grooming, bath and groom only, and pet haircuts. Nail trims are one of the things customers mention most. (Yelp Services Offered; Google review tag)
+- FAQ 3: Is the shop wheelchair accessible? | Yes. The entrance and the parking lot are both wheelchair accessible. (Google additionalInfo)
+- FAQ 4: How can I pay? | Credit cards, debit cards and tap-to-pay mobile payments are all accepted. (Google additionalInfo: credit cards, debit cards, NFC mobile payments)
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/fb14-two-maltese-bows.jpg (fb-photos/fb-14.jpg) | Two freshly bathed white Maltese with red bows on the grooming table 2. web/g04-sheepdog-full-groom.jpg (photos/google-04.jpg) | A grey and white sheepdog mix after a full groom, with a pink bow 3. web/fb05-apricot-poodle-cut.jpg (fb-photos/fb-05.jpg) | An apricot poodle with a fresh haircut and a bandana 4. web/g07-pug-bandana.jpg (photos/google-07.jpg) | A smiling pug in a bandana on the grooming table
+- About: web/g08-pyrenees-salon.jpg (photos/google-08.jpg) | A fluffy white Great Pyrenees with pink bows on the grooming table inside the shop
+- Gallery, up to 6: web/g02-golden-purple-bow.jpg (photos/google-02), web/fb04-doodle-pink-bows.jpg (fb-photos/fb-04), web/g03-pomeranian.jpg (photos/google-03), web/g05-husky.jpg (photos/google-05), web/fb09-two-white-poms.jpg (fb-photos/fb-09), web/fb12-goldendoodle-bandana.jpg (fb-photos/fb-12) | Dogs after grooming at K9's Paws 'n Claws in Garland
+- Hero image description: A blue merle Australian Shepherd on the grooming table against the shop's turquoise wall
+- No Yelp photos used: most Yelp shots show a grey-walled or wood-paneled room (likely the previous owners' setup), while Google and Facebook show the current turquoise shop.
+- web/ total: about 2.1 MB, 12 images (hero 1440px; others max 1200px on the long side; JPEG q80 progressive)
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: Only a barebones Square Online page (linked from Facebook only, not from Google or Yelp): one banner, an all-caps "WAIT TIMES VARY" notice, an unformatted "CALL NOW! (9725308116)" line and hours. No services, prices, booking, photos, reviews or story, and its footer shows a second phone number and a misspelled email. Google has no Services list and no website link, so 172 Google reviewers' worth of interest has nowhere to land.
+- Hook to open with: "You showed up in 3,972 Yelp searches and have 172 Google reviews praising Maria and Vanessa, but the only website is a one-banner Square page with the wrong email on it. Here's what K9's Paws 'n Claws could look like."
+- Questions to ask in person:
+  - Which name do you want on the site: "K9's Paws 'n Claws" (Google) or "K9's Paws & Claws" (Facebook, Yelp, your banner and the Square site)?
+  - Which email is right: k9pawsnclawsgarland@gmail.com (Facebook) or K9pawnclawsgarland@gmail.com (Square footer, missing an "s")? Happy to fix the Square footer either way.
+  - Is (469) 508-1939 your text-only line? The Square site lists it as the main phone in its footer. Want a "Text us" button on the site?
+  - Reviewers say walk-ins are welcome before 1 PM: is that still true? It would make a great line on the site.
+  - Can we name you and your team (reviewers praise Maria, Vanessa, Mark and Miguel)? What year did you take over the shop? A "Since 20xx" stat would help, since older reviews are from the previous owners.
+  - Do you groom cats too? Do you offer extras like teeth brushing or nail filing, and any prices you'd like listed?
+  - Could we get your banner artwork as a high-res file? The watercolor tub would make a great logo; we only have a 200px copy.
+  - Want to link your website from Google and Yelp? Right now neither lists one.
