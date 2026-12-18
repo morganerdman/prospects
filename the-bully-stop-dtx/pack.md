@@ -1,6 +1,6 @@
 # Prospect: The Bully Stop DTX
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/the-bully-stop-dtx/
 
@@ -117,57 +117,76 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Barlow Condensed 800 italic (hero headline, uppercase; wordmark) / 700 italic (section headings) / 700 (card titles, FAQ)
+- Body font in use: Barlow 400, 500, 600
+- Colors in use: primary #161D2B, accent #E3AF2B (heading #141A26, text #2C323F, tint #EFF1F5). Source: palette C1
+- Corner radius: 3px
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is a 200px paw-and-three-bullies badge with slanted "THE BULLY STOP" lettering, used only as type and color reference)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Barlow Condensed 800 italic / 700 | Heavy, slanted condensed letters like THE BULLY STOP on their storefront sign.   H2: Unbounded 800/600 | Wide, blocky streetwear and sneaker-shop letters for a newer, more urban look.   H3: Ultra 400 | A fat Texas feed-store slab, like a hand-painted sign or a sack of feed.
+- B1: Barlow 400/500/600 | Regular-width partner of Barlow Condensed: plain, sturdy, easy on a phone.   B2: Libre Franklin 400/500/600 | Classic American gothic, no-nonsense like a feed-store price board.   B3: Bitter 400/500/600 | Sturdy slab serif for a warmer, old-time shop feel; pairs with Ultra.
+- C1 Sign and chain: primary #161D2B, accent #E3AF2B (text on it #1A1406), heading #141A26, text #2C323F, muted #596072, page #FFFFFF, tint #EFF1F5, line #D7DBE3, overlay rgb(14 19 30 / 0.62) | The black storefront sign with a gold button, like the gold Cuban-link chains in their collar case.
+- C2 Raw bar: primary #571621, accent #2B6A8A (text on it #FFFFFF), heading #3D0F17, text #3A2A2D, muted #6A5457, page #FFFFFF, tint #F8EEEC, line #EBD5D2, overlay rgb(46 12 18 / 0.62) | Deep raw-meat red with a cold freezer-steel blue button, built around the raw food they're known for.
+- C3 Front lawn: primary #213F2A, accent #E59E86 (text on it #2A1610), heading #1A3322, text #2D3A30, muted #55635A, page #FFFFFF, tint #EDF3EB, line #D0DCCD, overlay rgb(16 34 22 / 0.62) | The lawn the bulldogs pose on, with a rose-gold button from the rose-gold chains in the case.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (min ratios: C1 5.56, C2 5.95, C3 5.61; hero text checked on the panel and on the photo with the overlay).
+- Header options also set --style-heading, --case-h1 and --h1-scale (italic + uppercase + larger size only for the condensed H1).
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Raw food, dog food and a self-wash station in Dallas
+- Subhead: A small pet store on the I-35 service road, open seven days a week.
+- Hero image: web/hero-four-bullies-outside-shop.jpg (from fb-photos/four-bullies-outside-shop.jpg, 2000px, resized to 1920). Composition: poster stack. The photo is a wide band on top (four bulldogs on the grass in front of the Dallas storefront with its "The Bully Stop Dallas TX" window decals), the copy sits below on the solid primary panel, split by a slanted gold accent bar. On desktop the headline takes the left column and subhead, buttons and stats the right.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Dallas, Farmers Branch, Carrollton, Addison (no Yelp service area; cities around the 75229 address)
+- Testimonials on page (1 to 2): "The Bully Stop is my One Stop Shop for all my Pets Raw Food Needs, 5 + Customer Service." - Anthony M. (Google); "From the moment I walked in, the staff was friendly and helpful!" - Estephany H. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: The Bully Stop, LLC (Facebook page name; the Dallas storefront sign also reads "THE BULLY STOP, LLC"; Google has none)
+- License line: MISSING
+- Email: MISSING
+- Thumbtack: none found
+- Trust stat 2: MISSING (no Yelp listing, so no Yelp rating or "Established in")
+- Trust stat 3: MISSING
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Pet Store in Dallas, TX | The Bully Stop DTX
+- Page description: Raw pet food, dog food, treats and a self-wash dog station at 11441 I-35 Service Rd in Dallas, TX. Call (469) 845-5775.
+- Services heading: Food, treats | and a place to wash your dog
+- Services on page: 1. Raw Pet Food 2. Dog Food (Google review tags, the pack's Services list) 3. Self-Wash Dog Wash 4. Pet Treats (Google review mentions the pack lists as supplements: Oscar M.'s 5-star review "self wash my dogs ... good quality food and treats")
+- Service blurbs: 1. Frozen raw food for dogs, kept in the shop’s freezer. 2. Bags of dry dog food on the shelves, ready to take home. 3. Bathe your dog yourself at the shop’s wash station. 4. Treats and chews to pick up along with your dog’s food.
+- About heading: A small pet store on the I-35 service road
+- About body: The Bully Stop DTX is a small pet store in Dallas, here to help with all your pet needs. It stocks raw food, dog food and treats, and has a self-wash station where you can bathe your dog yourself. Find it at 11441 I-35 Service Rd, open every day of the week. (Sources: Google owner description "Small pet store, we are here to help you with all your pet needs"; Google review tags and reviews; Google address and hours.)
+- Footer tagline: Raw food, dog food, treats and self-wash in Dallas, TX.
+- FAQ 1: When are you open? | Monday 10 AM to 6 PM, Tuesday and Wednesday 9 AM to 6:30 PM, Thursday through Saturday 9 AM to 6 PM, and Sunday 11 AM to 5:30 PM. (Google hours)
+- FAQ 2: Can I wash my dog at the shop? | Yes. There’s a self-wash station where you can bathe your dog yourself. (Google review, Oscar M.)
+- FAQ 3: Do you sell raw dog food? | Yes. Raw pet food is sold frozen in the shop, along with dry dog food and treats. (Google review tags; Google photo of the raw-food freezer)
+- FAQ 4: Is the shop wheelchair accessible? | Yes. The entrance and the parking lot are wheelchair accessible. (Google attributes)
+- Gallery heading changed from "Our Work" to "Inside the shop" (a store, not a service trade).
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/raw-food-chubs-pack.jpg (fb-photos/raw-food-chubs-pack.jpg) | Frozen chubs of raw dog food packed side by side 2. web/bully-on-xl44-food-bags.jpg (fb-photos/bully-on-xl44-food-bags.jpg) | A bulldog sitting on top of stacked bags of XL-44 dog food 3. web/self-wash-station-room.jpg (fb-photos/self-wash-station-room.jpg) | The self-wash room with steel tubs and a grooming table 4. web/g-supplements-treats-display.jpg (photos/supplements-treats-display.jpg) | Shelves of dog treats and goat milk in the shop
+- About: web/dallas-storefront-suite-119.jpg (fb-photos/dallas-storefront-suite-119.jpg) | The Bully Stop storefront in Dallas, with its paw-print sign above the door
+- Gallery, up to 6: web/g-shop-interior-supplies.jpg (photos/), web/g-raw-food-freezer.jpg (photos/), web/g-inukshuk-dog-food-shelves.jpg (photos/), web/chains-collars-case.jpg (fb-photos/), web/grooming-shampoos-shelf.jpg (fb-photos/), web/raw-bar-aisle.jpg (fb-photos/) | Inside The Bully Stop: raw food, dog food, collars and grooming supplies
+- Hero image description: Four bulldogs sitting on the grass in front of The Bully Stop storefront in Dallas
+- web/ total: 2.6 MB, 12 images (hero 1920px; others 1000px wide or source size if smaller; JPEG q80 progressive). fb-cover.jpg (Fort Worth storefront) and fb-logo-source.jpg are not used on the page.
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: No website at all (none on Google or Facebook, none found by web search) and no Yelp listing, so Google and a Facebook page shared with the Fort Worth shops are the only places to find them. The Facebook page still describes a Fort Worth store, shows a Fort Worth phone number and drops its map pin in Fort Worth, so anyone looking for the Dallas shop on Facebook gets sent to the wrong city. Google has no Services list, so the raw food and self-wash station only come up in reviews.
+- Hook to open with: "Right now if someone in Dallas looks you up on Facebook, they get a Fort Worth phone number and a map pin in Fort Worth. Here's a page that's only about the Dallas shop: your bulldogs out front, the raw food, the self-wash, your hours and the right number."
+- Questions to ask in person:
+  - Which name do you want on the site: "The Bully Stop DTX" (Google) or "The Bully Stop, LLC" (Facebook and the storefront sign)? Is the LLC the same for the Dallas and Fort Worth shops?
+  - Which phone number is the Dallas shop's: (469) 845-5775 (Google, used on the page), (214) 377-7205 (April 2025 Facebook post) or (817) 386-9731 (Facebook header, Fort Worth)?
+  - Should the address show "Suite 119"? Facebook posts and the storefront door include it; Google doesn't.
+  - Are Google's hours current (Mon 10-6, Tue-Wed 9-6:30, Thu-Sat 9-6, Sun 11-5:30)? Older Facebook posts said Mon-Fri 11-8, Sat 11-6, Sun 12-6.
+  - Facebook's map pin and "Northside of Fort Worth" description are out of date for Dallas; want help fixing those, or a separate Dallas page?
+  - Are the Facebook interior photos (self-wash room, raw bar, chains and collars case, shampoos) from the Dallas shop or the Fort Worth ones? The page uses them, and Google's own photos for the shop-floor shots.
+  - Self-wash: price, whether it's walk-in, and what's included (shampoo, towels, dryer)? That would make a strong FAQ.
+  - What raw and dry food brands do you carry (the photos show XL-44, Origins, Inukshuk, Victor)? Do you sell chains, collars and grooming supplies at the Dallas shop too? Those could be extra service cards.
+  - Facebook says you specialize in bull breeds. OK to say that on the site? It's left off for now because that description still names Fort Worth.
+  - The template's main button says "Get Free Quote", which doesn't fit a pet store well; would you rather it say "Call the shop" or "Ask about an order" on the real site?
+  - Can we get your logo file? The only one we found is a 200px picture on Facebook.

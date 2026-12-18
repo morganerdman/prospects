@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | The Bully Stop DTX</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;1,700;1,800&family=Unbounded:wght@600;800&family=Ultra&family=Barlow:wght@400;500;600&family=Libre+Franklin:wght@400;500;600&family=Bitter:wght@400;500;600&display=swap");
+:root {
+  --color-primary: #161D2B; --color-on-primary: #FFFFFF; --color-accent: #E3AF2B; --color-on-accent: #1A1406;
+  --color-heading: #141A26; --color-text: #2C323F; --color-muted: #596072; --color-page: #FFFFFF;
+  --color-tint: #EFF1F5; --color-line: #D7DBE3; --radius: 3px;
+  --font-heading: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --font-body: "Barlow", "Helvetica Neue", Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-tint); color: var(--color-text); font: 400 1rem/1.5 var(--font-body); -webkit-font-smoothing: antialiased; font-synthesis-weight: none; }
+h1, h2, h3, p { margin: 0; }
+.wrap { width: min(100% - 32px, 1040px); margin: 0 auto; padding: 40px 0 64px; display: grid; gap: 40px; }
+header { display: grid; gap: 8px; }
+header h1 { color: var(--color-heading); font: italic 800 2.5rem/1 var(--font-heading); text-transform: uppercase; }
+header p { color: var(--color-muted); max-width: 64ch; }
+.rule { width: 220px; height: 10px; background: var(--color-accent); transform: skewX(-20deg); transform-origin: left; }
+section { display: grid; gap: 14px; }
+section > h2 { color: var(--color-heading); font: italic 700 1.625rem/1.1 var(--font-heading); }
+.opt { display: grid; gap: 8px; padding: 20px; border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-page); }
+.opt.default { border: 2px solid var(--color-accent); }
+.meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; font-size: 0.875rem; color: var(--color-muted); }
+.meta b { color: var(--color-heading); font-size: 0.9375rem; }
+.tag { padding: 2px 8px; border-radius: 999px; background: var(--color-accent); color: var(--color-on-accent); font-size: 0.75rem; font-weight: 600; }
+.why { color: var(--color-muted); font-size: 0.9375rem; }
+.sample-h { color: var(--color-heading); font-size: clamp(1.75rem, 7vw, 3rem); line-height: 1.02; overflow-wrap: anywhere; }
+.sample-b { color: var(--color-text); font-size: 1.0625rem; max-width: 64ch; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; }
+.sw { display: grid; gap: 4px; font-size: 0.75rem; color: var(--color-muted); }
+.sw i { display: block; height: 48px; border-radius: var(--radius); border: 1px solid rgb(0 0 0 / 0.08); }
+.sw code { font: 500 0.75rem/1.2 var(--font-body); color: var(--color-heading); }
+.demo { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.btn-quote { display: inline-flex; align-items: center; gap: 30px; min-height: 50px; padding: 5px 5px 5px 20px; border-radius: var(--radius); background: var(--color-accent); color: var(--color-on-accent); font: 600 0.9375rem/1.2 var(--font-body); text-decoration: none; }
+.btn-quote::after { content: ""; width: 39px; height: 39px; border-radius: calc(var(--radius) / 2); background: #FFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b1b1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 18px no-repeat; }
+.card { width: min(100%, 300px); padding: 0 0 20px; border: 1px solid var(--color-line); border-bottom: 4px solid var(--color-primary); border-radius: calc(var(--radius) * 1.5); background: var(--color-page); overflow: hidden; }
+.card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--color-line); }
+.card div { display: grid; gap: 7px; padding: 15px 20px 0; }
+.card h3 { color: var(--color-heading); font: 700 1.25rem/1.2 var(--font-heading); }
+.card p { color: var(--color-muted); }
+.panel { display: grid; gap: 12px; padding: 20px; border-radius: var(--radius); background: var(--color-primary); }
+.notes { font-size: 0.9375rem; color: var(--color-muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>The Bully Stop DTX</h1>
+    <p>Brand card for the home page mockup. Defaults are H1 + B1 + C1 (outlined in gold). Radius 3px, for a hard-edged, sign-like feel. Logo: none, the business name is set as a wordmark in the header font. The slanted accent bar under the hero photo echoes the italic lettering on their storefront sign.</p>
+    <div class="rule" aria-hidden="true"></div>
+  </header>
+
+  <section>
+    <h2>Header fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>H1 Barlow Condensed 800 italic / 700</b><span class="tag">Default</span></div>
+      <p class="sample-h" style="font-family:'Barlow Condensed',sans-serif;font-weight:800;font-style:italic;text-transform:uppercase">The Bully Stop DTX</p>
+      <p class="why">Heavy, slanted condensed letters like THE BULLY STOP on their storefront sign; loud and tough without being hard to read.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H2 Unbounded 800 / 600</b></div>
+      <p class="sample-h" style="font-family:'Unbounded',sans-serif;font-weight:800;letter-spacing:-0.02em;font-size:clamp(1.5rem,5vw,2.25rem)">The Bully Stop DTX</p>
+      <p class="why">Wide, blocky letters with a streetwear and sneaker-shop feel, for a newer, more urban look.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H3 Ultra 400</b></div>
+      <p class="sample-h" style="font-family:'Ultra',serif;font-weight:400">The Bully Stop DTX</p>
+      <p class="why">A fat Texas feed-store slab, like lettering on a hand-painted sign or a sack of feed.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Body fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>B1 Barlow 400 / 500 / 600</b><span class="tag">Default</span></div>
+      <p class="sample-b" style="font-family:'Barlow', 'Helvetica Neue', Arial, sans-serif">The Bully Stop DTX is a small pet store in Dallas, here to help with all your pet needs. It stocks raw food, dog food and treats, and has a self-wash station where you can bathe your dog yourself.</p>
+      <p class="why">The regular-width partner of Barlow Condensed: plain, sturdy and easy to read on a phone.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B2 Libre Franklin 400 / 500 / 600</b></div>
+      <p class="sample-b" style="font-family:'Libre Franklin', 'Helvetica Neue', Arial, sans-serif">The Bully Stop DTX is a small pet store in Dallas, here to help with all your pet needs. It stocks raw food, dog food and treats, and has a self-wash station where you can bathe your dog yourself.</p>
+      <p class="why">A classic American gothic, no-nonsense like a feed-store price board, with a bit more weight on the page.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B3 Bitter 400 / 500 / 600</b></div>
+      <p class="sample-b" style="font-family:'Bitter', Georgia, serif">The Bully Stop DTX is a small pet store in Dallas, here to help with all your pet needs. It stocks raw food, dog food and treats, and has a self-wash station where you can bathe your dog yourself.</p>
+      <p class="why">A sturdy slab serif for a warmer, old-time shop feel; pairs naturally with Ultra.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Color palettes</h2>
+    <div class="opt default">
+      <div class="meta"><b>C1 Sign and chain</b><span class="tag">Default</span></div>
+      <div class="swatches">
+        <div class="sw"><i style="background:#161D2B"></i><code>#161D2B</code>primary</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div>
+        <div class="sw"><i style="background:#E3AF2B"></i><code>#E3AF2B</code>accent</div>
+        <div class="sw"><i style="background:#1A1406"></i><code>#1A1406</code>on-accent</div>
+        <div class="sw"><i style="background:#141A26"></i><code>#141A26</code>heading</div>
+        <div class="sw"><i style="background:#2C323F"></i><code>#2C323F</code>text</div>
+        <div class="sw"><i style="background:#596072"></i><code>#596072</code>muted</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div>
+        <div class="sw"><i style="background:#EFF1F5"></i><code>#EFF1F5</code>tint</div>
+        <div class="sw"><i style="background:#D7DBE3"></i><code>#D7DBE3</code>line</div>
+      </div>
+      <p class="why">The black storefront sign with a gold button, like the gold Cuban-link chains in their collar case. Hero photo fade: rgb(14 19 30 / 0.62).</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C2 Raw bar</b></div>
+      <div class="swatches">
+        <div class="sw"><i style="background:#571621"></i><code>#571621</code>primary</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div>
+        <div class="sw"><i style="background:#2B6A8A"></i><code>#2B6A8A</code>accent</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-accent</div>
+        <div class="sw"><i style="background:#3D0F17"></i><code>#3D0F17</code>heading</div>
+        <div class="sw"><i style="background:#3A2A2D"></i><code>#3A2A2D</code>text</div>
+        <div class="sw"><i style="background:#6A5457"></i><code>#6A5457</code>muted</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div>
+        <div class="sw"><i style="background:#F8EEEC"></i><code>#F8EEEC</code>tint</div>
+        <div class="sw"><i style="background:#EBD5D2"></i><code>#EBD5D2</code>line</div>
+      </div>
+      <p class="why">Deep raw-meat red with a cold freezer-steel blue button, built around the raw food they're known for. Hero photo fade: rgb(46 12 18 / 0.62).</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C3 Front lawn</b></div>
+      <div class="swatches">
+        <div class="sw"><i style="background:#213F2A"></i><code>#213F2A</code>primary</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div>
+        <div class="sw"><i style="background:#E59E86"></i><code>#E59E86</code>accent</div>
+        <div class="sw"><i style="background:#2A1610"></i><code>#2A1610</code>on-accent</div>
+        <div class="sw"><i style="background:#1A3322"></i><code>#1A3322</code>heading</div>
+        <div class="sw"><i style="background:#2D3A30"></i><code>#2D3A30</code>text</div>
+        <div class="sw"><i style="background:#55635A"></i><code>#55635A</code>muted</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div>
+        <div class="sw"><i style="background:#EDF3EB"></i><code>#EDF3EB</code>tint</div>
+        <div class="sw"><i style="background:#D0DCCD"></i><code>#D0DCCD</code>line</div>
+      </div>
+      <p class="why">The green of the lawn the bulldogs pose on, with a rose-gold button from the rose-gold chains in the case. Hero photo fade: rgb(16 34 22 / 0.62).</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Button and card at the chosen radius (3px)</h2>
+    <div class="demo">
+      <div class="panel"><a class="btn-quote" href="#">Get Free Quote</a></div>
+      <article class="card">
+        <img src="web/self-wash-station-room.jpg" alt="The self-wash room with steel tubs and a grooming table">
+        <div><h3>Self-Wash Dog Wash</h3><p>Bathe your dog yourself at the shop’s wash station.</p></div>
+      </article>
+    </div>
+    <p class="notes">All three palettes pass 4.5:1 for button text, body, heading and muted text on page and tint, and hero text on its panel and on the photo with the overlay (lowest pair: C1 5.56, C2 5.95, C3 5.61).</p>
+  </section>
+</div>
+</body>
+</html>
