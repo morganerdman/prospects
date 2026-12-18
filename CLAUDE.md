@@ -21,7 +21,7 @@ Never change a status that isn't yours to pick up.
 
 ## A pipeline run
 1. `git pull --rebase`.
-2. Pick up, in this order, at most 5 businesses per run:
+2. Pick up, in this order, at most 10 businesses per run. Build them in parallel with subagents when you can, one business per subagent; each subagent follows "Building a mockup" and pushes only its own business folder:
    - `LOGO ADDED` -> re-skin (see below), set `FINAL`.
    - `QA FAILED` -> if `QA attempts` is already 2, set `NEEDS MORGAN` and stop on it. Otherwise read `qa.md`, fix every listed problem (in `index.html`, and in the pack if a fact was wrong there), add 1 to `QA attempts`, set `BUILT`.
    - `RESEARCHED` -> build (see below), set `BUILT`.
