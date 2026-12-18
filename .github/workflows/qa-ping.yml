@@ -9,6 +9,9 @@ concurrency:
 jobs:
   ping:
     runs-on: ubuntu-latest
+    env:
+      QA_URL: ${{ secrets.GROK_QA_WEBHOOK_URL }}
+      QA_KEY: ${{ secrets.GROK_QA_WEBHOOK_KEY }}
     steps:
       - uses: actions/checkout@v4
       - name: Find mockups waiting for QA
@@ -22,9 +25,6 @@ jobs:
         run: sleep 90
       - name: Ping the QA webhook
         if: steps.find.outputs.slugs != '' && env.QA_URL != ''
-        env:
-          QA_URL: ${{ secrets.GROK_QA_WEBHOOK_URL }}
-          QA_KEY: ${{ secrets.GROK_QA_WEBHOOK_KEY }}
         run: |
           curl -sS -o /dev/null -w "%{http_code}\n" -X POST "$QA_URL" \
             -H "Authorization: Bearer $QA_KEY" -H "Content-Type: application/json" \
