@@ -1,6 +1,6 @@
 # Prospect: Wiggle Butts Bakery & Boutique, Plano
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/wiggle-butts-bakery-boutique-plano/
 
@@ -167,49 +167,73 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Colors: {{primary #HEX}}, {{secondary #HEX}}. Source: {{logo in manual/ / proposed}}
-- Header font: {{Google Font + weight}}
-- Body font: {{Google Font + weights}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: DynaPuff 600 (H1 headline), 500 (other headings)
+- Body font in use: Nunito 400, 500, 600, 700
+- Colors in use: primary #43204D (plum), accent #F7A1C4 (frosting pink). Source: palette C1
+- Corner radius: 16px
+- Logo: none, use wordmark (DynaPuff). fb-logo-source.jpg is reference only and is not on the page.
+
+## Style options (Morgan picks one of each on the review page)
+- H1: DynaPuff | Puffy, piped-frosting letterforms that read like the hand-lettered names on their bone cakes, still clear at phone size.   H2: Shrikhand | Retro bakery-sign script with a bold slant, the old-fashioned sweet-shop direction.   H3: Young Serif | Soft, chunky serif for a calmer boutique feel that leans on the collars and gift side.
+- B1: Nunito | Rounded terminals match DynaPuff's softness without competing with it; very readable on phones.   B2: Figtree | Crisp, friendly geometric sans that keeps a busy, colorful page feeling tidy.   B3: Newsreader | Warm text serif for a gift-shop, letterpress-tag tone; pairs best with Young Serif or Shrikhand.
+- C1 "Pupcake case": primary #43204D, accent #F7A1C4 (on-accent #2B1031), heading #2B1031, text #3F3045, muted #6B5672, page #FFFFFF, tint #FCEFF5, line #EED7E3, on-hero #FFFFFF, overlay rgb(46 16 52 / 0.72) | Plum and frosting pink lifted from the lilac and pink trays in their bakery case and the purple of their new logo.
+- C2 "Price-tag stripes": primary #1E2F5E, accent #F4B43A (on-accent #1F1606), heading #172247, text #2D3450, muted #586079, page #FFFFFF, tint #EEF2F9, line #D6DDEA, on-hero #FFFFFF, overlay rgb(20 30 62 / 0.72) | Navy and mustard from the striped price cards in the case: bolder and less sugary, reads as a neighborhood shop.
+- C3 "Carob and mint": primary #4B2E22, accent #8FDCC2 (on-accent #1C2E27), heading #2E1C15, text #3D2E27, muted #6A5850, page #FFFFFF, tint #EFF7F3, line #D5E6DD, on-hero #FFFFFF, overlay rgb(48 28 20 / 0.72) | Carob brown (their celebration cakes are carob, not chocolate) with a fresh mint accent, like a chocolate-mint pupcake.
+- Contrast (WCAG, all required pairs >= 4.5): C1 min 5.88, C2 min 5.56, C3 min 6.17.
+- Hero layout: split. The bakery case photo sits beside the text (above it on phones) with a scalloped "doily" edge; text sits on the solid primary panel, so the overlay is not drawn (each palette's overlay still passes against white).
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Dog treats and birthday cakes, baked fresh in Plano
+- Subhead: All-natural, human-quality treats and food for dogs, from the bakery case at Willow Bend Market.
+- Hero image: web/hero.jpg (from photos/photo-01.jpg, 1920px Google photo). Not from yelp-photos/.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Plano, Frisco, Carrollton, Richardson (Yelp service area MISSING; nearby cities around the Plano address)
+- Testimonials on page (1 to 2):
+  1. "Bought a 3 in. cake and a cookie for our Ozzy’s 16th birthday. The lady that helped me was very nice and did her best on personalizing these treats for my dog🩶 Ozzy loved both. If we get to celebrate another birthday for him, we’d definitely get another cake from this business again next year🩶 Thank you for helping make my senior dog’s birthday special." - Tram G. (Google)
+  2. "I placed an order over the phone for a custom birthday cookie and the staff was so helpful, plus my pup loved it! Very quick and affordable, would recommend." - Chelsae M. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: MISSING (footer uses the display name "Wiggle Butts Bakery & Boutique")
+- License line: MISSING
+- Email: MISSING
+- Thumbtack: none found
+- Trust stat 2: MISSING (Yelp rating 4.2 is under 4.5; Yelp "Established in" MISSING)
+- Trust stat 3: MISSING
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog Bakery in Plano, TX | Wiggle Butts Bakery & Boutique
+- Page description: Dog treats, birthday cakes and custom cookies baked fresh at Willow Bend Market in Plano, TX. Rated 4.8 from 304 Google reviews.
+- Services heading: Treats, cakes and cookies | made for dogs
+- Service blurbs: 1. Dog Bakery: A full bakery case of pupcakes, cookies, cake slices and bars for dogs. 2. Dog Treats: Everyday treats and chews, from baked goodies to chicken feet and duck feet. 3. Dog Birthday Cakes: Birthday cakes in a few sizes and flavors, personalized with your dog’s name. 4. Homemade Treats: Treats baked in store, including decorated cookies made to order.
+- About heading: Same staff, same shop, new name
+- About body: Wiggle Butts Bakery & Boutique is the Plano dog bakery formerly known as Three Dog Bakery, with the same staff at the same spot in Willow Bend Market. Next to the bakery case, the boutique carries packaged pet foods and treats, toys, clothes, collars and leashes. It’s a women-owned small business with in-store shopping and curbside pickup.
+- Footer tagline: A bakery and boutique for dogs at Willow Bend Market in Plano.
+- FAQ 1 to 4:
+  1. What are your hours? | Monday to Saturday 10 AM to 6 PM, and Sunday 12 PM to 6 PM. (Google hours)
+  2. Where are you located? | 5960 W Parker Rd #228, Plano, TX 75093, inside Willow Bend Market. The entrance and parking lot are wheelchair accessible. (Google address + profile details)
+  3. Do you offer curbside pickup? | Yes. You can shop in store or pick up curbside. (Google service options)
+  4. What payment methods do you accept? | Credit and debit cards, NFC mobile payments and checks. (Google profile details)
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/service-1.jpg (photos/photo-03.jpg) | Bakery case with rows of labeled dog pastries and cakes 2. web/service-2.jpg (yelp-photos/yelp-33.jpg) | Baskets of rawhide wreaths and twists in the shop 3. web/service-3.jpg (photos/photo-07.jpg) | Round and bone-shaped birthday cakes lettered with dogs’ names 4. web/service-4.jpg (photos/photo-06.jpg) | A Yorkie in a bandana behind a large decorated bone cookie
+- About: web/about.jpg (photos/photo-02.jpg) | Inside the boutique: harnesses on a round table, treat bins and shelves of pet food and toys
+- Gallery, up to 6: web/gallery-1.jpg (photos/photo-04.jpg), web/gallery-2.jpg (fb-photos/fb-05.jpg), web/gallery-3.jpg (fb-photos/fb-03.jpg), web/gallery-4.jpg (photos/photo-08.jpg), web/gallery-5.jpg (fb-photos/fb-10.jpg), web/gallery-6.jpg (yelp-photos/yelp-22.jpg) | Dogs and their birthday cakes, cookies and treats from Wiggle Butts Bakery & Boutique
+- Hero image description: The bakery case: teddy bear pupcakes, frosted cupcakes, cake slices and s’mores treats for dogs
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: No website at all after the rebrand. Google and Facebook list no site; Yelp still points to the dead franchise domain threedogdfw.com (infinite redirect loop, and its scraped links show SLOT88 spam, so the old domain looks hijacked). Yelp still shows the old name "Three Dog Bakery" and marks the business as closed, with Sunday listed as closed. Anyone searching "Wiggle Butts" finds unrelated bakeries in Baton Rouge (wigglebuttsbakery.shop) and a different brand (shopwigglebutts.com) instead of them.
+- Hook to open with: "You showed up in 932 Yelp searches, and Yelp still tells every one of those people that Three Dog Bakery is closed, with a dead website link. Here's what it looks like when 'Wiggle Butts' gets its own home page."
+- Questions to ask in person:
+  - Exact name to use: Google says "Wiggle Butts Bakery & Boutique, Plano", Facebook "Wiggle Butts Bakery & Boutique Plano", Yelp still "Three Dog Bakery". The mockup uses "Wiggle Butts Bakery & Boutique". Do they want to claim and update the Yelp listing (name, closed flag, Sunday hours 12-6, website)?
+  - Do they want to keep mentioning "formerly Three Dog Bakery" on the site (helps old customers find them) or drop it?
+  - Google description still reads "Original Bakery For Dogs" (the old franchise line). Update it? The hero subhead uses their Facebook description instead.
+  - Owner's name (not listed anywhere; staff member Mary Kay is named in a review). Who should the About section credit?
+  - An email address for the site and quote form.
+  - Do they take custom cake and cookie orders by phone or online? Lead times and pricing for a future ordering page (Yelp related searches include Dog Birthday Cake, Dog Cupcakes, Puppy Party, Dog Birthday Party, Dog Bakery).
+  - A higher-res logo file (manual/logo) so the page can use it instead of the wordmark.
+  - Yelp link left off the page on purpose because the listing says "Closed"; add it once fixed.
