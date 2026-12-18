@@ -1,6 +1,6 @@
 # Prospect: Heritage Pet Salon Boutique
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/heritage-pet-salon-boutique/
 
