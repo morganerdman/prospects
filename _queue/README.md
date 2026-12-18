@@ -1,6 +1,8 @@
 # Research queue
 
-`businesses.csv` is the list of businesses to research. The first rows are the Saturday walk-in route stops in route order (zone, then stop). After them come the BACKLOG rows (zone = BACKLOG), sorted best lead score first. Grok works top to bottom so the earliest Saturday's mockups are ready first. Morgan can add rows at the bottom anytime.
+`businesses.csv` is the active list: the Saturday walk-in route stops in route order (zone, then stop). Grok works only from this file.
+
+`backlog.csv` holds 1,479 more leads, best score first. Not active. Grok never touches it; Morgan moves rows into `businesses.csv` when he's ready. Grok works top to bottom so the earliest Saturday's mockups are ready first. Morgan can add rows at the bottom anytime.
 
 Columns:
 - `name`, `gbp_link`: business name and Google Maps / Business Profile link
