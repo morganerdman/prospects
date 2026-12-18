@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | Heritage Pet Salon Boutique</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Gloock&family=Yeseva+One&family=Josefin+Sans:wght@600;700&family=Instrument+Sans:wght@400;500;600&family=Jost:wght@400;500;600&family=Spectral:wght@400;500;600&display=swap");
+:root {
+  --color-primary: #211C1D; --color-on-primary: #FFFFFF; --color-accent: #B3242F; --color-on-accent: #FFFFFF;
+  --color-heading: #211C1D; --color-text: #3A3436; --color-muted: #625A5C; --color-page: #FFFFFF;
+  --color-tint: #EEF1E8; --color-line: #D6DBCD; --radius: 4px;
+  --font-heading: "Gloock", "Bodoni 72", Didot, Georgia, serif;
+  --font-body: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-tint); color: var(--color-text); font: 400 1rem/1.5 var(--font-body); -webkit-font-smoothing: antialiased; font-synthesis-weight: none; }
+h1, h2, h3, p { margin: 0; }
+.wrap { width: min(100% - 32px, 1040px); margin: 0 auto; padding: 40px 0 64px; display: grid; gap: 40px; }
+header { display: grid; gap: 8px; }
+header h1 { color: var(--color-heading); font: 400 2.25rem/1.05 var(--font-heading); letter-spacing: -0.01em; }
+header p { color: var(--color-muted); max-width: 64ch; }
+.cameo { width: 54px; height: 60px; border: 1.5px solid var(--color-heading); border-radius: 50%; outline: 1.5px solid var(--color-accent); outline-offset: 4px; margin: 6px 0 4px 6px; }
+section { display: grid; gap: 14px; }
+section > h2 { color: var(--color-heading); font: 400 1.375rem/1.2 var(--font-heading); }
+.opt { display: grid; gap: 10px; padding: 20px; border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-page); }
+.opt.default { border: 2px solid var(--color-accent); }
+.meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; font-size: 0.875rem; color: var(--color-muted); }
+.meta b { color: var(--color-heading); font-size: 0.9375rem; font-weight: 600; }
+.tag { padding: 2px 8px; border-radius: 999px; background: var(--color-accent); color: var(--color-on-accent); font-size: 0.75rem; font-weight: 600; }
+.why { color: var(--color-muted); font-size: 0.9375rem; max-width: 72ch; }
+.why code, .sw code { font: 500 0.75rem/1.2 var(--font-body); color: var(--color-heading); }
+.sample-h { color: var(--color-heading); font-size: clamp(1.75rem, 6vw, 2.875rem); line-height: 1.05; overflow-wrap: anywhere; }
+.sample-b { color: var(--color-text); font-size: 1.0625rem; max-width: 62ch; }
+.sample-b .nm { font-weight: 600; color: var(--color-heading); }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; }
+.sw { display: grid; gap: 4px; font-size: 0.75rem; color: var(--color-muted); }
+.sw i { display: block; height: 48px; border-radius: var(--radius); border: 1px solid rgb(0 0 0 / 0.1); }
+.mini { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 16px; border-radius: var(--radius); font-size: 0.9375rem; }
+.pill { padding: 9px 16px; border-radius: var(--radius); font-weight: 600; font-size: 0.875rem; }
+.demo { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.btn-quote { display: inline-flex; align-items: center; gap: 30px; min-height: 50px; padding: 5px 5px 5px 20px; border-radius: var(--radius); background: var(--color-accent); color: var(--color-on-accent); font: 600 0.9375rem/1.2 var(--font-body); text-decoration: none; }
+.btn-quote::after { content: ""; width: 39px; height: 39px; border-radius: calc(var(--radius) / 2); background: #FFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b1b1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 18px no-repeat; }
+.card { width: min(100%, 320px); padding: 7px 7px 20px; border: 1px solid var(--color-line); border-radius: calc(var(--radius) * 1.5); background: var(--color-page); }
+.card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 38%; border-radius: var(--radius); background: var(--color-line); }
+.card div { display: grid; gap: 7px; padding: 15px 9px 0; }
+.card h3 { color: var(--color-heading); font: 400 1.25rem/1.2 var(--font-heading); letter-spacing: -0.01em; }
+.card p { color: var(--color-muted); }
+.panel { display: grid; gap: 12px; padding: 20px; border-radius: var(--radius); background: var(--color-primary); color: var(--color-on-primary); }
+.hero-demo { display: grid; justify-items: center; gap: 12px; }
+.hero-demo img { width: 150px; aspect-ratio: 1000 / 1080; object-fit: cover; border-radius: 50%; outline: 1.5px solid rgb(255 255 255 / 0.5); outline-offset: 7px; margin: 8px; }
+.notes { font-size: 0.9375rem; color: var(--color-muted); max-width: 72ch; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="cameo" aria-hidden="true"></div>
+    <h1>Heritage Pet Salon Boutique</h1>
+    <p>Brand card for the home page mockup. Defaults are H1 + B1 + C1 (outlined in red). Radius 4px. Logo: none in manual/, so the business name is set as a wordmark in the header font. The oval cameo around the hero photo and the small ovals before each section label come from the poodle-portrait oval in their logo.</p>
+  </header>
+
+  <section>
+    <h2>Header fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>H1 Gloock 400 (single weight)</b><span class="tag">Default</span></div>
+      <p class="sample-h" style="font-family:&quot;Gloock&quot;, &quot;Bodoni 72&quot;, Didot, Georgia, serif;font-weight:400;letter-spacing:-0.01em">Heritage Pet Salon Boutique</p>
+      <p class="why">A sharp, high-contrast salon serif with the precision of a show-poodle trim; polished without feeling stiff.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H2 Yeseva One 400 (single weight)</b></div>
+      <p class="sample-h" style="font-family:&quot;Yeseva One&quot;, Georgia, serif;font-weight:400;letter-spacing:0em">Heritage Pet Salon Boutique</p>
+      <p class="why">Soft, curvy boutique lettering close to the red script &quot;Heritage&quot; in their logo; the most feminine, bows-and-tiaras option.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H3 Josefin Sans 700 / 600</b></div>
+      <p class="sample-h" style="font-family:&quot;Josefin Sans&quot;, Futura, &quot;Century Gothic&quot;, sans-serif;font-weight:700;letter-spacing:-0.01em">Heritage Pet Salon Boutique</p>
+      <p class="why">Vintage geometric capitals like an old beauty-parlor sign, for a cleaner, more modern salon look.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Body fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>B1 Instrument Sans 400 / 500 / 600</b><span class="tag">Default</span></div>
+      <p class="sample-b" style="font-family:&quot;Instrument Sans&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif;line-height:1.5"><span class="nm">Heritage Pet Salon Boutique.</span> Heritage Pet Salon began with a personal love of dogs and a wish for pet care where every pet enjoys each and every visit. Toy poodle grooming and dog baths at 19129 Preston Rd, Tuesday through Saturday.</p>
+      <p class="why">Crisp and neutral, so a dramatic serif headline stays the star; very readable on phones.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B2 Jost 400 / 500 / 600</b></div>
+      <p class="sample-b" style="font-family:&quot;Jost&quot;, Futura, &quot;Century Gothic&quot;, Arial, sans-serif;line-height:1.5"><span class="nm">Heritage Pet Salon Boutique.</span> Heritage Pet Salon began with a personal love of dogs and a wish for pet care where every pet enjoys each and every visit. Toy poodle grooming and dog baths at 19129 Preston Rd, Tuesday through Saturday.</p>
+      <p class="why">Futura-style geometric sans with a classic salon feel; pairs especially well with Josefin Sans.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B3 Spectral 400 / 500 / 600</b></div>
+      <p class="sample-b" style="font-family:&quot;Spectral&quot;, Georgia, serif;line-height:1.6"><span class="nm">Heritage Pet Salon Boutique.</span> Heritage Pet Salon began with a personal love of dogs and a wish for pet care where every pet enjoys each and every visit. Toy poodle grooming and dog baths at 19129 Preston Rd, Tuesday through Saturday.</p>
+      <p class="why">An elegant reading serif for a quieter, long-established boutique tone; easy on older eyes.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Color palettes</h2>
+    <div class="opt default">
+      <div class="meta"><b>C1 Zebra and lipstick</b><span class="tag">Default</span></div>
+      <div class="swatches">
+        <div class="sw"><i style="background:#211C1D"></i><code>#211C1D</code>primary</div>
+        <div class="sw"><i style="background:#B3242F"></i><code>#B3242F</code>accent</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>text on accent</div>
+        <div class="sw"><i style="background:#211C1D"></i><code>#211C1D</code>heading</div>
+        <div class="sw"><i style="background:#3A3436"></i><code>#3A3436</code>text</div>
+        <div class="sw"><i style="background:#625A5C"></i><code>#625A5C</code>muted</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div>
+        <div class="sw"><i style="background:#EEF1E8"></i><code>#EEF1E8</code>tint</div>
+        <div class="sw"><i style="background:#D6DBCD"></i><code>#D6DBCD</code>line</div>
+      </div>
+      <div class="mini" style="background:#211C1D;color:#FFFFFF"><span>Hero and footer panel</span><span class="pill" style="background:#B3242F;color:#FFFFFF">Get Free Quote</span></div>
+      <p class="why">Straight from their logo: black zebra stripes and the lipstick-red &quot;Heritage&quot; script, with the salon&#x27;s sage walls as a pale tint. Hero overlay (photo-behind fallback): <code>rgb(33 28 29 / 0.70)</code>.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C2 Sage salon and lilac</b></div>
+      <div class="swatches">
+        <div class="sw"><i style="background:#34483A"></i><code>#34483A</code>primary</div>
+        <div class="sw"><i style="background:#C9AEE6"></i><code>#C9AEE6</code>accent</div>
+        <div class="sw"><i style="background:#2B1838"></i><code>#2B1838</code>text on accent</div>
+        <div class="sw"><i style="background:#24332A"></i><code>#24332A</code>heading</div>
+        <div class="sw"><i style="background:#33403A"></i><code>#33403A</code>text</div>
+        <div class="sw"><i style="background:#56635B"></i><code>#56635B</code>muted</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div>
+        <div class="sw"><i style="background:#F1EEF4"></i><code>#F1EEF4</code>tint</div>
+        <div class="sw"><i style="background:#DAD3E2"></i><code>#DAD3E2</code>line</div>
+      </div>
+      <div class="mini" style="background:#34483A;color:#FFFFFF"><span>Hero and footer panel</span><span class="pill" style="background:#C9AEE6;color:#2B1838">Get Free Quote</span></div>
+      <p class="why">The sage-green walls behind nearly every photo, deepened, with the lilac of the flower painting in the lobby; calm and spa-like. Hero overlay (photo-behind fallback): <code>rgb(28 40 32 / 0.70)</code>.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C3 Grooming-room blue</b></div>
+      <div class="swatches">
+        <div class="sw"><i style="background:#1B44A0"></i><code>#1B44A0</code>primary</div>
+        <div class="sw"><i style="background:#F6B48C"></i><code>#F6B48C</code>accent</div>
+        <div class="sw"><i style="background:#3B1A08"></i><code>#3B1A08</code>text on accent</div>
+        <div class="sw"><i style="background:#14306E"></i><code>#14306E</code>heading</div>
+        <div class="sw"><i style="background:#2E3548"></i><code>#2E3548</code>text</div>
+        <div class="sw"><i style="background:#535C72"></i><code>#535C72</code>muted</div>
+        <div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div>
+        <div class="sw"><i style="background:#EDF2FB"></i><code>#EDF2FB</code>tint</div>
+        <div class="sw"><i style="background:#D2DCEF"></i><code>#D2DCEF</code>line</div>
+      </div>
+      <div class="mini" style="background:#1B44A0;color:#FFFFFF"><span>Hero and footer panel</span><span class="pill" style="background:#F6B48C;color:#3B1A08">Get Free Quote</span></div>
+      <p class="why">The bright cobalt wall of their grooming room with an apricot button the color of a fresh Pomeranian; the brightest, most cheerful option. Hero overlay (photo-behind fallback): <code>rgb(14 32 80 / 0.70)</code>.</p>
+    </div>
+    <p class="notes">All three pass 4.5:1 on every pair in DESIGN-RULES.md (on-primary on primary, on-accent on accent, text and muted on page and tint, hero text on the photo with its overlay). Lowest pair per palette: C1 5.86, C2 5.49, C3 5.95.</p>
+  </section>
+
+  <section>
+    <h2>Button and card at the chosen radius (4px)</h2>
+    <div class="demo">
+      <div class="panel">
+        <div class="hero-demo"><img src="web/hero-white-standard-poodle-show-cut.jpg" alt="White standard poodle in a show-style trim, in the oval hero cameo"></div>
+        <a class="btn-quote" href="#">Get Free Quote</a>
+      </div>
+      <article class="card">
+        <img src="web/g-01-apricot-toy-poodle.jpg" alt="Apricot toy poodle with a fresh rounded cut, sitting on a stool">
+        <div><h3>Toy Poodle Grooming</h3><p>A full groom and haircut for toy poodles, in the style you ask for.</p></div>
+      </article>
+    </div>
+  </section>
+</div>
+</body>
+</html>
