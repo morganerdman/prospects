@@ -1,12 +1,13 @@
 # Research queue
 
-`businesses.csv` is the list of businesses to research. Morgan adds rows; Grok works through them.
+`businesses.csv` is the list of businesses to research, in Saturday walk-in route order (zone, then stop). Grok works top to bottom so the earliest Saturday's mockups are ready first. Morgan can add rows at the bottom anytime.
 
 Columns:
-- `name`: business name
-- `gbp_link`: Google Business Profile link
-- `status`: blank = not started. Grok sets `RESEARCHED`, `SKIP` (has a decent website), `BLOCKED` (captcha/bot check), or `FAILED` (with notes)
+- `name`, `gbp_link`: business name and Google Maps / Business Profile link
+- `zone`, `saturday`, `stop`: which walk-in route and visit order
+- `city`, `niche`, `website`: from the lead scrape (`website` is blank if they had none)
+- `status`: blank = not started. Grok sets `RESEARCHED`, `SKIP` (has a current, decent website), `BLOCKED` (captcha/bot check), or `FAILED` (with notes)
 - `slug`: the business's folder name, filled in by Grok
 - `notes`: anything Grok wants Morgan to know
 
-Add new rows at the bottom with `status` blank. Never reorder or delete rows that already have a status.
+Never reorder or delete rows that already have a status.
