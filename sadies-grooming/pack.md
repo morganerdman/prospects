@@ -1,6 +1,6 @@
 # Prospect: Sadie's Grooming
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/sadies-grooming/
 
@@ -138,49 +138,72 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Colors:
-- Header font:
-- Body font:
-- Corner radius:
-- Logo:
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Young Serif 400 (only weight; tracking -0.01em)
+- Body font in use: Figtree 400, 500, 600
+- Colors in use: primary #0F4D4A (deep salon teal), accent #F59BB5 (bow pink), heading #0F3533, text #2C3E3C, tint #E6F5F0. Source: palette C1
+- Corner radius: 14px (cards 21px; hero and about photos use an arch top)
+- Logo: none, use wordmark (Facebook logo is 200px, reference only; ask for the original file)
+
+## Style options (Morgan picks one of each on the review page)
+- H1: Young Serif | Chunky, friendly serif that reads like a hand-painted sign on a neighborhood shop: cozy, not corporate.   H2: Fredoka | Soft rounded letters that echo the bath bubbles in their own logo; the most playful of the three.   H3: Bricolage Grotesque | Crisp grotesque with quirky ink-trap details: modern and tidy, for a cleaner salon look.
+- B1: Figtree | Warm, open geometric sans that stays easy to read on a phone and pairs softly with a chunky serif.   B2: Karla | Slightly quirky grotesque with a homemade feel that suits a small, personal shop.   B3: Atkinson Hyperlegible | Built for legibility; the safest choice for older pet owners reading hours and phone numbers.
+- C1 "Salon mint and bow pink": primary #0F4D4A, accent #F59BB5 (text #2A0E18), heading #0F3533, text #2C3E3C, muted #4A615E, page #FFFFFF, tint #E6F5F0, line #C9E4DB, overlay rgb(8 40 38 / 0.66) | Taken from the salon itself: the mint walls in nearly every photo, deepened to teal, with the pink of the bows they put on dogs.
+- C2 "Logo brown and bubble blue": primary #5B3222, accent #8CCBEB (text #1E2A33), heading #3E2218, text #3B302B, muted #665650, page #FFFFFF, tint #EEF6FB, line #D3E4EE, overlay rgb(43 22 14 / 0.64) | Pulled from their Facebook logo: chocolate paw prints and light-blue bath bubbles, so the page matches the brand customers already know.
+- C3 "Bandana navy and marigold": primary #1F3A68, accent #F2B632 (text #1C1A12), heading #172B4D, text #2E3645, muted #535E76, page #FFFFFF, tint #F0F3F9, line #D5DCEA, overlay rgb(15 28 52 / 0.64) | The navy of the paw-print bandanas (and Dallas navy) with a sunny marigold button: bolder and more local-sports confident.
+- Contrast (WCAG, all pairs in DESIGN-RULES.md): C1 min 5.18, C2 min 5.21, C3 min 5.15 (lowest pair in each is hero text over the overlay on a white pixel; phones only, desktop hero text sits on solid primary).
 
 ## Hero
-- Headline:
-- Subhead:
-- Hero image:
+- Headline: Dog and cat grooming on Greenville Avenue in Dallas
+- Subhead: Baths, haircuts, nail trims and teeth brushing, Monday through Saturday at 12101 Greenville Ave.
+- Hero image: web/hero-white-dog-standing.jpg (from photos/07-white-maltese-standing.jpg). Photo sits beside the text in an arch frame from 810px up, behind the text with the overlay on phones.
 
 ## Page content
-- Service areas:
-- Testimonials on page (1 to 2):
+- Service areas: Dallas, Richardson, Garland, Plano (Yelp service area MISSING, so nearby cities around 12101 Greenville Ave, 75243)
+- Testimonials on page (1 to 2): "This place is super cozy & gives family oriented vibes! Super affordable & my pup Nola was super happy when I picked her up! Groomed, soft coat, nails trimmed, teeth brushed & smelled great 😊 thanks Sadie’s grooming, you all will be Nola’s new spot💖" - Shine J. (Google); "Great local groomer, staff is friendly and loves dogs. They do all the little things right, they’re prompt, and are good with my pugs." - Alex Dorris W. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name:
-- License line:
-- Email:
-- Thumbtack:
-- Trust stat 2:
-- Trust stat 3:
+- Legal name: MISSING (display name used)
+- License line: MISSING
+- Email: sadiesgrooming@gmail.com (Facebook page, match confirmed in Research notes)
+- Thumbtack: none found
+- Trust stat 2: MISSING (Yelp Established in MISSING)
+- Trust stat 3: MISSING (Yelp rating 3.9 is under 4.5)
 
 Written by designer:
-- Page title:
-- Page description:
-- Services heading:
-- Service blurbs:
-- About heading:
-- About body:
-- Footer tagline:
+- Page title: Pet Groomer in Dallas, TX | Sadie's Grooming
+- Page description: Sadie's Grooming is a pet groomer at 12101 Greenville Ave in Dallas, rated 4.7 from 64 Google reviews. Call (469) 857-3097.
+- Services heading: Grooming for | dogs and cats
+- Service blurbs: 1. Nails trimmed short and neat. 2. Your dog's teeth brushed while they're in for a visit. 3. Ear cleaning for cats, not just dogs. 4. (blank, only 3 services in the pack)
+- About heading: A neighborhood groomer on Greenville Ave
+- About body: Sadie's Grooming is a pet groomer at 12101 Greenville Ave, Suite 120, in Dallas. We specialize in pet grooming, from baths and haircuts to ear cleaning, nail trims and more, for dogs and cats. We're open Monday through Saturday, and customers rate us 4.7 from 64 Google reviews. (Sources: Google address, hours and rating; Facebook description, used because Google has none; cats from the Google review tag "cat ear cleaning".)
+- Footer tagline: Pet grooming for dogs and cats on Greenville Ave in Dallas, Monday through Saturday.
 - FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities):
+  1. What are your hours? | Monday to Friday 8:30 AM to 3 PM, and Saturday 8 AM to 4 PM. We're closed on Sunday. (Google hours)
+  2. Where are you located? | 12101 Greenville Ave, Suite 120, Dallas, TX 75243. (Google address)
+  3. What services do you offer? | Pet grooming from baths and haircuts to ear cleaning, anal glands and nail trims, plus dog teeth brushing and cat ear cleaning. (Facebook description + Services list)
+  4. Do you groom cats? | Yes. Cat ear cleaning is one of our services. Call (469) 857-3097 to ask about your cat. (Services list)
 
 Photo picks (path + short description; a photo can be reused):
-- Services:
-- About:
-- Gallery, up to 6:
-- Hero image description:
+- Services: 1. web/service-nail-trim-pug.jpg (photos/02-pug-orange-bandana.jpg) | A pug in an orange bandana sitting on a rug after a visit 2. web/service-teeth-shih-tzu.jpg (photos/06-shih-tzu-on-bed.jpg) | A happy shih tzu with its tongue out lying on a blanket 3. none: no cat photo exists in any source, so the card shows a paw tile instead of a dog photo 4. (no 4th service)
+- About: web/about-cuddle.jpg (photos/08-groomer-holding-dog.jpg) | A man in a Dallas Cowboys shirt cuddling a small white dog with a blue bow in the salon
+- Gallery, up to 6: web/gallery-1-yorkie.jpg (yelp-photos/15-yorkie-groomed.jpg), web/gallery-2-pug-blue-bandana.jpg (photos/04-pug-blue-bandana.jpg), web/gallery-3-pink-bow.jpg (yelp-photos/01-maltese-pink-bow.jpg), web/gallery-4-easter.jpg (yelp-photos/02-white-dog-easter-setup.jpg), web/gallery-5-cavaliers.jpg (yelp-photos/12-two-cavalier-christmas.jpg, white side bars trimmed), web/gallery-6-husky.jpg (fb-photos/02-husky-blue-bandana-car-2.jpg) | Dogs in bandanas and bows after grooming at Sadie's Grooming
+- Hero image description: A freshly groomed white dog in a polka-dot bandana standing on its hind legs in the mint-green salon
 
 ## Pitch notes (not on the page)
-- What their web presence is missing:
-- Hook to open with:
+- What their web presence is missing: No website at all. Google lists none, and the old business.site page third-party directories still link to returns 404 (a June 2026 Google review even says a website link sent them to a virus site). No online booking, no services or price list anywhere (Google profile has no Services section, Yelp has no services, specialties or history), and their best asset, the holiday photo setups and branded bandanas, only lives in scattered Yelp and Google photos.
+- Hook to open with: "You showed up in 3,761 Yelp searches with no website to send people to, and the last link people found for you went to a 404 (one reviewer says a virus site). Here's what Sadie's could look like instead."
 - Questions to ask in person:
+  - Is the name "Sadie's Grooming" with the apostrophe? Facebook shows "Sadies grooming".
+  - Who is Sadie / who owns the shop? (no owner name anywhere; we'd love a line about them on the About section)
+  - Do you have the original logo file? Facebook only has a 200px copy, so the mockup uses a wordmark.
+  - What's the full services list and pricing? Google has no Services section; Facebook lists baths, haircuts, ear cleaning, anal glands and nail trimming. Want those as service cards instead of the review tags?
+  - Do you groom cats beyond ear cleaning (baths, nail trims)? Any cat photos we could use?
+  - Did your Google website link ever point somewhere odd? A June 2026 Google review says it led to a virus site; worth checking the profile.
+  - Do you take appointments by phone only, or walk-ins? Any year you opened, to show as a trust stat?
+  - Are hours still Mon-Fri 8:30-3 and Sat 8-4? (Older directories show 8-4 weekdays.)
+  - Is the email sadiesgrooming@gmail.com (from Facebook) the one to put on the site?
+  - Yelp search tags people use to find you include Cat Grooming, Yorkie Groomer, Goldendoodle Groomer, Affordable Dog Grooming: are those services you want to be found for?
