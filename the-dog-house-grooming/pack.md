@@ -1,6 +1,6 @@
 # Prospect: The Dog House Grooming
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/the-dog-house-grooming/
 
@@ -161,49 +161,71 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Colors: {{primary #HEX}}, {{secondary #HEX}}. Source: {{logo in manual/ / proposed}}
-- Header font: {{Google Font + weight}}
-- Body font: {{Google Font + weights}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Fredoka 700 (H1) / 600 (other headings, wordmark)
+- Body font in use: Figtree 400, 500, 600
+- Colors in use: primary #1D2B4E, accent #C42430 (heading #17213D, text #2E3446, tint #EEF2F8). Source: palette C1
+- Corner radius: 14px
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is the neon "The Dog House / All Breed Grooming" sign, used only as color and type reference)
+
+## Style options (Morgan picks one of each on the review page)
+- H1: Fredoka 700/600 | Rounded, heavy letters like the neon-tube lettering on their Dog House sign.   H2: Alfa Slab One 400 | Sign-painter slab, like an old neighborhood barber or grooming shop window.   H3: Bricolage Grotesque 800/700 | Quirky modern grotesque for a fresher, more boutique take.
+- B1: Figtree 400/500/600 | Clean and warm, round shapes that sit well next to Fredoka.   B2: Atkinson Hyperlegible 400/700 | Maximum legibility, easy reading for customers of every age.   B3: Source Serif 4 400/600 | Friendly book serif for a warmer, hometown-shop feel.
+- C1 Barber pole: primary #1D2B4E, accent #C42430 (text on it #FFFFFF), heading #17213D, text #2E3446, muted #555F74, page #FFFFFF, tint #EEF2F8, line #D4DBE7, overlay rgb(20 29 52 / 0.64) | Navy and sign red from the barber pole on their neon logo.
+- C2 Neon on brick: primary #5C1A1E, accent #F4B13A (text on it #2B1110), heading #41141A, text #3B2C2C, muted #6C5856, page #FFFFFF, tint #FBEFEC, line #EBD5D0, overlay rgb(48 12 16 / 0.64) | Dark brick red with a bulb-amber button, their neon sign on a brick wall.
+- C3 Lobby tile: primary #1E4A3E, accent #C7843A (text on it #1D1A15), heading #173A31, text #2E3A35, muted #566660, page #FFFFFF, tint #E9F2EE, line #CCDDD5, overlay rgb(16 42 35 / 0.66) | The shop's interior: green trim, mint counter, caramel squares of the checkered floor.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (min ratios: C1 5.09, C2 5.50, C3 5.07).
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Dog and cat grooming in Garland, TX
+- Subhead: Full grooms, baths, haircuts and nail trims at 1456 Belt Line Rd, open Tuesday through Saturday.
+- Hero image: web/g-08-salon-lobby-interior.jpg (from photos/08-salon-lobby-interior.jpg, 1440px, the only source 1200px+ wide). Composition: photo beside the copy (right half on desktop, band above the copy on mobile), copy on the solid primary panel, barber-pole stripe along the bottom edge.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Garland, Richardson, Plano, Sachse (from Yelp's service area list; Dallas and Wylie left off to keep 4)
+- Testimonials on page (1 to 2): "My baby Guerro only knows Dog House Grooming! The front desk is so sweet and we have never had a bad experience here. The standard at this place is exceptional, they treat you like family. I’ve been a customer for over 4 years and I don’t plan on changing that ever 🐶❤️" - Gloria M. (Google); "We take our Standard Poodle here and they are always very attentive and accommodating to our schedule. His cut looks professional and I definitely recommend them!" - David G. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: The Dog House Grooming
+- License line: MISSING
+- Email: doghousegrooming100@gmail.com (Facebook, confirmed match; Google lists none)
+- Thumbtack: none found
+- Trust stat 2: MISSING (Yelp rating 4.2 is under 4.5; no Yelp "Established in")
+- Trust stat 3: MISSING
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Pet Grooming in Garland, TX | The Dog House Grooming
+- Page description: Dog and cat grooming on Belt Line Rd in Garland, TX: full grooming, baths, haircuts and nail trims. Call (972) 675-9769.
+- Services heading: Baths, cuts | and full grooms
+- Services on page: 1. Full Grooming 2. Bath and Groom Only 3. Pet Haircut (Yelp Services Offered, in the pack's order) 4. Nail Trimming (Google review tag "nail trimming", 12 mentions, next source in the fallback order)
+- Service blurbs: 1. A bath and a full haircut in one visit, for dogs big and small. 2. A bath and tidy-up for when your dog doesn’t need a full cut. 3. A haircut in the length and style you ask for. 4. Long nails trimmed short and neat.
+- About heading: A grooming shop on Belt Line Road
+- About body: The Dog House Grooming offers dog and cat grooming in Garland, with supplies and accessories for sale in the shop. It’s run by owner Robert and open Tuesday through Saturday at 1456 Belt Line Rd. (Sources: Facebook description "Dog and Cat Grooming -- Supplies and Accessories", Google has none; owner Robert from Google owner replies per Yelp Owner field; Google hours and address.)
+- Footer tagline: Dog and cat grooming, supplies and accessories in Garland, TX.
+- FAQ 1: When are you open? | Tuesday 7 AM to 6:30 PM, and Wednesday through Saturday 8 AM to 6:30 PM. Closed Sunday and Monday. (Google hours)
+- FAQ 2: What grooming services do you offer? | Full grooming, bath and groom only, and pet haircuts. (Yelp Services Offered)
+- FAQ 3: Do you groom cats? | Yes. The Dog House offers dog and cat grooming. (Facebook description)
+- FAQ 4: Is the shop wheelchair accessible? | Yes. There’s accessible parking near the entrance and an ADA-compliant main entrance. (Yelp amenities; Google attributes agree)
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/g-01-groomed-black-doodle.jpg (photos/01-groomed-black-doodle.jpg) | Black doodle with a fresh full groom 2. web/g-02-white-maltese-blue-bow.jpg (photos/02-white-maltese-blue-bow.jpg) | Fluffy white Maltese with a blue bandana after a bath 3. web/g-06-pomeranian-red-bandana.jpg (photos/06-pomeranian-red-bandana.jpg) | Pomeranian with a short haircut and a red bandana 4. web/y-07-small-dog-nail-trim.jpg (yelp-photos/07-small-dog-nail-trim.jpg) | Happy Chihuahua mix in the car after a nail trim
+- About: web/y-21-groomer-doodle-table.jpg (yelp-photos/21-groomer-doodle-table.jpg) | A groomer brushing a red doodle on the grooming table
+- Gallery, up to 6: web/g-03-two-fluffy-white-dogs.jpg (photos/03), web/g-05-schnauzer-pink-bandana.jpg (photos/05), web/y-14-standard-poodle-cut.jpg (yelp-photos/14), web/y-23-white-cat-groomed-bandana.jpg (yelp-photos/23), web/g-07-two-dogs-red-bandanas.jpg (photos/07), web/y-38-two-white-westies-rug.jpg (yelp-photos/38) | Dogs and a cat after grooming at The Dog House Grooming
+- Hero image description: The Dog House Grooming lobby, with leashes, collars, beds and treats on the walls
+- web/ total: 1.8 MB, 12 images (hero 1440px, others at source size up to 1152px, JPEG q80 progressive)
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: No website at all (none on Google, Facebook or Yelp, and web search finds only directories). No online booking, no services or price list anywhere, and Google has no Services list, so customers piece it together from Yelp and reviews. Facebook's recent posts are holiday graphics and memes rather than grooming work.
+- Hook to open with: "You showed up in 3,886 Yelp searches and have 296 Google reviews, and there's no website to send any of those people to. Robert, here's what one would look like for The Dog House."
+- Questions to ask in person:
+  - Which name do you want on the site: "The Dog House Grooming" (Google), "The Dog House" (Yelp, Facebook) or "The Dog House All Breed Grooming" (Facebook handle and neon sign)?
+  - Should the address show "Ste 100"? Facebook and Yelp include it; Google doesn't.
+  - Customers mention both "Rick" and "Robert": is that the same person? Happy to name the owner and groomers on the site.
+  - What year did you open? One Yelp reviewer says they've been coming since 1996 when you were on Forest Lane. A confirmed year would make a strong trust stat ("Since 19xx").
+  - Do you still groom cats? (Facebook says dog and cat grooming; the page says so too.)
+  - Nail trims: is walk-in OK without an appointment (one Yelp review says so)? Add-ons like teeth cleaning and nail filing (another Yelp review mentions them)? Any prices you'd like listed?
+  - Can we get a year-round photo of the shop and your own logo file? The hero is the lobby with Christmas decorations, and the only logo we have is a 512px picture of the neon sign.
+  - Is doghousegrooming100@gmail.com the best email for quote requests?
