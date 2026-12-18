@@ -1,6 +1,6 @@
 # Prospect: {{BUSINESS_NAME}}
 
-Status: {{RESEARCHED / BLOCKED / SKIP / DESIGNING / BUILT / QA IN PROGRESS / QA FAILED / READY FOR REVIEW / NEEDS MORGAN / LOGO ADDED / FINAL / SENT}}
+Status: {{RESEARCHED / BLOCKED / SKIP / DESIGNING / BUILT / QA IN PROGRESS / QA FAILED / READY FOR REVIEW / NEEDS MORGAN / FINAL / SENT}}
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/{{slug}}/
 
@@ -90,11 +90,19 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Colors: {{primary #HEX}}, {{secondary #HEX}}. Source: {{logo in manual/ / proposed}}
-- Header font: {{Google Font + weight}}
-- Body font: {{Google Font + weights}}
+- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
+- Header font in use: {{Google Font + weight}}
+- Body font in use: {{Google Font + weights}}
+- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
 - Corner radius: {{px}}
 - Logo: {{manual/logo file / none, use wordmark}}
+
+## Style options (Morgan picks one of each on the review page)
+- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
+- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
+- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
+- C2: {{hexes}} | {{why}}
+- C3: {{hexes}} | {{why}}
 
 ## Hero
 - Headline: {{headline with trade + city}}

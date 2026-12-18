@@ -10,19 +10,19 @@ Two agents share this repo and hand off through the `Status:` line at the top of
 
 ## Status flow
 ```
-RESEARCHED -> DESIGNING -> BUILT -> QA IN PROGRESS -> READY FOR REVIEW -> (Morgan) LOGO ADDED -> FINAL -> SENT
+RESEARCHED -> DESIGNING -> BUILT -> QA IN PROGRESS -> READY FOR REVIEW -> (Morgan approves in _review/approvals.md) -> FINAL -> SENT
                                                   \-> QA FAILED -> (Claude fixes) -> BUILT
                          after 2 failed fixes -> NEEDS MORGAN
 ```
 Grok sets: RESEARCHED, BLOCKED, SKIP, QA IN PROGRESS, READY FOR REVIEW, QA FAILED.
 Claude sets: DESIGNING, BUILT, NEEDS MORGAN, FINAL.
-Morgan sets: LOGO ADDED, SENT.
+Morgan sets: SENT. He approves styles by adding lines to `_review/approvals.md`.
 Never change a status that isn't yours to pick up.
 
 ## A pipeline run
 1. `git pull --rebase`.
 2. Pick up, in this order, at most 10 businesses per run. Build them in parallel with subagents when you can, one business per subagent; each subagent follows "Building a mockup" and pushes only its own business folder:
-   - `LOGO ADDED` -> re-skin (see below), set `FINAL`.
+   - Approvals: every line in `_review/approvals.md` without `# applied` whose business is READY FOR REVIEW or FINAL -> apply it (see "Applying an approval"), set `FINAL`, and append `# applied YYYY-MM-DD` to the line.
    - `QA FAILED` -> if `QA attempts` is already 2, set `NEEDS MORGAN` and stop on it. Otherwise read `qa.md`, fix every listed problem (in `index.html`, and in the pack if a fact was wrong there), add 1 to `QA attempts`, set `BUILT`.
    - `RESEARCHED` -> build (see below), set `BUILT`.
 3. Rebuild `_review/index.html` (see below).
@@ -45,11 +45,19 @@ Inputs: `_template/template.html`, `_template/TOKENS.md`, `_template/DESIGN-RULE
 9. **Web images.** Save resized copies into `<slug>/web/` and point the image tokens there: hero max 1920px wide, everything else max 1200px, JPEG quality ~80. Owners open these on phones, so keep the page light.
 10. **Logo.** If `manual/` has a file named `logo` (SVG or PNG), use it and pull brand colors from it. Otherwise use a clean wordmark in the header font. Never put `fb-logo-source` on the page; it's a low-res reference only.
 11. **Design.** Follow `DESIGN-RULES.md`: locked sections stay locked, brand/type/radius/hero treatment are your call for this business. Never use Inter. Every token in `TOKENS.md` gets filled or blanked; no `{{` may remain.
-12. **Fill Part 2 of `pack.md`**, write `<slug>/index.html`, and write `<slug>/brand-card.html`: color swatches with hex, both fonts set in the business name, a sample button and card at the chosen radius, one line on why.
-13. **Pitch notes.** Fill "What their web presence is missing", a one-line hook, and questions to ask in person. Use Yelp search appearances ("you showed up in 2,910 Yelp searches with no website to send people to"), the owner's name if known, and any listing errors from Research notes. These never go on the page.
+12. **Style options.** Choose 3 header fonts (H1-H3), 3 body fonts (B1-B3), and 3 color palettes (C1-C3) that fit this business. Each palette fills every `--color-*` value and `--hero-overlay` and passes the contrast pairs in `DESIGN-RULES.md`. Make them genuinely different directions, not three shades of one idea. If `manual/` has a logo at build time, C1-C3 are all derived from it. Never Inter. Build the page with H1 + B1 + C1 as the default (your top pick).
+    In `index.html`, add a `<script type="application/json" id="style-options">` holding all 9 options, and a small script that, only when the URL has `?h=`, `&b=`, `&c=` params, loads those Google Fonts and swaps the font and color variables. With no params, the page loads only the default fonts and behaves exactly as built.
+13. **Fill Part 2 of `pack.md`** (including the Style options section), write `<slug>/index.html`, and write `<slug>/brand-card.html`: every header font and body font set in the business name, every palette as swatches with hex, a sample button and card at the chosen radius, and one line on why for each option.
+14. **Pitch notes.** Fill "What their web presence is missing", a one-line hook, and questions to ask in person. Use Yelp search appearances ("you showed up in 2,910 Yelp searches with no website to send people to"), the owner's name if known, and any listing errors from Research notes. These never go on the page.
 
-## Re-skin (LOGO ADDED)
-Morgan has dropped `logo` into `manual/`. Swap the wordmark for the logo, re-derive brand colors from it, check contrast pairs in `DESIGN-RULES.md`, update brand-card.html and Part 2 Brand. Change nothing else. Set `FINAL`. Morgan may also ask for this directly in chat; same steps.
+## Applying an approval
+`_review/approvals.md` lines look like `<slug>: h=2 b=1 c=3`. For that business:
+1. Make H2 the header font and B1 the body font in the BRAND BLOCK, and update the `@import`.
+2. Colors: if `manual/` has a file named `logo` (SVG or PNG), swap the wordmark for the logo and derive the colors from it. Otherwise use palette C3. Check the contrast pairs in `DESIGN-RULES.md` either way.
+3. Keep the `style-options` script so the review page still works, but make the approved choice the default.
+4. Update Part 2 Brand in the pack (record the approved choice) and brand-card.html. Change nothing else on the page.
+5. Set `FINAL`, append `# applied YYYY-MM-DD` to the approval line.
+Morgan may also ask for this directly in chat; same steps.
 
 ## Review page
 Rebuild `_review/index.html` on every run that changed anything. Three groups, newest first:
@@ -57,7 +65,11 @@ Rebuild `_review/index.html` on every run that changed anything. Three groups, n
 2. **Needs Morgan** (NEEDS MORGAN), with the last qa.md problems listed
 3. **Final** (FINAL)
 
-One row per business: name, city, live mockup link (`https://morganerdman.github.io/prospects/<slug>/`), the brand card embedded or linked, the pack's pitch notes, and a link to its folder on GitHub. No build step, plain HTML. Never use Inter.
+One row per business: name, city, live mockup link (`https://morganerdman.github.io/prospects/<slug>/`), the pack's pitch notes, and a link to its folder on GitHub.
+
+For each READY FOR REVIEW business, add a style picker: three rows of buttons (H1-H3 showing each font's name set in that font, B1-B3 the same, C1-C3 as swatch strips) next to an iframe of the live mockup. Clicking a button reloads the iframe with `?h=&b=&c=` so Morgan sees the real page in that combo. Under it, show the approval line for the current selection (`<slug>: h=2 b=1 c=3`) with a Copy button, plus a "Copy all selections" button at the top of the page that copies one line per business. Link to `_review/approvals.md` on GitHub (https://github.com/morganerdman/prospects/edit/main/_review/approvals.md) so Morgan can paste and commit.
+
+No build step, plain HTML. Never use Inter. Mobile friendly.
 
 ## Never
 - Touch `_template/` unless Morgan asks.
