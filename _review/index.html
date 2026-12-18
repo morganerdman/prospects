@@ -1,5 +1,60 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Prospect review</title>
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
-<style>body{font-family:'Public Sans',system-ui,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;color:#1b1b1f}h1{font-weight:600}p{color:#555}</style></head>
-<body><h1>Prospect review</h1><p>No mockups ready yet. The hourly build fills this page as businesses pass QA.</p></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Prospect review</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&amp;display=swap">
+<style>
+:root{--ink:#1b1b1f;--muted:#5b6470;--line:#dde1e6;--tint:#f4f6f9;--on:#1f4ed8}
+*{box-sizing:border-box}body{margin:0;font:400 1rem/1.5 'Public Sans',system-ui,sans-serif;color:var(--ink);background:#fff}
+.wrap{max-width:1200px;margin:0 auto;padding:24px 16px 80px}
+h1{font-weight:600;margin:0 0 4px}h2{font-weight:600;margin:40px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}h3{margin:0;font-weight:600}
+.count{font-size:.875rem;color:var(--muted);font-weight:400}.muted,.empty{color:var(--muted);margin:0}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+a{color:var(--on)}.links{display:flex;flex-wrap:wrap;gap:16px;margin:6px 0 0}
+button{font:inherit;cursor:pointer;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+button[aria-pressed=true]{border-color:var(--on);box-shadow:inset 0 0 0 1px var(--on);background:#eef3ff}
+.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.biz{border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0}
+.picker{display:grid;gap:16px;margin-top:16px}.choices{display:grid;gap:10px;align-content:start}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.axis{width:60px;font-size:.875rem;color:var(--muted)}
+.sw{display:inline-flex;margin-right:8px;vertical-align:middle}.sw i{width:16px;height:20px}
+.approve{display:flex;flex-wrap:wrap;gap:8px;align-items:center}code{padding:10px 12px;background:var(--tint);border-radius:8px;font-size:.9375rem}
+.frame{border:1px solid var(--line);border-radius:8px;overflow:hidden;height:70vh;min-height:480px}iframe{width:100%;height:100%;border:0}
+details{margin-top:12px}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.notes{margin:0;padding-left:20px}.notes li{margin:4px 0}pre.qa{white-space:pre-wrap;background:var(--tint);padding:12px;border-radius:8px;font-size:.875rem;overflow-wrap:anywhere}
+.status{min-height:1.5em;color:var(--muted);font-size:.875rem}
+@media (min-width:960px){.picker{grid-template-columns:minmax(0,380px) minmax(0,1fr)}.frame{height:760px}}
+</style></head>
+<body><div class="wrap">
+<div class="top"><div><h1>Prospect review</h1><p class="muted">Pick a header font, body font and palette for each mockup, copy the lines, then paste them into <a href="https://github.com/morganerdman/prospects/edit/main/_review/approvals.md" target="_blank" rel="noopener">_review/approvals.md</a> and commit.</p></div>
+<div><button type="button" class="primary" id="copy-all">Copy all selections</button><p class="status" role="status" id="status"></p></div></div>
+<section><h2>Ready for review <span class="count">0</span></h2><p class="empty">Nothing is waiting for review right now. Mockups land here once QA passes them.</p></section><section><h2>Needs Morgan <span class="count">0</span></h2><p class="empty">Nothing needs you right now.</p></section><section><h2>Final <span class="count">0</span></h2><p class="empty">No approved mockups yet.</p></section>
+</div>
+<script>
+(function(){
+  var status=document.getElementById("status");
+  function copy(text){
+    function done(){status.textContent="Copied "+text.split("\n").length+" line(s).";}
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(done,fallback);else fallback();
+    function fallback(){var t=document.createElement("textarea");t.value=text;document.body.appendChild(t);t.select();try{document.execCommand("copy");done();}catch(e){status.textContent="Copy failed. Select the text and copy it by hand.";}t.remove();}
+  }
+  document.querySelectorAll(".biz").forEach(function(biz){
+    var slug=biz.dataset.slug,sel={h:1,b:1,c:1},frame=biz.querySelector("iframe"),line=biz.querySelector(".line");
+    if(!frame)return;
+    biz.querySelectorAll("button[data-axis]").forEach(function(btn){
+      btn.addEventListener("click",function(){
+        var a=btn.dataset.axis;sel[a]=+btn.dataset.v;
+        biz.querySelectorAll('button[data-axis="'+a+'"]').forEach(function(b){b.setAttribute("aria-pressed",b===btn);});
+        frame.src=frame.dataset.base+"?h="+sel.h+"&b="+sel.b+"&c="+sel.c;
+        line.textContent=slug+": h="+sel.h+" b="+sel.b+" c="+sel.c;
+      });
+    });
+    biz.querySelector(".copy").addEventListener("click",function(){copy(line.textContent);});
+  });
+  document.getElementById("copy-all").addEventListener("click",function(){
+    var lines=[].map.call(document.querySelectorAll(".biz .line"),function(l){return l.textContent;});
+    if(!lines.length){status.textContent="Nothing to copy yet.";return;}
+    copy(lines.join("\n"));
+  });
+})();
+</script>
+</body></html>
