@@ -1,6 +1,6 @@
 # Prospect: The Bully Stop DTX
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/the-bully-stop-dtx/
 
