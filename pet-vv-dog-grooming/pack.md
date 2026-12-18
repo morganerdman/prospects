@@ -56,14 +56,17 @@ none
 ## Yelp business (from Yelp scrapers)
 - Page link: https://www.yelp.com/biz/v-v-dog-grooming-plano
 - Rating: 3.7 from 6 Yelp reviews
-- Categories: Pet Groomers (parent categories: Pets, Pet Services)
+- Categories: Pet Groomers, Pets, Pet Services (parent categories: Pets, Pet Services)
 - Phone: (646) 618-9385
 - Hours: Mon-Fri 8:30 AM-5:30 PM, Sat 8:30 AM-5:00 PM, Sun 10:00 AM-5:00 PM
 - Services Offered: Bath and groom only, Full grooming, Pet haircut (Full body trim, Sanitary trim); Yelp backend service tags (via axlymxp): Deshedding, Blow Drying, Full-Service Grooming, Bath, Sanitary Trim, Body Trimming, Anal Gland Expression, Ear Cleaning, Coat Conditioning, Brushing, Paw Pad Trimming, Eye Cleaning, Finishing Spray, Teeth Brushing, Dematting, Paw Cleaning, Nail Trimming
 - Specialties: Dog grooming daycare bathing. We do boarding also.
 - History: MISSING
 - Established in: MISSING
-- Owner: Qiuping L. (listed as OWNER replying to a Yelp review; no bio on profile)
+- Owner: Qiuping L. (from owner's Yelp review reply; no bio on profile)
+- Service area: Plano, TX 75023, Plano, TX 75025, Plano, TX 75093, TX 75002
+- Search appearances: 2910
+- Related search tags: Flea Bath, Dog Grooming, Dog Nail Trim, Doggie Day Care, Anal Gland Expression, Groomer, Goldendoodle Groomer, Dog Hotel, Dog Boarding, Dog Nail Clipping, Self Dog Wash, Dog Daycare, Body Trimming, Cat Grooming Services, Doodle Groomer, Diy Dog Wash, Dog Spa, Shih Tzu Groomer, Yorkie Groomer
 - Amenities / attributes: MISSING
 - Menu / pricing: MISSING
 
