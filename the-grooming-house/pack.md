@@ -1,6 +1,6 @@
 # Prospect: The Grooming House
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/the-grooming-house/
 
@@ -107,57 +107,80 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Averia Serif Libre 700
+- Body font in use: Rosario 400, 500, 600 (lining figures switched on so phone numbers and hours are easy to read)
+- Colors in use: primary #2D3565, accent #F2A154 (text on it #2A1A0C), hero panel #CBD8F6, heading #232A54, text #363B55, tint #EEF2FC. Source: palette C1
+- Corner radius: 6px
+- Logo: none, use wordmark (manual/ is empty; no Facebook logo found)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Averia Serif Libre 700 | A serif with every edge gently softened, like a coat after a blow-dry; homey and calm.   H2: Sansita 800/700 | Bouncy, brush-lettered shapes; the playful option, close in mood to the printed bandanas.   H3: Philosopher 700 | Flared, unhurried day-spa letters; leans on the spa experience in their Google description.
+- B1: Rosario 400/500/600 | Quiet humanist sans with slightly tapered strokes that carries on the softness of the heading.   B2: Nunito Sans 400/500/600 | Round, open and casual; a natural partner for Sansita.   B3: Overpass 400/500/600 | Based on road-sign lettering: the crispest and clearest at small sizes.
+- C1 Blue wall, apricot coat: primary #2D3565, accent #F2A154 (text on it #2A1A0C), heading #232A54, text #363B55, muted #5A607C, page #FFFFFF, tint #EEF2FC, line #CFD7EE, hero panel #CBD8F6, overlay rgb(203 216 246 / 0.85) | The cool, pale light on their grooming-room wall with a button the color of the apricot coat in front of it.
+- C2 Rain-cloud bandana: primary #24485A, accent #74304C (text on it #FFFFFF), heading #1B3744, text #30434C, muted #546871, page #FFFFFF, tint #FBF0F2, line #E8D3D8, hero panel #F6D3D8, overlay rgb(246 211 216 / 0.85) | The rain-cloud bandana in their photos: slate blue cloth, dark plum clouds, tiny pink hearts.
+- C3 Cabin in the pines: primary #47291D, accent #F4C542 (text on it #2B1A10), heading #3A2117, text #46382F, muted #6A5B51, page #FFFFFF, tint #EDF4EE, line #CFDDD2, hero panel #C5DCCB, overlay rgb(197 220 203 / 0.85) | The log cabins on the bandana in the main photo: brown logs, pale pine green, lit yellow windows.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (lowest pair: C1 5.51, C2 5.24, C3 5.82; hero text on its panel: C1 9.6, C2 9.1, C3 10.3). Each palette also sets --color-hero (the pale hero panel), and each header option sets --h-scale (evens out the font sizes).
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: One-on-one dog grooming in Celina, TX
+- Subhead: Full-service grooms and baths for dogs of all breeds and sizes. Cats are welcome too.
+- Hero image: web/hero-apricot-dog-cabin-bandana.jpg (from photos/google-01.jpg, cropped to 884px wide). No photo is 1200px+ wide, so it is framed instead of full width. Composition: dark copy on a pale panel with the photo cut to the shape of a little house with a roof (from the business name), standing on the bottom edge of the hero. Below the copy on phones, beside it from 810px up. The dog's bandana happens to have little log cabins on it.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Celina, Prosper, Gunter, Aubrey (no service area listed anywhere; cities around the 75009 address)
+- Testimonials on page (1 to 2): MISSING (0 Google reviews, no Yelp; the 3 on their Wix site can't be verified). Reviews section hides.
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: MISSING (business name is used in the footer)
+- License line: MISSING
+- Email: MISSING
+- Thumbtack: none found
+- Trust stat 1: MISSING (no Google rating yet)
+- Trust stat 2: MISSING
+- Trust stat 3: MISSING
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog Grooming in Celina, TX | The Grooming House
+- Page description: One-on-one dog grooming in Celina, TX. Full-service grooms and baths for all breeds and sizes, and cats too. Call (940) 215-1880.
+- Services heading: MISSING (no Services list on Google, no Yelp, no review tags, so the section hides)
+- Service blurbs: MISSING
+- About heading: A spa visit that’s all about your dog
+- About body: The Grooming House gives each dog a one-on-one spa experience, tailored to what that dog needs. You can book a full-service groom or a bath, for any breed and any size, and cats can come in as well. You’ll find us at 1601 Barnwood Rd in Celina, open every day of the week. (Sources: Google owner description, address and hours.)
+- Footer tagline: One-on-one grooms and baths in Celina, TX.
+- FAQ 1: When are you open? | Monday through Friday 7 AM to 7 PM, Saturday 8 AM to 4 PM, and Sunday 8 AM to 12 PM. (Google hours)
+- FAQ 2: What can I book? | Full-service grooms and baths. Each dog’s visit is one-on-one and tailored to what that dog needs. (Google owner description)
+- FAQ 3: Do you groom big dogs? | Yes. All breeds and sizes are welcome. (Google owner description)
+- FAQ 4: Do you take cats? | Yes, we see cats as well as dogs. (Google owner description)
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: none (section hidden)
+- About: web/about-golden-retriever.jpg (photos/google-06.jpg) | A golden retriever lying on the grooming table with its head tilted
+- Gallery, up to 6 (each photo has its own alt text):
+  1. web/g-1-cream-dog-cloud-bandana.jpg (google-07) | A cream-colored dog smiling with its tongue out, wearing a blue bandana with rain clouds
+  2. web/g-2-white-dog-star-bandana.jpg (google-03) | A fluffy white dog with round, brushed-out ears and a star-print bandana
+  3. web/g-3-apricot-dog-trim.jpg (google-05) | A small apricot dog with a short body trim and long, brushed ears
+  4. web/g-4-topknot.jpg (google-04) | A brown and white dog with its hair tied up in a topknot
+  5. web/g-5-two-dogs-bandanas.jpg (google-02) | Two groomed dogs in bandanas side by side on the grooming table
+  6. web/g-6-white-long-ears.jpg (google-08) | A white dog with a rounded head trim and long, fluffy ears
+- Hero image description: A freshly groomed, curly apricot dog sitting on the grooming table in a bandana printed with little log cabins
+- The white margins and the "PIC-COLLAGE" watermark on google-04 to google-08 are cropped out of the web copies. Source photos are untouched.
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: The site is on a free Wix address (thegroomhouse.wixsite.com) with Wix's own banner in the footer. Its Facebook, Instagram and TikTok icons go to Wix's accounts, not theirs. Prices don't match from page to page (a full groom is $75 on the home page and $80 on the pricing page), some of the text says they come to your door while the header gives a fixed address, and there are no hours or email. Google has no reviews and no Services list yet, and no Facebook page or Yelp listing turned up.
+- Hook to open with: "You groom one dog at a time, and your photos are great, but tap the Facebook icon on your site and it opens Wix's page, not yours. Here's a page that's just about you, with your hours and your number one tap away."
+- Photo flag: no photo is 1200px or wider (the biggest are 1080px, and most of those are white border), so the hero photo is framed small. New full-size phone photos, not run through a collage app, would let us go bigger.
+- Questions to ask in person:
+  - Do people bring their dog to 1601 Barnwood Rd, do you go to them, or both? Google gives the address, but the website's About page says "right at your doorstep." The page shows the address and says nothing about mobile or a home salon.
+  - Are you happy with the street address and a map being on the site? It looks like a house.
+  - Which prices are right: $75 / $55 / $40 (home page) or $80 / $65 / $45 (pricing page)? The page shows none.
+  - Your site lists Mini Groom, Ear Cleaning, Nail Trimming and Anal Gland Expression. Do you still offer all of them? Adding them to Google would help, and they'd fill the Services section here.
+  - Your site says 12 years of grooming experience. Is that right? If so, it belongs near the top of the page.
+  - Are the three reviews on your site (Clarissa, Sarah, Carlos) from real clients? Would they post them on Google? You have no reviews there yet.
+  - Are the Google hours current (Mon-Fri 7-7, Sat 8-4, Sun 8-12)?
+  - Which towns do your clients come from? The page guesses Celina, Prosper, Gunter and Aubrey.
+  - What's your name, and would you like it on the page? Do you have a logo, an email for the site, or any social pages?
+  - There's another Grooming House in Mesquite. Do people ever mix you up?
