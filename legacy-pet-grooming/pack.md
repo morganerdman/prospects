@@ -1,6 +1,6 @@
 # Prospect: Legacy Pet Grooming
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/legacy-pet-grooming/
 
@@ -177,57 +177,79 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Marcellus 400
+- Body font in use: Proza Libre 400, 500, 600
+- Colors in use: primary #22357C, accent #F29C40 (hero wall #A9D2E4, picture frames #1D2233, tint #EAF4F8). Source: palette C1
+- Corner radius: 4px
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is a 200px stock-style photo of a hound and a kitten, not a logo, and is not used)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Marcellus 400 | Flared letters like an engraved nameplate under a framed portrait. It suits the word Legacy without feeling stiff.   H2: Abril Fatface 400 | Thick-and-thin poster letters, the loudest option. Reads like an old shop window.   H3: Viga 400 | A sturdy, friendly sans with no fuss. The most casual, neighborhood-shop direction.
+- B1: Proza Libre 400/500/600 | A sans with slightly flared strokes that echo Marcellus, and wide open letters that read well on a phone.   B2: Golos Text 400/500/600 | Plain and compact, made for screens. Stays out of the way of a loud heading like Abril Fatface.   B3: Gelasio 400/500/600 | A Georgia-style book serif for a warmer, storybook feel. Balances the blocky Viga.
+- C1 Shop wall: primary #22357C, accent #F29C40 (text on it #2A1706), heading #182657, text #2C3448, muted #535E78, page #FFFFFF, tint #EAF4F8, line #C9DEE7, hero wall #A9D2E4 (hero text #14204A), picture frames #1D2233, overlay rgb(169 210 228 / 0.7) | The sky-blue wall in their grooming room with its black picture frames, the groomer's royal-blue shirt for the dark areas, and a button in the Pomeranian's orange.
+- C2 Walnut and rug blue: primary #40261A, accent #A9C1F2 (text on it #18233F), heading #3A2116, text #3A302B, muted #6A5A52, page #FFFFFF, tint #F1F0F3, line #DAD6DA, hero wall #40261A (hero text #FFFFFF), picture frames #C9A27C, overlay rgb(48 28 18 / 0.72) | The dark wood floor and blue diamond rug under the lion-cut cat. The darkest, most formal of the three.
+- C3 Husky on the lawn: primary #26472B, accent #F2A0B4 (text on it #351420), heading #1E3A23, text #2E3A30, muted #536056, page #FFFFFF, tint #EFF5E8, line #D3E0C8, hero wall #C7DEAA (hero text #17301C), picture frames #4A3627, overlay rgb(199 222 170 / 0.7) | Fresh lawn green, weathered-fence brown frames and the pink of the husky's tongue. The most outdoorsy and cheerful.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (lowest: C1 5.80, C2 5.79, C3 5.95). Hero text sits on the plain wall color, never on a photo: C1 9.76, C2 13.91, C3 9.80.
+- Each palette also sets --color-wall and --color-frame (hero background and picture frames). In C1 and C3 the hero is light with dark text, so --color-on-hero is meant for the wall color, not for --color-primary. --hero-overlay is defined but unused in this layout.
+- Header options also set --h1-scale so the three fonts look the same size.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Dog and cat grooming in McKinney
+- Subhead: Haircuts and trims at a family-owned shop on McKinney Ranch Parkway.
+- Hero image: web/hero-pomeranian.jpg (from photos/google-05.jpg, 1500px, cropped and resized to 1200). Composition: photos beside the copy, not behind it. Three framed portraits hang on a sky-blue wall, like the framed pet pictures on the blue wall of their own grooming room (yelp-04, yelp-09). The two small frames are web/hero-lion-cut-cat.jpg (photos/google-06.jpg) and web/hero-husky.jpg (photos/google-07.jpg). Right of the copy from 810px up, above it on phones. The gallery repeats the frames.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: McKinney (Yelp lists only McKinney)
+- Testimonials on page (1 to 2): Google review 7, "We had a wonderful experience at Legacy Pet Grooming with our cat. ..." - Dwayne C. (Google); Google review 4, "We took Zoe to Legacy Grooming for the first time today, and it was a great experience. ..." - Ellaztre B. (Google). Both quoted in full, word for word.
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: MISSING (footer uses Legacy Pet Grooming)
+- License line: MISSING
+- Email: legacygrooming@aol.com (Facebook, match confirmed; Google has none)
+- Thumbtack: none found
+- Trust stat 2: Since 2005 | family owned and operated (Yelp "Established in 2005" and Yelp History "We have always been family owned and operated". The first shop was in Plano, so nothing on the page says McKinney since 2005.)
+- Trust stat 3: MISSING (Yelp is 3.9, under 4.5)
+- Yelp icon: left blank (Yelp rating is under 4.0). Footer links: Facebook and Google.
+- Hours on page: Sun and Mon closed, Tue-Wed 7 AM-4 PM, Sat 8 AM-4 PM (Google). Thu and Fri are left out because the Google entries look wrong (see Research notes).
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Pet Groomer in McKinney, TX | Legacy Pet Grooming
+- Page description: Family-owned dog and cat grooming at 5261 McKinney Ranch Pkwy in McKinney, TX. Call Legacy Pet Grooming at (469) 631-0929.
+- Services heading: Cat cuts, dog cuts | and doodle trims
+- Services on page: Cat Grooming, Dog Haircut, Goldendoodle Trims (Google review tags; the fourth card is hidden)
+- Service blurbs: 1. Grooming for cats, including lion cuts. (customer photos google-06, yelp-39) 2. Tell us the style and length you want. (Google reviews 1, 4 and 8; Yelp specialties) 3. Trims for Goldendoodles. Labradoodles and Aussiedoodles come in too. (Google review 3, Yelp review 2) 4. MISSING
+- About heading: A family business that grew by request
+- About body: Kari and her husband saved up to open their own grooming shop, and the first Legacy opened in Plano. So many customers asked for one in McKinney that the family opened here too. It has always been family owned and operated. (Yelp History and Owner bio)
+- Footer tagline: Family-owned dog and cat grooming in McKinney, TX.
+- FAQ 1: Do you groom cats? | Yes. We groom both cats and dogs. (Google review tag; Facebook description "Dog & cat grooming facility")
+- FAQ 2: Are you open on Saturdays? | Yes, from 8 AM to 4 PM. (Google hours)
+- FAQ 3: How can I pay? | We take credit cards, debit cards and contactless mobile payments. (Google attributes)
+- FAQ 4: Is the shop wheelchair accessible? | Yes. The entrance and the parking lot are both wheelchair accessible. (Google attributes; Yelp amenities)
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/lion-cut-cat-ruff.jpg (yelp-photos/yelp-39.jpg) | A brown tabby cat with a lion cut: short body, full ruff and fluffy tail 2. web/black-tan-dog-bandana.jpg (photos/google-02.jpg) | A black and tan dog with trimmed, rounded ears and an orange bandana 3. web/cream-doodle-bandana.jpg (yelp-photos/yelp-19.jpg, cropped to 500px, a little soft on large screens) | A curly cream-colored dog with a rounded haircut and a blue bandana 4. MISSING
+- About: web/groomer-at-table.jpg (yelp-photos/yelp-37.jpg) | A smiling groomer sitting at a grooming table with a small white dog
+- Gallery, up to 6 (each photo has its own alt text): web/sheepdog-grooming-table.jpg (fb-06), web/round-head-haircut.jpg (fb-07), web/long-haired-tabby.jpg (yelp-17), web/white-dog-bone-bandana.jpg (yelp-38), web/puppy-on-table.jpg (fb-01), web/white-curly-dog-car.jpg (google-01) | Dogs and a cat from the shop's own Facebook photos and customers' review photos
+- Hero image description: A Pomeranian with a neatly rounded face looking at the camera
+- Not used: photos/google-04.jpg (studio husky). It looks like a professional or stock portrait, so it isn't shown as this shop's work.
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: Their site, legacygrooming.com, only opens over plain HTTP. The secure address fails or shows a certificate warning. It's a fixed-width Homestead page with no phone layout, the "Promotions" link is a 404, and there's no form, online booking, reviews or social links. Google also shows wrong-looking hours: Thursday 7 AM to 2 AM and Friday closed.
+- Hook to open with: "Google says you're open until 2 in the morning on Thursdays and closed on Fridays. Your own site says Tuesday through Friday, 7 to 4. How many Friday customers do you think that's costing you?"
+- More talking points: They showed up in 2,452 Yelp searches for pet groomers within 15 miles. 339 Google reviews, including one from a customer of nearly 15 years who drives nearly 40 minutes. Ask for Kari (listed as Manager on Yelp; her bio says she and her husband started the business).
+- Questions to ask in person:
+  - What are the right hours for Thursday and Friday? The page leaves both days off until you confirm. Yelp and your website say 7 AM-4 PM. Was it a holiday-week change on Google?
+  - Which name do you want: "Legacy Pet Grooming" (Google, used on the page) or "Legacy Grooming" (Yelp and your website)?
+  - Are the Plano and Frisco shops still open and still yours? Yelp mentions three salons. Only McKinney is on the page.
+  - When did the McKinney shop open? 2005 is when the business started in Plano.
+  - Are you appointment only (your website says so)? Should the page say that, or offer online booking?
+  - Is the woman in the About photo Kari, and is that the McKinney shop? Other Yelp photos show a room with sky-blue walls.
+  - The Old English Sheepdog photos on your Facebook look like dog shows. Do you show or groom show dogs? That would be a strong story for the site.
+  - Do you want baths, nail trims, ear cleaning or the "Spa Bath" from your website listed as services?
+  - Would you rather the main button say "Book an appointment" than "Get Free Quote"?
+  - Is legacygrooming@aol.com still checked?
+  - Do you have a logo file? Facebook only has a small photo of a hound and a kitten.

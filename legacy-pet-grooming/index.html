@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Pet Groomer in McKinney, TX | Legacy Pet Grooming</title>
+<meta name="description" content="Family-owned dog and cat grooming at 5261 McKinney Ranch Pkwy in McKinney, TX. Call Legacy Pet Grooming at (469) 631-0929.">
+
+<!-- ============================================================
+     BRAND BLOCK: the only part you edit to restyle a business.
+     If you change a font name, change it in the @import line too.
+     ============================================================ -->
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Marcellus&family=Proza+Libre:wght@400;500;600&display=swap");
+
+:root {
+  /* Colors: palette C1 "Shop wall" (sky-blue grooming room wall, black picture frames, royal-blue shirt, Pomeranian orange) */
+  --color-primary: #22357C;       /* nav button, footer, call bar */
+  --color-on-primary: #FFFFFF;    /* text on primary */
+  --color-accent: #F29C40;        /* main quote button */
+  --color-on-accent: #2A1706;     /* text on accent */
+  --color-heading: #182657;
+  --color-text: #2C3448;
+  --color-muted: #535E78;
+  --color-page: #FFFFFF;          /* page and card background */
+  --color-tint: #EAF4F8;          /* alternating sections */
+  --color-line: #C9DEE7;          /* borders and image placeholders */
+  --color-on-hero: #14204A;       /* hero text, sits on --color-wall, never on a photo */
+  --hero-overlay: rgb(169 210 228 / 0.7); /* only used if text is ever moved onto a photo */
+  --color-wall: #A9D2E4;          /* hero background: the wall the portraits hang on */
+  --color-frame: #1D2233;         /* picture frames in the hero and gallery */
+
+  /* Type: H1 Marcellus (engraved nameplate) + B1 Proza Libre */
+  --font-heading: "Marcellus", Optima, "Palatino Linotype", serif;
+  --font-body: "Proza Libre", "Gill Sans", "Trebuchet MS", sans-serif;
+  --weight-h1: 400;
+  --weight-heading: 400;
+  --tracking-heading: -0.01em;
+  --h1-scale: 1.12;               /* evens out the size of the three header fonts */
+
+  /* Radius: cards and small tiles scale from this one value */
+  --radius: 4px;
+
+  /* Spacing scale */
+  --space-1: 7px;
+  --space-2: 10px;
+  --space-3: 15px;
+  --space-4: 20px;
+  --space-5: 30px;
+  --space-6: 40px;
+  --space-7: 60px;
+  --space-8: 100px;
+}
+</style>
+<!-- ==================== END BRAND BLOCK ==================== -->
+
+<style>
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--color-page);
+  color: var(--color-text);
+  font: 400 1rem/1.5 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  font-synthesis: none;
+}
+h1, h2, h3, p, ul, blockquote, figure { margin: 0; }
+ul { padding: 0; list-style: none; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; background: var(--color-line); }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3 {
+  color: var(--color-heading);
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading);
+  letter-spacing: var(--tracking-heading);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+h1 { font-size: calc(2.25rem * var(--h1-scale)); font-weight: var(--weight-h1); line-height: 1.04; }
+h2 { font-size: 1.75rem; line-height: 1.14; }
+h3 { font-size: 1.375rem; line-height: 1.2; }
+p { overflow-wrap: anywhere; text-wrap: pretty; }
+:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; }
+
+/* ---------- Empty states ----------
+   data-if holds a token. If the token is filled with nothing (or the
+   word MISSING), the element disappears along with its label. */
+[data-if=""], [data-if="MISSING"] { display: none !important; }
+h1:empty, h2:empty, h3:empty, p:empty, cite:empty, .stat span:empty,
+h2:has(.part):not(:has(.part:not(:empty))) { display: none; }
+.legal-name:not(:empty) + .legal-fallback { display: none; } /* no legal name: use the display name */
+.stats:not(:has(.stat:not([data-if=""], [data-if="MISSING"]))),
+.hours:not(:has(li:not([data-if=""], [data-if="MISSING"]))),
+.socials:not(:has(a:not([data-if=""], [data-if="MISSING"]))),
+.review:has(blockquote p:empty),
+.reviews:not(:has(blockquote p:not(:empty))),
+.faq-item:has(p:empty), .faq-item:has(summary:empty),
+.faq:not(:has(summary:not(:empty) + p:not(:empty))),
+.about:has(.about-body:empty) { display: none; }
+
+/* ---------- Layout ---------- */
+.wrap { width: min(100% - 2 * var(--space-4), 1360px); margin-inline: auto; }
+.section { padding-block: var(--space-7); }
+.tint { background: var(--color-tint); }
+.section-head { display: grid; gap: var(--space-1); margin-bottom: var(--space-6); }
+.section-head.center { justify-items: center; text-align: center; }
+.eyebrow { color: var(--color-muted); font-size: 0.875rem; font-weight: 500; line-height: 1.2; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  min-height: 50px; padding: 12px 22px;
+  border: 1.5px solid transparent; border-radius: var(--radius);
+  font: 600 0.9375rem/1.2 var(--font-body);
+  cursor: pointer; transition: filter 0.2s, background-color 0.2s;
+}
+.btn:hover { filter: brightness(1.1); }
+.btn-dark { background: var(--color-primary); color: var(--color-on-primary); }
+.btn-outline { border-color: currentColor; }
+.btn-quote { gap: var(--space-5); padding: 5px 5px 5px 20px; background: var(--color-accent); color: var(--color-on-accent); }
+.btn-quote::after {
+  content: ""; width: 39px; height: 39px; border-radius: calc(var(--radius) / 2);
+  background: #FFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b1b1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 18px no-repeat;
+}
+.icon { flex: none; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- Nav ---------- */
+.nav { position: sticky; top: 0; z-index: 10; background: var(--color-page); }
+.nav-row { display: flex; align-items: center; justify-content: space-between; min-height: 76px; }
+.logo { display: flex; align-items: center; min-width: 0; }
+.logo img { width: auto; min-width: 60px; max-width: 170px; height: 56px; object-fit: contain; background: none; }
+.logo img.no-photo { width: 96px; background: var(--color-line); }
+/* Wordmark shows only when there is no logo file */
+.logo img:not([data-if=""], [data-if="MISSING"]) + .wordmark { display: none; }
+.wordmark { color: var(--color-heading); font: var(--weight-heading) 1.4375rem/1.1 var(--font-heading); letter-spacing: var(--tracking-heading); }
+.menu-btn { width: 46px; height: 46px; padding: 11px; border: 0; background: none; color: var(--color-heading); cursor: pointer; }
+.menu-btn .icon { width: 24px; height: 24px; }
+.menu {
+  position: absolute; inset: 100% 0 auto; display: none;
+  padding: var(--space-3) var(--space-4) var(--space-5);
+  background: var(--color-page); border-top: 1px solid var(--color-line);
+  box-shadow: 0 20px 30px rgb(0 0 0 / 0.12);
+}
+.menu.open { display: block; animation: fade 0.2s both; }
+.menu li > a { display: block; padding: 11px 0; color: var(--color-heading); font-weight: 500; }
+.menu .dropdown { display: none; }
+.menu-cta { display: grid; gap: var(--space-2); margin-top: var(--space-3); color: var(--color-heading); }
+
+/* ---------- Hero: framed pet portraits on the shop wall, beside the copy ---------- */
+.hero { background: var(--color-wall); color: var(--color-on-hero); }
+.hero-row { display: grid; gap: var(--space-5); padding-block: 28px var(--space-6); }
+.hero-photo { display: grid; grid-template-columns: 1.62fr 1fr; gap: 12px; align-items: center; width: 100%; max-width: 400px; margin-inline: auto; }
+.hero-photo .frame:first-child { grid-row: 1 / 3; }
+.hero-photo .frame:nth-child(2) { align-self: end; }
+.hero-photo .frame:nth-child(3) { align-self: start; }
+.frame { padding: 6px; border: 4px solid var(--color-frame); background: #FFF; box-shadow: 0 8px 16px rgb(0 0 0 / 0.22); }
+.frame img { height: auto; aspect-ratio: 1; }
+.frame:first-child img { aspect-ratio: 4 / 5; }
+.hero-copy { display: grid; gap: var(--space-4); max-width: 640px; }
+.hero h1 { color: inherit; }
+.license { display: flex; align-items: center; gap: var(--space-2); font-size: 0.875rem; font-weight: 500; }
+.license::before { content: ""; width: 24px; height: 1px; background: currentColor; opacity: 0.6; }
+.hero-sub { max-width: 34em; text-wrap: balance; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); padding-top: var(--space-4); border-top: 1px solid color-mix(in srgb, currentColor 40%, transparent); }
+.stat span { display: block; font-size: 0.9375rem; line-height: 1.4; overflow-wrap: anywhere; }
+.stat b { display: block; font: var(--weight-heading) 1.625rem/1.25 var(--font-heading); overflow-wrap: anywhere; }
+
+/* ---------- Services ---------- */
+.cards { display: grid; gap: var(--space-4); margin-bottom: var(--space-5); }
+.card { overflow: hidden; border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-page); }
+.card img { height: auto; aspect-ratio: 5 / 4; }
+.card-text { display: grid; gap: var(--space-1); padding: var(--space-4); }
+.card-text p { color: var(--color-muted); }
+
+/* ---------- About ---------- */
+.about-row { display: grid; gap: var(--space-5); }
+.about-photo { aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; }
+.about-text { display: grid; justify-items: start; gap: var(--space-4); }
+.about-text .eyebrow { margin-bottom: calc(var(--space-1) - var(--space-4)); }
+.about-text .btn { margin-top: var(--space-3); }
+
+/* ---------- Gallery: last row always fills, whatever the photo count ---------- */
+.photos { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.photos figure { flex: 1 1 40%; height: 46vw; padding: 6px; border: 4px solid var(--color-frame); background: #FFF; }
+
+/* ---------- FAQ ---------- */
+.faq-list { display: grid; gap: var(--space-2); max-width: 816px; margin-inline: auto; }
+.faq-item { border-radius: var(--radius); background: var(--color-tint); }
+.faq-item summary {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-4);
+  padding: 20px 18px; cursor: pointer; list-style: none;
+  color: var(--color-heading); font: 600 1rem/1.35 var(--font-body);
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; flex: none; font-size: 1.5rem; font-weight: 400; line-height: 0.8; }
+.faq-item[open] summary::after { content: "\2212"; }
+.faq-item p { padding: 0 18px 22px; color: var(--color-muted); }
+.faq-item[open] p { animation: fade 0.3s both; }
+
+/* ---------- Reviews ---------- */
+.review-row { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-4); margin-bottom: var(--space-5); }
+.review { flex: 1 1 300px; max-width: 670px; padding: var(--space-5) var(--space-4); border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-page); }
+.review blockquote { display: grid; gap: var(--space-3); height: 100%; grid-template-rows: auto 1fr auto; }
+.review blockquote p { color: var(--color-text); font-size: 1.0625rem; line-height: 1.6; }
+.stars { color: #C98A00; font-size: 1.125rem; letter-spacing: 0.12em; line-height: 1; }
+.review cite { font-size: 0.9375rem; font-style: normal; font-weight: 600; }
+.center-row { display: flex; justify-content: center; }
+
+/* ---------- Service areas ---------- */
+.areas .section-head { margin-bottom: var(--space-5); }
+.area-list { display: grid; }
+.area-list li { display: flex; align-items: center; gap: var(--space-3); padding: 16px 0; border-top: 1px solid var(--color-line); color: var(--color-heading); font: var(--weight-heading) 1.375rem/1.2 var(--font-heading); overflow-wrap: anywhere; }
+.area-list .icon { color: var(--color-muted); }
+
+/* ---------- Quote form ---------- */
+.areas:not([data-if=""], [data-if="MISSING"]) + .quote { padding-top: 0; }
+.quote-row { display: grid; gap: var(--space-6); }
+.contact { display: grid; align-content: start; gap: var(--space-3); }
+.contact a, .contact address { font-size: 1.0625rem; font-style: normal; font-weight: 500; }
+.contact a { justify-self: start; padding-block: 4px; }
+.contact a:hover { text-decoration: underline; }
+.map { width: 100%; height: 280px; margin-top: var(--space-2); border: 0; border-radius: var(--radius); background: var(--color-line); }
+.form { display: grid; gap: var(--space-3); padding: var(--space-5) var(--space-4); border-radius: var(--radius); background: var(--color-tint); }
+.form label { display: grid; gap: 6px; color: var(--color-heading); font-size: 0.9375rem; font-weight: 500; }
+.form input, .form textarea { width: 100%; padding: 13px 14px; border: 1px solid #8A959E; border-radius: var(--radius); background: #FFF; color: #1B1B1F; font: 400 1rem/1.4 var(--font-body); }
+.form textarea { min-height: 130px; resize: vertical; }
+.form-note { color: var(--color-heading); font-weight: 500; }
+
+.modal { width: min(100% - 2 * var(--space-4), 620px); max-height: 88dvh; padding: 0; border: 0; border-radius: calc(var(--radius) * 1.5); background: var(--color-tint); }
+.modal[open] { animation: fade 0.2s both; }
+.modal::backdrop { background: rgb(0 0 0 / 0.7); }
+.modal-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); padding: var(--space-4) var(--space-4) 0; }
+.modal-close { flex: none; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--color-page); color: var(--color-heading); font-size: 1.5rem; line-height: 1; cursor: pointer; }
+
+/* ---------- Footer ---------- */
+.footer { padding-block: var(--space-7) calc(100px + env(safe-area-inset-bottom)); /* room for the call bar */ background: var(--color-primary); color: var(--color-on-primary); }
+.footer-row { display: grid; gap: var(--space-7); }
+.footer-brand { display: grid; justify-items: start; gap: var(--space-4); max-width: 430px; }
+.footer .wordmark { color: inherit; }
+.footer .logo img { padding: 6px 10px; border-radius: var(--radius); background: #FFF; }
+.socials { display: flex; gap: var(--space-2); margin-left: -10px; }
+.socials a { display: grid; place-items: center; width: 44px; height: 44px; }
+.socials svg { width: 24px; height: 24px; fill: currentColor; }
+.footer-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-4); font-size: 0.9375rem; }
+.footer-cols b { display: block; margin-bottom: var(--space-2); font-weight: 600; }
+.footer-cols li { overflow-wrap: anywhere; }
+.footer-cols li, .footer-cols li a { padding-block: 5px; }
+.footer-cols li:has(a) { padding-block: 0; }
+.footer-cols li a { display: inline-block; }
+.footer a:hover { text-decoration: underline; }
+.footer .btn:hover { text-decoration: none; }
+.legal { margin-top: var(--space-7); padding-top: var(--space-4); border-top: 1px solid rgb(255 255 255 / 0.25); font-size: 0.875rem; }
+
+/* ---------- Mobile call bar ---------- */
+.call-bar {
+  position: fixed; z-index: 9; inset: auto 0 0;
+  padding: 12px var(--space-4) calc(12px + env(safe-area-inset-bottom));
+  background: var(--color-page); box-shadow: 0 -4px 20px rgb(0 0 0 / 0.12);
+}
+.call-bar .btn { display: flex; min-height: 56px; font-size: 1.0625rem; }
+
+/* ---------- Motion: fades and rises only ---------- */
+@keyframes fade { from { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } }
+.hero-copy { animation: rise 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.js .reveal { opacity: 0; }
+.js .reveal.seen { opacity: 1; animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.cards > :nth-child(2) { animation-delay: 0.1s !important; }
+.cards > :nth-child(3) { animation-delay: 0.2s !important; }
+.cards > :nth-child(4) { animation-delay: 0.3s !important; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; }
+}
+
+/* ---------- Tablet, 810px and up ---------- */
+@media (min-width: 810px) {
+  .call-bar { display: none; }
+  .footer { padding-bottom: var(--space-5); }
+  .hero .btn-outline { border-color: transparent; }
+  .hero .btn-outline:hover { border-color: currentColor; }
+  .wrap { width: min(100% - 2 * var(--space-5), 1360px); }
+  .section { padding-block: var(--space-8); }
+  .section-head { margin-bottom: var(--space-7); }
+  h1 { font-size: calc(2.875rem * var(--h1-scale)); }
+  h2 { font-size: 2.25rem; }
+  h3 { font-size: 1.375rem; }
+  .hero-row:has(.hero-photo) { grid-template-columns: minmax(0, 1fr) minmax(0, 0.92fr); align-items: center; gap: var(--space-6); padding-block: 64px 72px; }
+  .hero-photo { order: 2; max-width: 620px; gap: 16px; }
+  .hero-copy { gap: var(--space-5); }
+  .frame { padding: 9px; border-width: 5px; box-shadow: 0 12px 24px rgb(0 0 0 / 0.24); }
+  .hero-sub, .about-body { font-size: 1.0625rem; }
+  .stats { grid-template-columns: repeat(3, auto); justify-content: start; gap: var(--space-6); }
+  .cards { grid-template-columns: 1fr 1fr; }
+  .cards:has(> :nth-child(4)[data-if=""]) { grid-template-columns: repeat(3, minmax(0, 1fr)); } /* three services: one row, no orphan */
+  .about-row:has(.about-photo:not([data-if=""], [data-if="MISSING"])) { grid-template-columns: 1fr 1fr; align-items: center; gap: var(--space-6); }
+  .about-photo { order: 2; }
+  .about-text { max-width: 600px; }
+  .photos { gap: var(--space-4); }
+  .photos figure { flex-basis: 30%; height: 280px; padding: 10px; border-width: 5px; }
+  /* Exactly four photos: two by two */
+  .photos:has(:nth-child(4):not([data-if=""], [data-if="MISSING"])):not(:has(:nth-child(5):not([data-if=""], [data-if="MISSING"]))) figure { flex-basis: 45%; height: 360px; }
+  .review { padding: var(--space-6); }
+  .area-list { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0 var(--space-5); }
+  .area-list li { padding-block: 24px; font-size: 1.5rem; }
+  .quote-row { grid-template-columns: 1fr 1fr; }
+  .form { padding: var(--space-6); }
+  .footer-cols { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* ---------- Desktop, 1200px and up ---------- */
+@media (min-width: 1200px) {
+  .wrap { width: min(100% - 2 * var(--space-6), 1360px); }
+  h1 { font-size: calc(3.1rem * var(--h1-scale)); }
+  h2 { font-size: 2.75rem; }
+  .hero-sub, .about-body { font-size: 1.125rem; }
+  .hero-row:has(.hero-photo) { grid-template-columns: minmax(0, 1fr) minmax(0, 0.84fr); gap: 72px; padding-block: 72px 84px; }
+  .hero-photo { gap: 22px; margin-right: 0; }
+  .frame { padding: 14px; border-width: 6px; }
+  .stat b { font-size: 1.875rem; }
+  .stat span { font-size: 1rem; }
+  .cards { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .about-row { gap: var(--space-7) !important; }
+  /* Six photos: staggered columns like the Framer gallery */
+  .photos:has(:nth-child(6):not([data-if=""], [data-if="MISSING"])) { display: block; columns: 3; column-gap: var(--space-4); margin-bottom: calc(-1 * var(--space-4)); }
+  .photos:has(:nth-child(6):not([data-if=""], [data-if="MISSING"])) figure { height: 320px; margin-bottom: var(--space-4); break-inside: avoid; }
+  .photos:has(:nth-child(6):not([data-if=""], [data-if="MISSING"])) figure:is(:nth-child(2), :nth-child(3), :nth-child(6)) { height: 520px; }
+
+  html { scroll-padding-top: 90px; }
+  .nav-row { min-height: 90px; }
+  .logo img { height: 70px; max-width: 220px; }
+  .logo img.no-photo { width: 112px; }
+  .menu-btn { display: none; }
+  .menu { position: static; display: flex; align-items: center; gap: var(--space-5); padding: 0; border: 0; box-shadow: none; }
+  .menu > ul { display: flex; gap: var(--space-4); }
+  .menu li { position: relative; }
+  .menu li > a { padding: 12px 0; font-size: 0.875rem; }
+  .menu li > a:hover { text-decoration: underline; text-underline-offset: 5px; }
+  .menu li:is(:hover, :focus-within) > .dropdown { display: block; animation: fade 0.2s both; }
+  .menu .dropdown { position: absolute; top: 100%; left: -16px; min-width: 210px; padding: 8px 16px; border-radius: var(--radius); background: var(--color-page); box-shadow: 0 10px 30px rgb(0 0 0 / 0.14); }
+  .menu-cta { display: flex; align-items: center; margin: 0; }
+  .menu-cta .btn-outline { border-color: transparent; padding-inline: 12px; }
+  .footer-row { grid-template-columns: 430px minmax(0, 700px); justify-content: space-between; }
+  .legal { margin-top: var(--space-8); }
+}
+</style>
+
+<script>
+document.documentElement.classList.add("js");
+// A photo that fails to load becomes a plain tinted box, never a broken-image icon.
+document.addEventListener("error", function (e) {
+  var img = e.target;
+  if (img.tagName !== "IMG" || img.classList.contains("no-photo")) return;
+  img.classList.add("no-photo");
+  img.src = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==";
+}, true);
+</script>
+</head>
+
+<body>
+
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+</svg>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="logo" href="#home">
+      <img src="" data-if="" alt="Legacy Pet Grooming logo">
+      <span class="wordmark">Legacy Pet Grooming</span>
+    </a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg class="icon"><use href="#i-menu"/></svg></button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li data-if="web/sheepdog-grooming-table.jpg"><a href="#gallery">Gallery</a></li>
+        <li data-if="Cat Grooming"><a href="#services">Services</a>
+          <ul class="dropdown">
+            <li data-if="Cat Grooming"><a href="#services">Cat Grooming</a></li>
+            <li data-if="Dog Haircut"><a href="#services">Dog Haircut</a></li>
+            <li data-if="Goldendoodle Trims"><a href="#services">Goldendoodle Trims</a></li>
+            <li data-if=""><a href="#services"></a></li>
+          </ul>
+        </li>
+        <li data-if="McKinney"><a href="#areas">Service Areas</a>
+          <ul class="dropdown">
+            <li data-if="McKinney"><a href="#areas">McKinney</a></li>
+            <li data-if=""><a href="#areas"></a></li>
+            <li data-if=""><a href="#areas"></a></li>
+            <li data-if=""><a href="#areas"></a></li>
+          </ul>
+        </li>
+        <li><a href="#quote">Contact</a></li>
+      </ul>
+      <div class="menu-cta">
+        <a class="btn btn-outline" href="tel:+14696310929" data-if="(469) 631-0929"><svg class="icon"><use href="#i-phone"/></svg>(469) 631-0929</a>
+        <a class="btn btn-dark" href="#quote" data-quote>Get Free Quote</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- 1. HERO + TRUST -->
+  <section class="hero">
+    <div class="wrap hero-row">
+      <div class="hero-photo" data-if="web/hero-pomeranian.jpg">
+        <div class="frame"><img src="web/hero-pomeranian.jpg" alt="A Pomeranian with a neatly rounded face looking at the camera" fetchpriority="high"></div>
+        <div class="frame"><img src="web/hero-lion-cut-cat.jpg" alt="A light brown cat with a short lion cut and a fluffy tail tip"></div>
+        <div class="frame"><img src="web/hero-husky.jpg" alt="A cream-and-white husky smiling with its tongue out"></div>
+      </div>
+      <div class="hero-copy">
+        <p class="license" data-if=""></p>
+        <h1>Dog and cat grooming in McKinney</h1>
+        <p class="hero-sub">Haircuts and trims at a family-owned shop on McKinney Ranch Parkway.</p>
+        <div class="actions">
+          <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+          <a class="btn btn-outline" href="tel:+14696310929" data-if="(469) 631-0929"><svg class="icon"><use href="#i-phone"/></svg>(469) 631-0929</a>
+        </div>
+        <div class="stats">
+          <div class="stat" data-if="4.2"><b>&#9733; 4.2</b><span>from 339 Google reviews</span></div>
+          <div class="stat" data-if="Since 2005"><b>Since 2005</b><span>family owned and operated</span></div>
+          <div class="stat" data-if=""><b></b><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SERVICES -->
+  <section class="section tint" id="services" data-if="Cat Grooming">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Our Services</p>
+        <h2><span class="part">Cat cuts, dog cuts</span> <span class="part">and doodle trims</span></h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal" data-if="Cat Grooming">
+          <img src="web/lion-cut-cat-ruff.jpg" data-if="web/lion-cut-cat-ruff.jpg" alt="A brown tabby cat with a lion cut: short body, full ruff and fluffy tail" loading="lazy">
+          <div class="card-text"><h3>Cat Grooming</h3><p>Grooming for cats, including lion cuts.</p></div>
+        </article>
+        <article class="card reveal" data-if="Dog Haircut">
+          <img src="web/black-tan-dog-bandana.jpg" data-if="web/black-tan-dog-bandana.jpg" alt="A black and tan dog with trimmed, rounded ears and an orange bandana" loading="lazy">
+          <div class="card-text"><h3>Dog Haircut</h3><p>Tell us the style and length you want.</p></div>
+        </article>
+        <article class="card reveal" data-if="Goldendoodle Trims">
+          <img src="web/cream-doodle-bandana.jpg" data-if="web/cream-doodle-bandana.jpg" alt="A curly cream-colored dog with a rounded haircut and a blue bandana" loading="lazy">
+          <div class="card-text"><h3>Goldendoodle Trims</h3><p>Trims for Goldendoodles. Labradoodles and Aussiedoodles come in too.</p></div>
+        </article>
+        <article class="card reveal" data-if="">
+          <img src="" data-if="" alt="" loading="lazy">
+          <div class="card-text"><h3></h3><p></p></div>
+        </article>
+      </div>
+      <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+    </div>
+  </section>
+
+  <!-- 3. ABOUT -->
+  <section class="section about" id="about">
+    <div class="wrap about-row">
+      <div class="about-photo" data-if="web/groomer-at-table.jpg"><img src="web/groomer-at-table.jpg" alt="A smiling groomer sitting at a grooming table with a small white dog" loading="lazy"></div>
+      <div class="about-text reveal">
+        <p class="eyebrow">About Us</p>
+        <h2>A family business that grew by request</h2>
+        <p class="about-body">Kari and her husband saved up to open their own grooming shop, and the first Legacy opened in Plano. So many customers asked for one in McKinney that the family opened here too. It has always been family owned and operated.</p>
+        <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GALLERY -->
+  <section class="section" id="gallery" data-if="web/sheepdog-grooming-table.jpg">
+    <div class="wrap">
+      <div class="section-head reveal"><h2>Our Work</h2></div>
+      <div class="photos">
+        <figure data-if="web/sheepdog-grooming-table.jpg"><img src="web/sheepdog-grooming-table.jpg" alt="An Old English Sheepdog standing on a grooming table" loading="lazy"></figure>
+        <figure data-if="web/round-head-haircut.jpg"><img src="web/round-head-haircut.jpg" alt="A white dog with a round, evenly scissored head, with clipped hair on the table behind it" loading="lazy"></figure>
+        <figure data-if="web/long-haired-tabby.jpg"><img src="web/long-haired-tabby.jpg" alt="A long-haired silver tabby cat sitting on a ledge" loading="lazy"></figure>
+        <figure data-if="web/white-dog-bone-bandana.jpg"><img src="web/white-dog-bone-bandana.jpg" alt="A small white dog in a bandana printed with colorful bones" loading="lazy"></figure>
+        <figure data-if="web/puppy-on-table.jpg"><img src="web/puppy-on-table.jpg" alt="A gray-brown Labrador puppy lying on a grooming table" loading="lazy"></figure>
+        <figure data-if="web/white-curly-dog-car.jpg"><img src="web/white-curly-dog-car.jpg" alt="A curly white dog with a fluffy round face lying on a car seat" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FAQ -->
+  <section class="section faq" id="faq">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Do you groom cats?</summary><p>Yes. We groom both cats and dogs.</p></details>
+        <details class="faq-item"><summary>Are you open on Saturdays?</summary><p>Yes, from 8 AM to 4 PM.</p></details>
+        <details class="faq-item"><summary>How can I pay?</summary><p>We take credit cards, debit cards and contactless mobile payments.</p></details>
+        <details class="faq-item"><summary>Is the shop wheelchair accessible?</summary><p>Yes. The entrance and the parking lot are both wheelchair accessible.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. REVIEWS -->
+  <section class="section tint reviews" id="reviews">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">Testimonials</p>
+        <h2>Hear From Our Happy Customers</h2>
+      </div>
+      <div class="review-row">
+        <div class="review reveal"><blockquote><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>We had a wonderful experience at Legacy Pet Grooming with our cat. The staff was friendly, patient, and handled our cat with great care. Grooming a cat isn’t always easy, but they made the process smooth and stress-free. Our cat came home looking clean, well-groomed, and comfortable. The team was professional, attentive, and clearly loves animals. We truly appreciate the excellent service and will definitely be back. Highly recommend Legacy Pet Grooming to anyone looking for quality care for their cat!</p><cite>Dwayne C.</cite></blockquote></div>
+        <div class="review reveal"><blockquote><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>We took Zoe to Legacy Grooming for the first time today, and it was a great experience. The staff were incredibly helpful in giving our cocker spaniel a perfect summer cut. They took the time to explain how short the trim would be and made sure we were comfortable with it. When we picked her up, she looked adorable and was clearly happy. Overall, excellent service — we’ll definitely be back!</p><cite>Ellaztre B.</cite></blockquote></div>
+      </div>
+      <div class="center-row" data-if="https://www.google.com/maps/search/?api=1&amp;query=Legacy%20Pet%20Grooming&amp;query_place_id=ChIJuenKz6IWTIYRIg58DfA69kE"><a class="btn btn-quote" href="https://www.google.com/maps/search/?api=1&amp;query=Legacy%20Pet%20Grooming&amp;query_place_id=ChIJuenKz6IWTIYRIg58DfA69kE" target="_blank" rel="noopener">Leave Us A Review</a></div>
+    </div>
+  </section>
+
+  <!-- 7. SERVICE AREAS -->
+  <section class="section areas" id="areas" data-if="McKinney">
+    <div class="wrap">
+      <div class="section-head reveal"><h2>Areas We Serve</h2></div>
+      <ul class="area-list">
+        <li data-if="McKinney"><svg class="icon"><use href="#i-pin"/></svg>McKinney</li>
+        <li data-if=""><svg class="icon"><use href="#i-pin"/></svg></li>
+        <li data-if=""><svg class="icon"><use href="#i-pin"/></svg></li>
+        <li data-if=""><svg class="icon"><use href="#i-pin"/></svg></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 8. QUOTE FORM -->
+  <section class="section quote" id="quote">
+    <div class="wrap quote-row">
+      <div class="contact">
+        <h2>Request A Free Quote</h2>
+        <a href="tel:+14696310929" data-if="(469) 631-0929">(469) 631-0929</a>
+        <a href="mailto:legacygrooming@aol.com" data-if="legacygrooming@aol.com">legacygrooming@aol.com</a>
+        <address data-if="5261 McKinney Ranch Pkwy Ste 200, McKinney, TX 75070">5261 McKinney Ranch Pkwy Ste 200, McKinney, TX 75070</address>
+        <iframe class="map" data-if="5261%20McKinney%20Ranch%20Pkwy%20Ste%20200%2C%20McKinney%2C%20TX%2075070" src="https://www.google.com/maps?q=5261%20McKinney%20Ranch%20Pkwy%20Ste%20200%2C%20McKinney%2C%20TX%2075070&amp;output=embed" title="Map" loading="lazy"></iframe>
+      </div>
+      <form class="form" id="quote-form">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email"></label>
+        <label>What do you need done?<textarea name="details"></textarea></label>
+        <button class="btn btn-dark" type="submit">Get Free Quote</button>
+        <p class="form-note" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <a class="logo" href="#home">
+          <img src="" data-if="" alt="Legacy Pet Grooming logo">
+          <span class="wordmark">Legacy Pet Grooming</span>
+        </a>
+        <p>Family-owned dog and cat grooming in McKinney, TX.</p>
+        <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+        <div class="socials">
+          <a href="https://www.facebook.com/Legacygrooming" data-if="https://www.facebook.com/Legacygrooming" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 1 0-13.900 11.900v-8.400H7.100V12h3V9.400c0-3 1.800-4.700 4.500-4.700 1.300 0 2.700.2 2.700.2v3h-1.500c-1.500 0-2 .9-2 1.900V12h3.400l-.5 3.500h-2.800v8.400A12 12 0 0 0 24 12Z"/></svg></a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Legacy%20Pet%20Grooming&amp;query_place_id=ChIJuenKz6IWTIYRIg58DfA69kE" data-if="https://www.google.com/maps/search/?api=1&amp;query=Legacy%20Pet%20Grooming&amp;query_place_id=ChIJuenKz6IWTIYRIg58DfA69kE" aria-label="Google" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12.200 10.300v3.700h5.200c-.2 1.300-1.600 3.900-5.200 3.900a5.900 5.900 0 0 1 0-11.800c1.800 0 3 .8 3.700 1.400l2.500-2.400A9 9 0 0 0 12.200 2.600a9.400 9.400 0 1 0 0 18.800c5.400 0 9-3.800 9-9.200 0-.7 0-1.300-.2-1.900h-8.800Z"/></svg></a>
+          <a href="" data-if="" aria-label="Yelp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M11.500 2.300c-1.700 0-4 .6-5.300 1.300-.5.300-.6.800-.3 1.300l4.200 6.700c.6.900 1.800.5 1.800-.6l.5-7.700c0-.6-.3-1-.9-1ZM4.700 10c-.4 1-.6 2.700-.5 3.800.1.500.5.800 1 .7l4.600-1c.9-.2 1-1.300.2-1.700L5.900 9.600c-.5-.2-1-.1-1.200.4Zm5.700 5-3.200 3.500c-.3.400-.3.900.1 1.200.8.700 2.300 1.300 3.400 1.400.5.100.9-.3.900-.8l.2-4.700c0-.9-.9-1.300-1.400-.6Zm3.100-.3 2.500 4c.3.400.8.500 1.200.2 1-.7 1.900-2 2.300-3 .2-.5 0-.9-.5-1.100l-4.500-1.400c-.9-.3-1.500.6-1 1.300Zm.4-2.400 4.600-1.200c.5-.1.700-.6.500-1-.4-1-1.500-2.300-2.400-2.900-.4-.3-.9-.2-1.200.2l-2.600 3.800c-.5.700.2 1.400 1.100 1.100Z"/></svg></a>
+          <a href="" data-if="" aria-label="Thumbtack" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24ZM6.500 7h11v2.300h-11V7Zm7 9.200c0 1-.4 2-1.500 3.600-1.100-1.600-1.500-2.600-1.500-3.600v-5.300c.9-.5 1.900-.8 3-.8v6.100Z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-cols">
+        <div><b>Menu</b><ul>
+          <li><a href="#home">Home</a></li>
+          <li data-if="web/sheepdog-grooming-table.jpg"><a href="#gallery">Gallery</a></li>
+          <li><a href="#quote">Contact</a></li>
+        </ul></div>
+        <div data-if="Cat Grooming"><b>Services</b><ul>
+          <li data-if="Cat Grooming"><a href="#services">Cat Grooming</a></li>
+          <li data-if="Dog Haircut"><a href="#services">Dog Haircut</a></li>
+          <li data-if="Goldendoodle Trims"><a href="#services">Goldendoodle Trims</a></li>
+          <li data-if=""><a href="#services"></a></li>
+        </ul></div>
+        <div data-if="McKinney"><b>Service Areas</b><ul>
+          <li data-if="McKinney"><a href="#areas">McKinney</a></li>
+          <li data-if=""><a href="#areas"></a></li>
+          <li data-if=""><a href="#areas"></a></li>
+          <li data-if=""><a href="#areas"></a></li>
+        </ul></div>
+        <div class="hours"><b>Operating Hours</b><ul>
+          <li data-if="Closed">Sun: Closed</li>
+          <li data-if="Closed">Mon: Closed</li>
+          <li data-if="7 AM-4 PM">Tue: 7 AM-4 PM</li>
+          <li data-if="7 AM-4 PM">Wed: 7 AM-4 PM</li>
+          <li data-if="">Thu: </li>
+          <li data-if="">Fri: </li>
+          <li data-if="8 AM-4 PM">Sat: 8 AM-4 PM</li>
+        </ul></div>
+      </div>
+    </div>
+    <p class="legal">&copy; <span class="part">2026</span> <span class="legal-name"></span><span class="legal-fallback">Legacy Pet Grooming</span>. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- MOBILE CALL BAR -->
+<div class="call-bar" data-if="(469) 631-0929">
+  <a class="btn btn-dark" href="tel:+14696310929"><svg class="icon"><use href="#i-phone"/></svg>Call (469) 631-0929</a>
+</div>
+
+<!-- QUOTE POP-UP: the form is copied in from the section above -->
+<dialog class="modal" aria-labelledby="modal-title">
+  <div class="modal-head"><h2 id="modal-title">Get A Free Quote</h2><button class="modal-close" type="button" aria-label="Close">&times;</button></div>
+</dialog>
+
+<script>
+(function () {
+  // Text filled with nothing, or with the word MISSING, becomes truly empty so the CSS above hides it
+  document.querySelectorAll("h1, h2, h3, p, cite, summary, .stat span, .part, .legal-name").forEach(function (el) {
+    if (!el.children.length && /^(MISSING|\s)*$/.test(el.textContent)) el.textContent = "";
+  });
+
+  // Mobile menu
+  var menu = document.getElementById("menu"), menuBtn = document.querySelector(".menu-btn");
+  function setMenu(open) { menu.classList.toggle("open", open); menuBtn.setAttribute("aria-expanded", open); }
+  menuBtn.addEventListener("click", function () { setMenu(!menu.classList.contains("open")); });
+  menu.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+
+  // Quote pop-up. Without it, quote buttons simply jump to the form section.
+  var modal = document.querySelector(".modal"), copy = document.getElementById("quote-form").cloneNode(true);
+  copy.removeAttribute("id");
+  modal.append(copy);
+  if (modal.showModal) document.querySelectorAll("[data-quote]").forEach(function (a) {
+    a.addEventListener("click", function (e) { e.preventDefault(); modal.showModal(); });
+  });
+  modal.addEventListener("click", function (e) { if (e.target === modal || e.target.closest(".modal-close")) modal.close(); });
+
+  // Mockup only: the form is not connected to anything, and says so.
+  document.querySelectorAll(".form").forEach(function (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      form.querySelector(".form-note").textContent = "This is a preview, so nothing was sent.";
+    });
+  });
+
+  // Fade and rise on scroll
+  var items = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window)) return items.forEach(function (el) { el.classList.add("seen"); });
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("seen"); io.unobserve(x.target); } });
+  });
+  items.forEach(function (el) { io.observe(el); });
+})();
+</script>
+<script type="application/json" id="style-options">
+{"h":[
+ {"id":"H1","family":"Marcellus","gf":"Marcellus","css":"\"Marcellus\", Optima, \"Palatino Linotype\", serif","vars":{"--weight-h1":"400","--weight-heading":"400","--tracking-heading":"-0.01em","--h1-scale":"1.12"},"why":"Flared letters like an engraved nameplate under a framed portrait. It suits the word Legacy without feeling stiff."},
+ {"id":"H2","family":"Abril Fatface","gf":"Abril+Fatface","css":"\"Abril Fatface\", \"Bodoni 72\", Didot, Georgia, serif","vars":{"--weight-h1":"400","--weight-heading":"400","--tracking-heading":"0em","--h1-scale":"1.04"},"why":"Thick-and-thin poster letters, the loudest option. Reads like an old shop window."},
+ {"id":"H3","family":"Viga","gf":"Viga","css":"\"Viga\", \"Trebuchet MS\", Verdana, sans-serif","vars":{"--weight-h1":"400","--weight-heading":"400","--tracking-heading":"-0.01em","--h1-scale":"0.94"},"why":"A sturdy, friendly sans with no fuss. The most casual, neighborhood-shop direction."}
+],
+"b":[
+ {"id":"B1","family":"Proza Libre","gf":"Proza+Libre:wght@400;500;600","css":"\"Proza Libre\", \"Gill Sans\", \"Trebuchet MS\", sans-serif","why":"A sans with slightly flared strokes that echo Marcellus, and wide open letters that read well on a phone."},
+ {"id":"B2","family":"Golos Text","gf":"Golos+Text:wght@400;500;600","css":"\"Golos Text\", \"Helvetica Neue\", Arial, sans-serif","why":"Plain and compact, made for screens. Stays out of the way of a loud heading like Abril Fatface."},
+ {"id":"B3","family":"Gelasio","gf":"Gelasio:wght@400;500;600","css":"\"Gelasio\", Georgia, serif","why":"A Georgia-style book serif for a warmer, storybook feel. Balances the blocky Viga."}
+],
+"c":[
+ {"id":"C1","name":"Shop wall","vars":{"--color-primary":"#22357C","--color-on-primary":"#FFFFFF","--color-accent":"#F29C40","--color-on-accent":"#2A1706","--color-heading":"#182657","--color-text":"#2C3448","--color-muted":"#535E78","--color-page":"#FFFFFF","--color-tint":"#EAF4F8","--color-line":"#C9DEE7","--color-on-hero":"#14204A","--hero-overlay":"rgb(169 210 228 / 0.7)","--color-wall":"#A9D2E4","--color-frame":"#1D2233"},"why":"The sky-blue wall in their grooming room with its black picture frames, the groomer's royal-blue shirt for the dark areas, and a button in the Pomeranian's orange."},
+ {"id":"C2","name":"Walnut and rug blue","vars":{"--color-primary":"#40261A","--color-on-primary":"#FFFFFF","--color-accent":"#A9C1F2","--color-on-accent":"#18233F","--color-heading":"#3A2116","--color-text":"#3A302B","--color-muted":"#6A5A52","--color-page":"#FFFFFF","--color-tint":"#F1F0F3","--color-line":"#DAD6DA","--color-on-hero":"#FFFFFF","--hero-overlay":"rgb(48 28 18 / 0.72)","--color-wall":"#40261A","--color-frame":"#C9A27C"},"why":"The dark wood floor and blue diamond rug under the lion-cut cat. The darkest, most formal of the three."},
+ {"id":"C3","name":"Husky on the lawn","vars":{"--color-primary":"#26472B","--color-on-primary":"#FFFFFF","--color-accent":"#F2A0B4","--color-on-accent":"#351420","--color-heading":"#1E3A23","--color-text":"#2E3A30","--color-muted":"#536056","--color-page":"#FFFFFF","--color-tint":"#EFF5E8","--color-line":"#D3E0C8","--color-on-hero":"#17301C","--hero-overlay":"rgb(199 222 170 / 0.7)","--color-wall":"#C7DEAA","--color-frame":"#4A3627"},"why":"Fresh lawn green, weathered-fence brown frames and the pink of the husky's tongue. The most outdoorsy and cheerful."}
+]}
+</script>
+<script>
+// Review-page style switcher. Does nothing unless the URL has ?h=, &b= or &c= (values 1-3).
+(function () {
+  var q = new URLSearchParams(location.search);
+  if (!q.has("h") && !q.has("b") && !q.has("c")) return;
+  var opts = JSON.parse(document.getElementById("style-options").textContent);
+  function pick(list, key) { var n = parseInt(q.get(key), 10); return list[(n >= 1 && n <= list.length) ? n - 1 : 0]; }
+  var h = pick(opts.h, "h"), b = pick(opts.b, "b"), c = pick(opts.c, "c");
+  var link = document.createElement("link");
+  link.rel = "stylesheet";
+  link.href = "https://fonts.googleapis.com/css2?family=" + h.gf + "&family=" + b.gf + "&display=swap";
+  document.head.appendChild(link);
+  var root = document.documentElement.style, vars = Object.assign({}, h.vars || {}, c.vars);
+  Object.keys(vars).forEach(function (k) { root.setProperty(k, vars[k]); });
+  root.setProperty("--font-heading", h.css);
+  root.setProperty("--font-body", b.css);
+})();
+</script>
+</body>
+</html>

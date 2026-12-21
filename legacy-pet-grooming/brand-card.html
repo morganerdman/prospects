@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | Legacy Pet Grooming</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Marcellus&family=Abril+Fatface&family=Viga&family=Proza+Libre:wght@400;500;600&family=Golos+Text:wght@400;500;600&family=Gelasio:wght@400;500;600&display=swap");
+:root {
+  --color-primary: #22357C;
+  --color-on-primary: #FFFFFF;
+  --color-accent: #F29C40;
+  --color-on-accent: #2A1706;
+  --color-heading: #182657;
+  --color-text: #2C3448;
+  --color-muted: #535E78;
+  --color-page: #FFFFFF;
+  --color-tint: #EAF4F8;
+  --color-line: #C9DEE7;
+  --color-on-hero: #14204A;
+  --hero-overlay: rgb(169 210 228 / 0.7);
+  --color-wall: #A9D2E4;
+  --color-frame: #1D2233;
+  --radius: 4px;
+  --font-heading: "Marcellus", Optima, "Palatino Linotype", serif;
+  --font-body: "Proza Libre", "Gill Sans", "Trebuchet MS", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-tint); color: var(--color-text); font: 400 1rem/1.55 var(--font-body); -webkit-font-smoothing: antialiased; font-synthesis: none; }
+h1, h2, h3, p { margin: 0; font-weight: 400; }
+.wrap { width: min(100% - 32px, 1040px); margin: 0 auto; padding: 40px 0 64px; display: grid; gap: 40px; }
+header { display: grid; gap: 10px; }
+header h1 { color: var(--color-heading); font: 400 2.5rem/1.05 var(--font-heading); }
+header p, .why, .notes { color: var(--color-muted); max-width: 70ch; }
+section { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+section > h2 { color: var(--color-heading); font: 400 1.75rem/1.15 var(--font-heading); }
+.opt { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); padding: 20px; border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-page); }
+.opt.default { border: 2px solid var(--color-primary); }
+.meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; font-size: 0.9375rem; }
+.meta b { color: var(--color-heading); font-weight: 600; }
+.tag { padding: 2px 8px; border-radius: var(--radius); background: var(--color-primary); color: var(--color-on-primary); font-size: 0.8125rem; font-weight: 600; }
+.why, .notes { font-size: 0.9375rem; }
+.sh { color: var(--color-heading); line-height: 1.08; }
+.sn { color: var(--color-heading); font-size: 1.375rem; font-weight: 600; }
+.sb { max-width: 64ch; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(88px, 1fr)); gap: 10px; }
+.sw { display: grid; gap: 3px; font-size: 0.8125rem; color: var(--color-muted); }
+.sw i { display: block; height: 48px; border-radius: var(--radius); border: 1px solid rgb(0 0 0 / 0.1); }
+.sw code { font: 500 0.8125rem/1.2 var(--font-body); color: var(--color-heading); }
+.wall { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; padding: 20px; border-radius: var(--radius); }
+.wall > div { display: grid; gap: 12px; justify-items: start; }
+.wall b { font: 400 1.625rem/1.1 var(--font-heading); }
+.fr { width: 120px; padding: 6px; border: 4px solid; background: #FFF; box-shadow: 0 8px 16px rgb(0 0 0 / 0.22); }
+.fr img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.btn-quote { display: inline-flex; align-items: center; gap: 30px; min-height: 50px; padding: 5px 5px 5px 20px; border-radius: var(--radius); background: var(--color-accent); color: var(--color-on-accent); font: 600 0.9375rem/1.2 var(--font-body); text-decoration: none; }
+.btn-quote::after {
+  content: ""; width: 39px; height: 39px; border-radius: calc(var(--radius) / 2);
+  background: #FFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b1b1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 18px no-repeat;
+}
+.demo { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.card { width: min(100%, 340px); overflow: hidden; border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-page); }
+.card img { display: block; width: 100%; aspect-ratio: 5 / 4; object-fit: cover; }
+.card div { display: grid; gap: 7px; padding: 20px; }
+.card h3 { color: var(--color-heading); font: 400 1.5rem/1.2 var(--font-heading); }
+.card p { color: var(--color-muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Legacy Pet Grooming</h1>
+<p>Brand card for the home page mockup. Defaults are H1, B1 and C1 (dark outline). The idea: framed pet portraits hung on the shop's own blue wall, like the pictures in their grooming room. Radius is 4px, close to a picture frame's corner. There is no logo file, so the name is set as a wordmark in the header font.</p>
+</header>
+<section>
+<h2>Header fonts</h2>
+<div class="opt default">
+<div class="meta"><b>H1 Marcellus 400</b><span class=tag>Default</span></div>
+<p class="sh" style="font-family:'Marcellus', Optima, 'Palatino Linotype', serif;letter-spacing:-0.01em;font-size:calc(2.4rem * 1.12)">Legacy Pet Grooming</p>
+<p class="why">Flared letters like an engraved nameplate under a framed portrait. It suits the word Legacy without feeling stiff.</p>
+</div>
+<div class="opt">
+<div class="meta"><b>H2 Abril Fatface 400</b></div>
+<p class="sh" style="font-family:'Abril Fatface', 'Bodoni 72', Didot, Georgia, serif;letter-spacing:0em;font-size:calc(2.4rem * 1.04)">Legacy Pet Grooming</p>
+<p class="why">Thick-and-thin poster letters, the loudest option. Reads like an old shop window.</p>
+</div>
+<div class="opt">
+<div class="meta"><b>H3 Viga 400</b></div>
+<p class="sh" style="font-family:'Viga', 'Trebuchet MS', Verdana, sans-serif;letter-spacing:-0.01em;font-size:calc(2.4rem * 0.94)">Legacy Pet Grooming</p>
+<p class="why">A sturdy, friendly sans with no fuss. The most casual, neighborhood-shop direction.</p>
+</div>
+</section>
+<section>
+<h2>Body fonts</h2>
+<div class="opt default">
+<div class="meta"><b>B1 Proza Libre 400, 500, 600</b><span class=tag>Default</span></div>
+<p class="sn" style="font-family:'Proza Libre', 'Gill Sans', 'Trebuchet MS', sans-serif">Legacy Pet Grooming</p><p class="sb" style="font-family:'Proza Libre', 'Gill Sans', 'Trebuchet MS', sans-serif">Kari and her husband saved up to open their own grooming shop, and the first Legacy opened in Plano. So many customers asked for one in McKinney that the family opened here too.</p>
+<p class="why">A sans with slightly flared strokes that echo Marcellus, and wide open letters that read well on a phone.</p>
+</div>
+<div class="opt">
+<div class="meta"><b>B2 Golos Text 400, 500, 600</b></div>
+<p class="sn" style="font-family:'Golos Text', 'Helvetica Neue', Arial, sans-serif">Legacy Pet Grooming</p><p class="sb" style="font-family:'Golos Text', 'Helvetica Neue', Arial, sans-serif">Kari and her husband saved up to open their own grooming shop, and the first Legacy opened in Plano. So many customers asked for one in McKinney that the family opened here too.</p>
+<p class="why">Plain and compact, made for screens. Stays out of the way of a loud heading like Abril Fatface.</p>
+</div>
+<div class="opt">
+<div class="meta"><b>B3 Gelasio 400, 500, 600</b></div>
+<p class="sn" style="font-family:'Gelasio', Georgia, serif">Legacy Pet Grooming</p><p class="sb" style="font-family:'Gelasio', Georgia, serif">Kari and her husband saved up to open their own grooming shop, and the first Legacy opened in Plano. So many customers asked for one in McKinney that the family opened here too.</p>
+<p class="why">A Georgia-style book serif for a warmer, storybook feel. Balances the blocky Viga.</p>
+</div>
+</section>
+<section>
+<h2>Color palettes</h2>
+<div class="opt default">
+<div class="meta"><b>C1 Shop wall</b><span class=tag>Default</span></div>
+<div class="swatches"><div class="sw"><i style="background:#22357C"></i><code>#22357C</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#F29C40"></i><code>#F29C40</code>accent</div><div class="sw"><i style="background:#2A1706"></i><code>#2A1706</code>on-accent</div><div class="sw"><i style="background:#182657"></i><code>#182657</code>heading</div><div class="sw"><i style="background:#2C3448"></i><code>#2C3448</code>text</div><div class="sw"><i style="background:#535E78"></i><code>#535E78</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#EAF4F8"></i><code>#EAF4F8</code>tint</div><div class="sw"><i style="background:#C9DEE7"></i><code>#C9DEE7</code>line</div><div class="sw"><i style="background:#14204A"></i><code>#14204A</code>on-hero</div><div class="sw"><i style="background:#A9D2E4"></i><code>#A9D2E4</code>wall</div><div class="sw"><i style="background:#1D2233"></i><code>#1D2233</code>frame</div></div>
+<div class="wall" style="background:#A9D2E4;color:#14204A"><span class="fr" style="border-color:#1D2233"><img src="web/hero-pomeranian.jpg" alt="Framed Pomeranian portrait on the Shop wall hero color"></span><div><b>Legacy Pet Grooming</b><a class="btn-quote" style="background:#F29C40;color:#2A1706" href="index.html?h=1&amp;b=1&amp;c=1">Get Free Quote</a></div></div>
+<p class="why">The sky-blue wall in their grooming room with its black picture frames, the groomer's royal-blue shirt for the dark areas, and a button in the Pomeranian's orange. Hero overlay value: rgb(169 210 228 / 0.7).</p>
+</div>
+<div class="opt">
+<div class="meta"><b>C2 Walnut and rug blue</b></div>
+<div class="swatches"><div class="sw"><i style="background:#40261A"></i><code>#40261A</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#A9C1F2"></i><code>#A9C1F2</code>accent</div><div class="sw"><i style="background:#18233F"></i><code>#18233F</code>on-accent</div><div class="sw"><i style="background:#3A2116"></i><code>#3A2116</code>heading</div><div class="sw"><i style="background:#3A302B"></i><code>#3A302B</code>text</div><div class="sw"><i style="background:#6A5A52"></i><code>#6A5A52</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#F1F0F3"></i><code>#F1F0F3</code>tint</div><div class="sw"><i style="background:#DAD6DA"></i><code>#DAD6DA</code>line</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-hero</div><div class="sw"><i style="background:#40261A"></i><code>#40261A</code>wall</div><div class="sw"><i style="background:#C9A27C"></i><code>#C9A27C</code>frame</div></div>
+<div class="wall" style="background:#40261A;color:#FFFFFF"><span class="fr" style="border-color:#C9A27C"><img src="web/hero-pomeranian.jpg" alt="Framed Pomeranian portrait on the Walnut and rug blue hero color"></span><div><b>Legacy Pet Grooming</b><a class="btn-quote" style="background:#A9C1F2;color:#18233F" href="index.html?h=1&amp;b=1&amp;c=2">Get Free Quote</a></div></div>
+<p class="why">The dark wood floor and blue diamond rug under the lion-cut cat. The darkest, most formal of the three. Hero overlay value: rgb(48 28 18 / 0.72).</p>
+</div>
+<div class="opt">
+<div class="meta"><b>C3 Husky on the lawn</b></div>
+<div class="swatches"><div class="sw"><i style="background:#26472B"></i><code>#26472B</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#F2A0B4"></i><code>#F2A0B4</code>accent</div><div class="sw"><i style="background:#351420"></i><code>#351420</code>on-accent</div><div class="sw"><i style="background:#1E3A23"></i><code>#1E3A23</code>heading</div><div class="sw"><i style="background:#2E3A30"></i><code>#2E3A30</code>text</div><div class="sw"><i style="background:#536056"></i><code>#536056</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#EFF5E8"></i><code>#EFF5E8</code>tint</div><div class="sw"><i style="background:#D3E0C8"></i><code>#D3E0C8</code>line</div><div class="sw"><i style="background:#17301C"></i><code>#17301C</code>on-hero</div><div class="sw"><i style="background:#C7DEAA"></i><code>#C7DEAA</code>wall</div><div class="sw"><i style="background:#4A3627"></i><code>#4A3627</code>frame</div></div>
+<div class="wall" style="background:#C7DEAA;color:#17301C"><span class="fr" style="border-color:#4A3627"><img src="web/hero-pomeranian.jpg" alt="Framed Pomeranian portrait on the Husky on the lawn hero color"></span><div><b>Legacy Pet Grooming</b><a class="btn-quote" style="background:#F2A0B4;color:#351420" href="index.html?h=1&amp;b=1&amp;c=3">Get Free Quote</a></div></div>
+<p class="why">Fresh lawn green, weathered-fence brown frames and the pink of the husky's tongue. The most outdoorsy and cheerful. Hero overlay value: rgb(199 222 170 / 0.7).</p>
+</div>
+</section>
+<section>
+<h2>Button and card at 4px radius</h2>
+<div class="demo">
+<a class="btn-quote" href="index.html">Get Free Quote</a>
+<article class="card"><img src="web/lion-cut-cat-ruff.jpg" alt="A brown tabby cat with a lion cut"><div><h3>Cat Grooming</h3><p>Grooming for cats, including lion cuts.</p></div></article>
+</div>
+<p class="notes">All three palettes pass 4.5:1 for button text and for body, muted and heading text on page and tint. Hero text sits on the plain wall color, not on a photo.</p>
+</section>
+</div>
+</body>
+</html>
