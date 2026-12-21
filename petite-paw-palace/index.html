@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Small Dog Boarding, Daycare &amp; Grooming in McKinney, TX | Petite Paw Palace</title>
+<meta name="description" content="Boarding, daycare and grooming for small dogs at 1824 W Virginia St in McKinney, TX. Call Petite Paw Palace at (844) 545-7297.">
+
+<!-- ============================================================
+     BRAND BLOCK: the only part you edit to restyle a business.
+     If you change a font name, change it in the @import line too.
+     ============================================================ -->
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Prata&family=Sen:wght@400;500;600&display=swap");
+
+:root {
+  /* Colors */
+  --color-primary: #8C2A41;  /* call bar, form button, footer */
+  --color-on-primary: #FFFFFF;  /* text on primary */
+  --color-accent: #F2C75C;  /* main quote button */
+  --color-on-accent: #2B1508;  /* text on accent */
+  --color-heading: #4A1322;
+  --color-text: #43343A;
+  --color-muted: #6B565D;
+  --color-page: #FFFFFF;  /* page background */
+  --color-tint: #FAF0EF;  /* alternating sections */
+  --color-line: #EAD6D6;  /* borders and image placeholders */
+  --color-hero: #8C2A41;  /* ground behind the nav and hero */
+  --color-on-hero: #FFFFFF;  /* text on that ground */
+  --color-trim: #B8862F;  /* nailhead dots and stars */
+  --hero-overlay: rgb(74 19 34 / 0.35);  /* shade at the foot of the chair */
+
+  /* Type */
+  --font-heading: "Prata", "Didot", "Times New Roman", serif;
+  --font-body: "Sen", "Helvetica Neue", Arial, sans-serif;
+  --weight-h1: 400;
+  --weight-heading: 400;
+  --tracking-heading: -0.01em;
+  --h1-scale: 1;
+  --h-scale: 1;
+  --body-adjust: none;            /* evens out small-looking body fonts */
+
+  /* Radius: cards and small tiles scale from this one value */
+  --radius: 12px;
+
+  /* Spacing scale */
+  --space-1: 7px;
+  --space-2: 10px;
+  --space-3: 15px;
+  --space-4: 20px;
+  --space-5: 30px;
+  --space-6: 40px;
+  --space-7: 60px;
+  --space-8: 100px;
+}
+</style>
+<!-- ==================== END BRAND BLOCK ==================== -->
+
+<style>
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 68px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--color-page);
+  color: var(--color-text);
+  font: 400 1rem/1.5 var(--font-body);
+  font-size-adjust: var(--body-adjust);
+  font-synthesis-weight: none;
+  font-variant-numeric: lining-nums;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, ul, blockquote, figure { margin: 0; }
+ul { padding: 0; list-style: none; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; background: var(--color-line); }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3 {
+  color: var(--color-heading);
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading);
+  letter-spacing: var(--tracking-heading);
+  font-size-adjust: none;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+h1 { font-size: calc(2rem * var(--h1-scale)); font-weight: var(--weight-h1); line-height: 1.14; }
+h2 { font-size: calc(1.75rem * var(--h-scale)); line-height: 1.2; }
+h3 { font-size: calc(1.375rem * var(--h-scale)); line-height: 1.25; }
+p { overflow-wrap: anywhere; text-wrap: pretty; }
+:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; }
+
+/* ---------- Empty states ----------
+   data-if holds a token. If the token is filled with nothing (or the
+   word MISSING), the element disappears along with its label. */
+[data-if=""], [data-if="MISSING"] { display: none !important; }
+h1:empty, h2:empty, h3:empty, p:empty, cite:empty, .stat span:empty,
+h2:has(.part):not(:has(.part:not(:empty))) { display: none; }
+.legal-name:not(:empty) + .legal-fallback { display: none; } /* no legal name: use the display name */
+.stats:not(:has(.stat:not([data-if=""], [data-if="MISSING"]))),
+.hours:not(:has(li:not([data-if=""], [data-if="MISSING"]))),
+.socials:not(:has(a:not([data-if=""], [data-if="MISSING"]))),
+.review:has(blockquote p:empty),
+.reviews:not(:has(blockquote p:not(:empty))),
+.faq-item:has(p:empty), .faq-item:has(summary:empty),
+.faq:not(:has(summary:not(:empty) + p:not(:empty))),
+.about:has(.about-body:empty) { display: none; }
+
+/* ---------- Layout ---------- */
+.wrap { width: min(100% - 2 * var(--space-4), 1360px); margin-inline: auto; }
+.section { padding-block: var(--space-7); }
+.tint { background: var(--color-tint); }
+.section-head { display: grid; gap: var(--space-1); margin-bottom: var(--space-6); }
+.section-head.center { justify-items: center; text-align: center; }
+.eyebrow { color: var(--color-heading); font-size: 0.875rem; font-weight: 500; line-height: 1.2; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  min-height: 50px; padding: 12px 22px;
+  border: 1.5px solid transparent; border-radius: var(--radius);
+  font: 600 0.9375rem/1.2 var(--font-body);
+  cursor: pointer; transition: filter 0.2s, background-color 0.2s;
+}
+.btn:hover { filter: brightness(1.1); }
+.btn-dark { background: var(--color-primary); color: var(--color-on-primary); }
+.btn-outline { border-color: currentColor; }
+.btn, .form input, .form textarea { font-size-adjust: var(--body-adjust); font-variant-numeric: lining-nums; }
+.btn-quote { padding-inline: 24px; background: var(--color-accent); color: var(--color-on-accent); }
+.icon { flex: none; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- Nav ---------- */
+.nav { position: sticky; top: 0; z-index: 10; background: var(--color-hero); color: var(--color-on-hero); }
+.nav .btn-dark { background: var(--color-on-hero); color: var(--color-hero); }
+.nav :focus-visible, .hero :focus-visible { outline-color: var(--color-on-hero); }
+.nav-row { display: flex; align-items: center; justify-content: space-between; min-height: 68px; }
+.logo { display: flex; align-items: center; min-width: 0; }
+.logo img { width: auto; min-width: 60px; max-width: 170px; height: 56px; object-fit: contain; background: none; }
+.logo img.no-photo { width: 96px; background: var(--color-line); }
+/* Wordmark shows only when there is no logo file */
+.logo img:not([data-if=""], [data-if="MISSING"]) + .wordmark { display: none; }
+.wordmark { color: inherit; font: var(--weight-h1) calc(1.375rem * var(--h-scale))/1.15 var(--font-heading); letter-spacing: var(--tracking-heading); }
+.menu-btn { width: 46px; height: 46px; padding: 11px; margin-right: -11px; border: 0; background: none; color: inherit; cursor: pointer; }
+.menu-btn .icon { width: 24px; height: 24px; }
+.menu {
+  position: absolute; inset: 100% 0 auto; display: none;
+  padding: var(--space-3) var(--space-4) var(--space-5);
+  background: var(--color-hero); border-top: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  box-shadow: 0 20px 30px rgb(0 0 0 / 0.12);
+}
+.menu.open { display: block; animation: fade 0.2s both; }
+.menu li > a { display: block; padding: 11px 0; font-weight: 500; }
+.menu .dropdown { display: none; }
+.menu-cta { display: grid; gap: var(--space-2); margin-top: var(--space-3); }
+
+/* ---------- Hero ----------
+   The gold chair is cut out of its photo along its own carved frame (the polygon
+   below) and runs off the right edge of the screen. Copy stays on the plain ground. */
+.hero {
+  --chair: polygon(3.67% 100.00%, 3.14% 99.95%, 2.74% 99.90%, 2.59% 98.65%, 2.56% 97.05%, 2.45% 95.91%, 2.45% 94.99%, 2.76% 94.23%, 3.16% 93.48%, 3.48% 92.65%, 3.70% 91.77%, 3.73% 90.93%, 3.71% 89.91%, 3.71% 88.35%, 3.81% 86.54%, 4.13% 84.59%, 4.54% 82.51%, 4.92% 80.25%, 5.27% 78.11%, 5.53% 76.49%, 5.79% 74.99%, 6.17% 73.21%, 6.52% 71.50%, 6.68% 70.18%, 6.73% 68.99%, 6.71% 67.71%, 6.63% 66.50%, 6.50% 65.40%, 6.30% 64.50%, 5.91% 64.15%, 5.69% 63.91%, 5.70% 62.78%, 5.79% 61.48%, 5.79% 60.56%, 5.89% 59.88%, 6.17% 59.44%, 6.74% 58.99%, 7.82% 58.33%, 9.03% 57.62%, 10.03% 56.91%, 10.85% 56.20%, 11.28% 55.50%, 11.60% 54.90%, 12.14% 54.35%, 12.82% 53.73%, 13.61% 52.95%, 14.39% 52.17%, 15.00% 51.54%, 15.60% 51.01%, 16.49% 50.59%, 17.41% 50.07%, 17.95% 49.29%, 18.31% 48.42%, 18.65% 47.51%, 18.94% 46.47%, 19.18% 45.29%, 19.36% 43.96%, 19.45% 42.43%, 19.47% 40.83%, 19.45% 39.26%, 19.36% 37.69%, 19.20% 36.14%, 18.94% 34.55%, 18.52% 32.88%, 18.00% 31.13%, 17.39% 29.25%, 16.74% 27.36%, 16.06% 25.45%, 15.49% 23.88%, 15.30% 23.19%, 15.17% 22.76%, 14.83% 22.17%, 14.55% 21.67%, 14.56% 21.45%, 14.56% 20.89%, 14.28% 19.51%, 13.93% 17.85%, 13.59% 16.21%, 13.31% 14.65%, 13.19% 13.40%, 13.20% 12.21%, 13.35% 10.82%, 13.61% 9.51%, 14.01% 8.52%, 14.51% 7.75%, 15.10% 7.15%, 15.78% 6.72%, 16.63% 6.46%, 17.51% 6.27%, 18.08% 6.06%, 18.62% 5.91%, 19.51% 5.87%, 20.54% 5.92%, 21.47% 6.02%, 22.57% 6.27%, 24.21% 6.80%, 25.99% 7.46%, 27.60% 8.20%, 29.10% 8.92%, 30.42% 9.53%, 31.58% 9.95%, 32.48% 9.90%, 33.08% 9.77%, 33.44% 9.93%, 34.09% 10.13%, 35.40% 10.20%, 36.88% 10.14%, 38.19% 9.86%, 39.44% 9.48%, 40.63% 9.11%, 41.86% 8.65%, 43.26% 8.04%, 44.70% 7.36%, 46.08% 6.64%, 47.41% 5.98%, 48.66% 5.47%, 49.87% 5.08%, 51.08% 4.84%, 52.20% 4.72%, 53.23% 4.78%, 54.10% 4.81%, 54.65% 4.59%, 54.93% 4.23%, 55.07% 3.84%, 55.20% 3.55%, 55.60% 3.35%, 56.15% 3.15%, 56.72% 2.98%, 57.27% 2.74%, 57.53% 2.32%, 57.66% 1.90%, 57.86% 1.40%, 58.12% 0.99%, 58.51% 0.82%, 58.95% 0.78%, 59.25% 0.89%, 59.70% 1.13%, 60.42% 1.37%, 61.20% 1.60%, 61.90% 1.75%, 62.57% 1.87%, 63.26% 2.04%, 64.08% 2.05%, 64.92% 1.54%, 65.61% 1.14%, 66.12% 1.26%, 66.61% 1.62%, 67.02% 2.17%, 67.28% 2.80%, 67.30% 3.36%, 67.28% 3.96%, 67.39% 4.58%, 67.61% 5.13%, 67.91% 5.63%, 68.51% 6.00%, 69.53% 6.05%, 70.62% 6.10%, 71.61% 6.39%, 72.64% 6.81%, 73.70% 7.28%, 74.69% 7.80%, 75.51% 8.41%, 76.35% 9.08%, 77.37% 9.76%, 78.44% 10.46%, 79.49% 11.16%, 80.54% 11.84%, 81.56% 12.46%, 82.65% 13.04%, 83.89% 13.63%, 85.18% 14.16%, 86.47% 14.59%, 87.62% 14.90%, 88.46% 15.03%, 89.12% 14.99%, 89.51% 14.72%, 89.70% 14.50%, 90.09% 14.38%, 90.42% 14.35%, 90.55% 14.52%, 90.86% 14.86%, 91.43% 15.10%, 92.19% 15.18%, 93.19% 14.99%, 94.32% 14.72%, 95.49% 14.48%, 96.80% 14.26%, 98.56% 14.10%, 100.00% 13.99%, 100% 100%);
+  position: relative; isolation: isolate; overflow: hidden; background: var(--color-hero); color: var(--color-on-hero);
+}
+.hero .wrap { display: contents; }
+.hero-photo { position: relative; z-index: -1; width: min(94vw, 470px); margin: 6px 0 0 auto; aspect-ratio: 958 / 1090; clip-path: var(--chair); }
+.hero-photo::after { content: ""; position: absolute; inset: 78% 0 0; background: linear-gradient(transparent, var(--hero-overlay)); }
+.hero { display: flex; flex-direction: column-reverse; }
+.hero-copy { display: grid; justify-items: start; gap: 14px; width: min(100% - 2 * var(--space-4), 640px); margin-inline: var(--space-4) auto; padding-block: 14px 0; }
+.hero h1 { color: inherit; }
+.license { display: flex; align-items: center; gap: var(--space-2); font-size: 0.875rem; font-weight: 500; }
+.license::before { content: ""; width: 24px; height: 1px; background: currentColor; opacity: 0.6; }
+.hero-sub { max-width: 34em; text-wrap: balance; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+@media (max-width: 809px) { /* both buttons fit on one line on a phone */
+  .actions .btn { padding-inline: 14px; white-space: nowrap; }
+}
+.stats { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); }
+.stat { display: flex; align-items: baseline; gap: var(--space-2); }
+.stat b { font: var(--weight-heading) calc(1.375rem * var(--h-scale))/1.2 var(--font-heading); overflow-wrap: anywhere; }
+.stat span { font-size: 0.9375rem; line-height: 1.4; overflow-wrap: anywhere; }
+
+/* ---------- Services ---------- */
+.cards { display: grid; gap: var(--space-6) var(--space-4); margin-bottom: var(--space-6); }
+.card img { height: auto; aspect-ratio: 1 / 1; border-radius: var(--radius); }
+.card:nth-child(1) img { object-position: 50% 34%; }
+.card:nth-child(2) img { object-position: 50% 12%; }
+.card:nth-child(3) img { object-position: 50% 45%; }
+.card-text { display: grid; gap: var(--space-1); padding-top: var(--space-4); }
+.card-text p { max-width: 32em; }
+
+/* ---------- About ---------- */
+.about-row { display: grid; gap: var(--space-5); }
+.about-photo { aspect-ratio: 1 / 1; border-radius: var(--radius); overflow: hidden; }
+.about-text { display: grid; justify-items: start; gap: var(--space-4); }
+.about-text .eyebrow { margin-bottom: calc(var(--space-1) - var(--space-4)); }
+.about-text .btn { margin-top: var(--space-3); }
+
+/* ---------- Gallery: last row always fills, whatever the photo count ---------- */
+.photos { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.photos figure { flex: 1 1 40%; height: 46vw; border-radius: var(--radius); overflow: hidden; }
+.photos figure:nth-child(1) img { object-position: 40% 50%; }
+.photos figure:nth-child(2) img { object-position: 60% 40%; }
+.photos figure:nth-child(3) img { object-position: 50% 0; }
+.photos figure:nth-child(4) img { object-position: 0 50%; }
+
+/* ---------- FAQ ---------- */
+.faq-list { max-width: 816px; margin-inline: auto; border-bottom: 1px solid var(--color-line); }
+.faq-item { border-top: 1px solid var(--color-line); }
+.faq-item summary {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-4);
+  padding: 20px 0; cursor: pointer; list-style: none;
+  color: var(--color-heading); font: var(--weight-heading) calc(1.125rem * var(--h-scale))/1.35 var(--font-heading);
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; flex: none; font: 400 1.5rem/0.8 var(--font-body); }
+.faq-item[open] summary::after { content: "\2212"; }
+.faq-item p { max-width: 62ch; padding: 0 0 24px; }
+.faq-item[open] p { animation: fade 0.3s both; }
+
+/* ---------- Reviews ---------- */
+.review-row { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-4); margin-bottom: var(--space-5); }
+.review { flex: 1 1 300px; max-width: 670px; padding: var(--space-5) var(--space-4); border-radius: var(--radius); background: var(--color-page); }
+/* A row of nailheads along the top, like the trim on the chair */
+.review::before { content: ""; display: block; height: 9px; margin-bottom: var(--space-4); background: radial-gradient(circle at 4.5px 4.5px, var(--color-trim) 4px, transparent 4.6px) 0 0 / 13px 9px round; }
+.review { display: flex; flex-direction: column; }
+.review blockquote { display: grid; gap: var(--space-3); flex: 1; grid-template-rows: auto 1fr auto; }
+.review blockquote p { color: var(--color-text); font-size: 1.0625rem; line-height: 1.6; }
+.stars { color: var(--color-trim); font-size: 1.125rem; letter-spacing: 0.12em; line-height: 1; }
+.review cite { font-size: 0.9375rem; font-style: normal; font-weight: 600; }
+.center-row { display: flex; justify-content: center; }
+
+/* ---------- Service areas ---------- */
+.areas .section-head { margin-bottom: var(--space-5); }
+.area-list { display: grid; }
+.area-list li { display: flex; align-items: center; gap: var(--space-3); padding: 16px 0; border-top: 1px solid var(--color-line); color: var(--color-heading); font: var(--weight-heading) calc(1.25rem * var(--h-scale))/1.25 var(--font-heading); overflow-wrap: anywhere; }
+.area-list .icon { color: var(--color-trim); }
+
+/* ---------- Quote form ---------- */
+.areas:not([data-if=""], [data-if="MISSING"]) + .quote { padding-top: 0; }
+.quote-row { display: grid; gap: var(--space-6); }
+.contact { display: grid; align-content: start; gap: var(--space-3); }
+.contact a, .contact address { font-size: 1.0625rem; font-style: normal; font-weight: 500; }
+.contact a { justify-self: start; padding-block: 4px; }
+.contact a:hover { text-decoration: underline; }
+.map { width: 100%; height: 280px; margin-top: var(--space-2); border: 0; border-radius: var(--radius); background: var(--color-line); }
+.form { display: grid; gap: var(--space-3); padding: var(--space-5) var(--space-4); border-radius: var(--radius); background: var(--color-tint); }
+.form label { display: grid; gap: 6px; color: var(--color-heading); font-size: 0.9375rem; font-weight: 500; }
+.form input, .form textarea { width: 100%; padding: 13px 14px; border: 1px solid #8A959E; border-radius: var(--radius); background: #FFF; color: #1B1B1F; font: 400 1rem/1.4 var(--font-body); }
+.form textarea { min-height: 130px; resize: vertical; }
+.form-note { color: var(--color-heading); font-weight: 500; }
+
+.modal { width: min(100% - 2 * var(--space-4), 620px); max-height: 88dvh; padding: 0; border: 0; border-radius: calc(var(--radius) * 1.5); background: var(--color-tint); }
+.modal[open] { animation: fade 0.2s both; }
+.modal::backdrop { background: rgb(0 0 0 / 0.7); }
+.modal-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); padding: var(--space-4) var(--space-4) 0; }
+.modal-close { flex: none; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--color-page); color: var(--color-heading); font-size: 1.5rem; line-height: 1; cursor: pointer; }
+
+/* ---------- Footer ---------- */
+.footer { padding-block: var(--space-7) calc(100px + env(safe-area-inset-bottom)); /* room for the call bar */ background: var(--color-primary); color: var(--color-on-primary); }
+.footer-row { display: grid; gap: var(--space-7); }
+.footer-brand { display: grid; justify-items: start; gap: var(--space-4); max-width: 430px; }
+.footer .wordmark { color: inherit; }
+.footer .logo img { padding: 6px 10px; border-radius: var(--radius); background: #FFF; }
+.socials { display: flex; gap: var(--space-2); margin-left: -10px; }
+.socials a { display: grid; place-items: center; width: 44px; height: 44px; }
+.socials svg { width: 24px; height: 24px; fill: currentColor; }
+.footer-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-4); font-size: 0.9375rem; }
+.footer-cols b { display: block; margin-bottom: var(--space-2); font-weight: 600; }
+.footer-cols li { overflow-wrap: anywhere; }
+.footer-cols li, .footer-cols li a { padding-block: 5px; }
+.footer-cols li:has(a) { padding-block: 0; }
+.footer-cols li a { display: inline-block; }
+.footer a:hover { text-decoration: underline; }
+.footer .btn:hover { text-decoration: none; }
+.legal { margin-top: var(--space-7); padding-top: var(--space-4); border-top: 1px solid rgb(255 255 255 / 0.25); font-size: 0.875rem; }
+
+/* ---------- Mobile call bar ---------- */
+.call-bar {
+  position: fixed; z-index: 9; inset: auto 0 0;
+  padding: 12px var(--space-4) calc(12px + env(safe-area-inset-bottom));
+  background: var(--color-page); box-shadow: 0 -4px 20px rgb(0 0 0 / 0.12);
+}
+.call-bar .btn { display: flex; min-height: 56px; font-size: 1.0625rem; }
+
+/* ---------- Motion: fades and rises only ---------- */
+@keyframes fade { from { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(32px); } }
+.hero-copy { animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.js .reveal { opacity: 0; }
+.js .reveal.seen { opacity: 1; animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.cards > :nth-child(2) { animation-delay: 0.1s !important; }
+.cards > :nth-child(3) { animation-delay: 0.2s !important; }
+.cards > :nth-child(4) { animation-delay: 0.3s !important; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; }
+}
+
+/* ---------- Tablet, 810px and up ---------- */
+@media (min-width: 810px) {
+  .call-bar { display: none; }
+  .footer { padding-bottom: var(--space-5); }
+  .wrap { width: min(100% - 2 * var(--space-5), 1360px); }
+  .section { padding-block: var(--space-8); }
+  .section-head { margin-bottom: var(--space-7); }
+  h1 { font-size: calc(2.5rem * var(--h1-scale)); }
+  h2 { font-size: calc(2.25rem * var(--h-scale)); }
+  h3 { font-size: calc(1.5rem * var(--h-scale)); }
+  .hero { min-height: calc(50vw * 1.138 + 40px); justify-content: center; }
+  .hero-photo { position: absolute; inset: auto 0 0 auto; width: 50vw; margin: 0; }
+  .hero-copy { gap: var(--space-4); width: calc(50vw - 40px); margin-left: var(--space-5); padding-block: var(--space-6); }
+  .about-body { font-size: 1.0625rem; }
+  .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .card img { aspect-ratio: 4 / 5; }
+  .about-row:has(.about-photo:not([data-if=""], [data-if="MISSING"])) { grid-template-columns: 1fr 1fr; align-items: center; gap: var(--space-6); }
+  .about-photo { order: 2; }
+  .about-text { max-width: 600px; }
+  .photos { gap: var(--space-3); }
+  .photos figure { flex-basis: 30%; height: 280px; }
+  /* Exactly four photos: two by two */
+  .photos:has(:nth-child(4):not([data-if=""], [data-if="MISSING"])):not(:has(:nth-child(5):not([data-if=""], [data-if="MISSING"]))) figure { flex-basis: 45%; height: 360px; }
+  .review { padding: var(--space-6); }
+  .area-list { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0 var(--space-5); }
+  .area-list li { padding-block: 24px; font-size: calc(1.5rem * var(--h-scale)); }
+  .quote-row { grid-template-columns: 1fr 1fr; }
+  .form { padding: var(--space-6); }
+  .modal-head { padding: var(--space-5) var(--space-6) 0; }
+  .modal .form { padding-top: var(--space-5); }
+  .footer-cols { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* ---------- Desktop, 1200px and up ---------- */
+@media (min-width: 1200px) {
+  .wrap { width: min(100% - 2 * var(--space-6), 1360px); }
+  h1 { font-size: calc(3.5rem * var(--h1-scale)); }
+  h2 { font-size: calc(2.75rem * var(--h-scale)); }
+  .hero-sub, .about-body { font-size: 1.125rem; }
+  .hero { min-height: calc(min(47vw, 860px) * 1.138 + 24px); }
+  .hero-photo { width: min(47vw, 860px); }
+  .hero-copy { gap: 28px; width: min(100vw - min(47vw, 860px) - 60px, 640px); margin-left: max(var(--space-6), calc((100vw - 1360px) / 2)); padding-block: var(--space-7); }
+  .stat b { font-size: calc(1.625rem * var(--h-scale)); }
+  .cards { column-gap: var(--space-5); }
+  .wordmark { font-size: calc(1.625rem * var(--h-scale)); }
+  .stat span { font-size: 1rem; }
+  .about-row { gap: var(--space-7) !important; }
+  /* Six photos: staggered columns like the Framer gallery */
+  .photos:has(:nth-child(6):not([data-if=""], [data-if="MISSING"])) { display: block; columns: 3; column-gap: var(--space-3); }
+  .photos:has(:nth-child(6):not([data-if=""], [data-if="MISSING"])) figure { height: 300px; margin-bottom: var(--space-3); break-inside: avoid; }
+  .photos:has(:nth-child(6):not([data-if=""], [data-if="MISSING"])) figure:is(:nth-child(2), :nth-child(3), :nth-child(6)) { height: 520px; }
+
+  html { scroll-padding-top: 90px; }
+  .nav-row { min-height: 90px; }
+  .logo img { height: 70px; max-width: 220px; }
+  .logo img.no-photo { width: 112px; }
+  .menu-btn { display: none; }
+  .menu { position: static; display: flex; align-items: center; gap: var(--space-5); padding: 0; border: 0; box-shadow: none; }
+  .menu > ul { display: flex; gap: var(--space-4); }
+  .menu li { position: relative; }
+  .menu li > a { padding: 12px 0; font-size: 0.875rem; }
+  .menu li > a:hover { text-decoration: underline; text-underline-offset: 5px; }
+  .menu li:is(:hover, :focus-within) > .dropdown { display: block; animation: fade 0.2s both; }
+  .menu .dropdown { position: absolute; top: 100%; left: -16px; min-width: 180px; padding: 8px 16px; border-radius: var(--radius); background: var(--color-page); color: var(--color-heading); box-shadow: 0 10px 30px rgb(0 0 0 / 0.14); }
+  .menu-cta { display: flex; align-items: center; margin: 0; }
+  .menu-cta .btn-outline { border-color: transparent; padding-inline: 12px; }
+  .footer-row { grid-template-columns: 430px minmax(0, 700px); justify-content: space-between; }
+  .legal { margin-top: var(--space-8); }
+}
+</style>
+
+<script>
+document.documentElement.classList.add("js");
+// A photo that fails to load becomes a plain tinted box, never a broken-image icon.
+document.addEventListener("error", function (e) {
+  var img = e.target;
+  if (img.tagName !== "IMG" || img.classList.contains("no-photo")) return;
+  img.classList.add("no-photo");
+  img.src = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==";
+}, true);
+</script>
+</head>
+
+<body>
+
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+</svg>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="logo" href="#home">
+      <img src="" data-if="" alt="Petite Paw Palace logo">
+      <span class="wordmark">Petite Paw Palace</span>
+    </a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg class="icon"><use href="#i-menu"/></svg></button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li data-if="web/gallery-white-poodle.jpg"><a href="#gallery">Gallery</a></li>
+        <li data-if="Daycare"><a href="#services">Services</a>
+          <ul class="dropdown">
+            <li data-if="Daycare"><a href="#services">Daycare</a></li>
+            <li data-if="Boarding"><a href="#services">Boarding</a></li>
+            <li data-if="Grooming"><a href="#services">Grooming</a></li>
+            <li data-if=""><a href="#services"></a></li>
+          </ul>
+        </li>
+        <li data-if="McKinney"><a href="#areas">Service Areas</a>
+          <ul class="dropdown">
+            <li data-if="McKinney"><a href="#areas">McKinney</a></li>
+            <li data-if="Allen"><a href="#areas">Allen</a></li>
+            <li data-if="Fairview"><a href="#areas">Fairview</a></li>
+            <li data-if="Princeton"><a href="#areas">Princeton</a></li>
+          </ul>
+        </li>
+        <li><a href="#quote">Contact</a></li>
+      </ul>
+      <div class="menu-cta">
+        <a class="btn btn-outline" href="tel:+18445457297" data-if="(844) 545-7297"><svg class="icon"><use href="#i-phone"/></svg>(844) 545-7297</a>
+        <a class="btn btn-dark" href="#quote" data-quote>Get Free Quote</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- 1. HERO + TRUST -->
+  <section class="hero">
+    <div class="hero-photo" data-if="web/hero-dog-on-gold-chair.jpg"><img src="web/hero-dog-on-gold-chair.jpg" alt="A small white dog with brown and black ears standing on the seat of a carved gold armchair" fetchpriority="high"></div>
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="license" data-if=""></p>
+        <h1>Boarding, daycare and grooming for McKinney’s little dogs</h1>
+        <p class="hero-sub">Daycare ends with a report card, with photos and videos of your dog’s day.</p>
+        <div class="actions">
+          <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+          <a class="btn btn-outline" href="tel:+18445457297" data-if="(844) 545-7297"><svg class="icon"><use href="#i-phone"/></svg>(844) 545-7297</a>
+        </div>
+        <div class="stats">
+          <div class="stat" data-if="5.0"><b>&#9733; 5.0</b><span>from 5 Google reviews</span></div>
+          <div class="stat" data-if=""><b></b><span></span></div>
+          <div class="stat" data-if=""><b></b><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SERVICES -->
+  <section class="section tint" id="services" data-if="Daycare">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Our Services</p>
+        <h2><span class="part">Stay the day, stay the night</span> <span class="part">or get a haircut</span></h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal" data-if="Daycare">
+          <img src="web/service-daycare-dog-with-toy.jpg" data-if="web/service-daycare-dog-with-toy.jpg" alt="A tan dog walking across the playroom with a tennis ball rope toy in its mouth" loading="lazy">
+          <div class="card-text"><h3>Daycare</h3><p>Playtime indoors and out in the yard, then a report card at the end of the day.</p></div>
+        </article>
+        <article class="card reveal" data-if="Boarding">
+          <img src="web/service-boarding-dog-on-blankets.jpg" data-if="web/service-boarding-dog-on-blankets.jpg" alt="A tan dog in a red collar standing on soft blankets with toys behind it" loading="lazy">
+          <div class="card-text"><h3>Boarding</h3><p>Overnight stays for small dogs. First time away? You can try a daycare day first.</p></div>
+        </article>
+        <article class="card reveal" data-if="Grooming">
+          <img src="web/service-grooming-terrier-on-table.jpg" data-if="web/service-grooming-terrier-on-table.jpg" alt="A small brown and white dog in a blue paw print bandana standing on the grooming table" loading="lazy">
+          <div class="card-text"><h3>Grooming</h3><p>A groomer for little dogs, in the same building as daycare and boarding.</p></div>
+        </article>
+        <article class="card reveal" data-if="">
+          <img src="" data-if="" alt="" loading="lazy">
+          <div class="card-text"><h3></h3><p></p></div>
+        </article>
+      </div>
+      <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+    </div>
+  </section>
+
+  <!-- 3. ABOUT -->
+  <section class="section about" id="about">
+    <div class="wrap about-row">
+      <div class="about-photo" data-if="web/about-two-dogs-in-yard.jpg"><img src="web/about-two-dogs-in-yard.jpg" alt="Two small dogs running across the turf yard beside the yellow and blue agility poles" loading="lazy"></div>
+      <div class="about-text reveal">
+        <p class="eyebrow">About Us</p>
+        <h2>A whole place set up for little dogs</h2>
+        <p class="about-body">Petite Paw Palace takes care of small dogs on West Virginia Street in McKinney. Outside there’s a fenced turf yard with agility poles and a jump. Inside there’s a rose-red playroom with plenty of toys. Customers say it’s clean, and that the staff really get to know each dog.</p>
+        <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GALLERY -->
+  <section class="section" id="gallery" data-if="web/gallery-white-poodle.jpg">
+    <div class="wrap">
+      <div class="section-head reveal"><h2>Our Work</h2></div>
+      <div class="photos">
+        <figure data-if="web/gallery-white-poodle.jpg"><img src="web/gallery-white-poodle.jpg" alt="A white poodle mix with a fresh short trim standing on the turf" loading="lazy"></figure>
+        <figure data-if="web/gallery-yorkie-on-turf.jpg"><img src="web/gallery-yorkie-on-turf.jpg" alt="A long-haired tan and gray dog lying on the turf with its mouth open" loading="lazy"></figure>
+        <figure data-if="web/gallery-scruffy-dog-treat-tray.jpg"><img src="web/gallery-scruffy-dog-treat-tray.jpg" alt="A scruffy white dog licking its nose beside a treat tray in the playroom" loading="lazy"></figure>
+        <figure data-if="web/gallery-two-dogs-on-turf.jpg"><img src="web/gallery-two-dogs-on-turf.jpg" alt="A black dog and a small white dog in a blue harness side by side on the turf" loading="lazy"></figure>
+        <figure data-if="web/gallery-dog-agility-poles.jpg"><img src="web/gallery-dog-agility-poles.jpg" alt="A small fluffy dog running between yellow agility poles" loading="lazy"></figure>
+        <figure data-if="web/gallery-spotted-dog-green-harness.jpg"><img src="web/gallery-spotted-dog-green-harness.jpg" alt="A white and tan long-eared dog in a green harness lying on the turf" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FAQ -->
+  <section class="section faq" id="faq">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item"><summary>How will I know how my dog’s day went?</summary><p>You’ll get a report card at the end of the day, with photos and videos of your dog.</p></details>
+        <details class="faq-item"><summary>Is it only for small dogs?</summary><p>Yes. Boarding, daycare and grooming are all for small dogs. If you’re not sure about your dog’s size, call (844) 545-7297 and ask.</p></details>
+        <details class="faq-item"><summary>My dog gets overwhelmed around other dogs. Can you help?</summary><p>Tell the staff before your visit. For one first-time daycare guest, they introduced the other dogs gradually.</p></details>
+        <details class="faq-item"><summary>Can my dog get one-on-one time?</summary><p>Yes. One Google reviewer paid for one-on-one play sessions during a half-day stay. Ask about them when you call.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. REVIEWS -->
+  <section class="section tint reviews" id="reviews">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">Testimonials</p>
+        <h2>Hear From Our Happy Customers</h2>
+      </div>
+      <div class="review-row">
+        <div class="review reveal"><blockquote><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Everyone was friendly, acknowledged that my dog can be a little overwhelmed meeting too many dogs at once and introduced dogs gradually, sent an update with how he was doing, and sent a report card with photos and videos at the end of the day. As an anxious dog mom I felt very relieved about boarding him for the first time after this daycare trial! Thank you! 🥹</p><cite>Laryssa P.</cite></blockquote></div>
+        <div class="review reveal"><blockquote><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>I had such a great experience with Petite Paw Palace! I brought my two dogs in for a half-day stay and paid for the one-on-one play sessions, and it was absolutely worth it. The staff spent quality time with each of my dogs, making sure they got plenty of individual attention, exercise, and love. When I picked them up, they were exhausted in the best way from playing so much, which told me they had an amazing day! It’s clear the staff genuinely cares about the dogs and goes above and beyond to make them feel happy and comfortable. I highly recommend Petite Paw Palace to anyone looking for a place where their pups will be treated like family. We’ll definitely be back!</p><cite>Faith</cite></blockquote></div>
+      </div>
+      <div class="center-row" data-if="https://www.google.com/maps/search/?api=1&amp;query=Petite%20Paw%20Palace&amp;query_place_id=ChIJL8bQPEETTIYRMO41W5guZac"><a class="btn btn-quote" href="https://www.google.com/maps/search/?api=1&amp;query=Petite%20Paw%20Palace&amp;query_place_id=ChIJL8bQPEETTIYRMO41W5guZac" target="_blank" rel="noopener">Leave Us A Review</a></div>
+    </div>
+  </section>
+
+  <!-- 7. SERVICE AREAS -->
+  <section class="section areas" id="areas" data-if="McKinney">
+    <div class="wrap">
+      <div class="section-head reveal"><h2>Areas We Serve</h2></div>
+      <ul class="area-list">
+        <li data-if="McKinney"><svg class="icon"><use href="#i-pin"/></svg>McKinney</li>
+        <li data-if="Allen"><svg class="icon"><use href="#i-pin"/></svg>Allen</li>
+        <li data-if="Fairview"><svg class="icon"><use href="#i-pin"/></svg>Fairview</li>
+        <li data-if="Princeton"><svg class="icon"><use href="#i-pin"/></svg>Princeton</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 8. QUOTE FORM -->
+  <section class="section quote" id="quote">
+    <div class="wrap quote-row">
+      <div class="contact">
+        <h2>Request A Free Quote</h2>
+        <a href="tel:+18445457297" data-if="(844) 545-7297">(844) 545-7297</a>
+        <a href="mailto:" data-if=""></a>
+        <address data-if="1824 W Virginia St, McKinney, TX 75069">1824 W Virginia St, McKinney, TX 75069</address>
+        <iframe class="map" data-if="Petite%20Paw%20Palace%2C%201824%20W%20Virginia%20St%2C%20McKinney%2C%20TX%2075069" src="https://www.google.com/maps?q=Petite%20Paw%20Palace%2C%201824%20W%20Virginia%20St%2C%20McKinney%2C%20TX%2075069&amp;output=embed" title="Map" loading="lazy"></iframe>
+      </div>
+      <form class="form" id="quote-form">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email"></label>
+        <label>What do you need done?<textarea name="details"></textarea></label>
+        <button class="btn btn-dark" type="submit">Get Free Quote</button>
+        <p class="form-note" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <a class="logo" href="#home">
+          <img src="" data-if="" alt="Petite Paw Palace logo">
+          <span class="wordmark">Petite Paw Palace</span>
+        </a>
+        <p>Boarding, daycare and grooming for small dogs in McKinney, TX.</p>
+        <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+        <div class="socials">
+          <a href="https://www.facebook.com/profile.php?id=61574434845603" data-if="https://www.facebook.com/profile.php?id=61574434845603" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 1 0-13.900 11.900v-8.400H7.100V12h3V9.400c0-3 1.800-4.700 4.500-4.700 1.300 0 2.700.2 2.700.2v3h-1.500c-1.500 0-2 .9-2 1.900V12h3.400l-.5 3.500h-2.800v8.400A12 12 0 0 0 24 12Z"/></svg></a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Petite%20Paw%20Palace&amp;query_place_id=ChIJL8bQPEETTIYRMO41W5guZac" data-if="https://www.google.com/maps/search/?api=1&amp;query=Petite%20Paw%20Palace&amp;query_place_id=ChIJL8bQPEETTIYRMO41W5guZac" aria-label="Google" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12.200 10.300v3.700h5.200c-.2 1.300-1.600 3.900-5.200 3.900a5.900 5.900 0 0 1 0-11.800c1.800 0 3 .8 3.700 1.400l2.500-2.400A9 9 0 0 0 12.200 2.600a9.400 9.400 0 1 0 0 18.800c5.400 0 9-3.800 9-9.200 0-.7 0-1.300-.2-1.900h-8.800Z"/></svg></a>
+          <a href="https://www.yelp.com/biz/petite-paw-palace-mckinney" data-if="https://www.yelp.com/biz/petite-paw-palace-mckinney" aria-label="Yelp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M11.500 2.300c-1.700 0-4 .6-5.300 1.300-.5.300-.6.800-.3 1.300l4.200 6.700c.6.900 1.800.5 1.800-.6l.5-7.700c0-.6-.3-1-.9-1ZM4.700 10c-.4 1-.6 2.700-.5 3.800.1.500.5.800 1 .7l4.600-1c.9-.2 1-1.300.2-1.700L5.900 9.600c-.5-.2-1-.1-1.200.4Zm5.700 5-3.200 3.500c-.3.400-.3.900.1 1.200.8.700 2.300 1.300 3.400 1.400.5.100.9-.3.900-.8l.2-4.700c0-.9-.9-1.300-1.400-.6Zm3.100-.3 2.500 4c.3.400.8.500 1.200.2 1-.7 1.900-2 2.300-3 .2-.5 0-.9-.5-1.100l-4.500-1.400c-.9-.3-1.500.6-1 1.300Zm.4-2.400 4.600-1.200c.5-.1.700-.6.500-1-.4-1-1.500-2.300-2.400-2.900-.4-.3-.9-.2-1.200.2l-2.600 3.800c-.5.700.2 1.400 1.100 1.100Z"/></svg></a>
+          <a href="" data-if="" aria-label="Thumbtack" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24ZM6.500 7h11v2.300h-11V7Zm7 9.200c0 1-.4 2-1.500 3.600-1.100-1.600-1.500-2.600-1.500-3.600v-5.300c.9-.5 1.900-.8 3-.8v6.100Z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-cols">
+        <div><b>Menu</b><ul>
+          <li><a href="#home">Home</a></li>
+          <li data-if="web/gallery-white-poodle.jpg"><a href="#gallery">Gallery</a></li>
+          <li><a href="#quote">Contact</a></li>
+        </ul></div>
+        <div data-if="Daycare"><b>Services</b><ul>
+          <li data-if="Daycare"><a href="#services">Daycare</a></li>
+          <li data-if="Boarding"><a href="#services">Boarding</a></li>
+          <li data-if="Grooming"><a href="#services">Grooming</a></li>
+          <li data-if=""><a href="#services"></a></li>
+        </ul></div>
+        <div data-if="McKinney"><b>Service Areas</b><ul>
+          <li data-if="McKinney"><a href="#areas">McKinney</a></li>
+          <li data-if="Allen"><a href="#areas">Allen</a></li>
+          <li data-if="Fairview"><a href="#areas">Fairview</a></li>
+          <li data-if="Princeton"><a href="#areas">Princeton</a></li>
+        </ul></div>
+        <div class="hours"><b>Operating Hours</b><ul>
+          <li data-if="Closed">Sun: Closed</li>
+          <li data-if="8 AM-6 PM">Mon: 8 AM-6 PM</li>
+          <li data-if="8 AM-6 PM">Tue: 8 AM-6 PM</li>
+          <li data-if="8 AM-6 PM">Wed: 8 AM-6 PM</li>
+          <li data-if="8 AM-6 PM">Thu: 8 AM-6 PM</li>
+          <li data-if="8 AM-6 PM">Fri: 8 AM-6 PM</li>
+          <li data-if="9 AM-2 PM">Sat: 9 AM-2 PM</li>
+        </ul></div>
+      </div>
+    </div>
+    <p class="legal">&copy; <span class="part">2026</span> <span class="legal-name">Petite Paw Palace</span><span class="legal-fallback">Petite Paw Palace</span>. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- MOBILE CALL BAR -->
+<div class="call-bar" data-if="(844) 545-7297">
+  <a class="btn btn-dark" href="tel:+18445457297"><svg class="icon"><use href="#i-phone"/></svg>Call (844) 545-7297</a>
+</div>
+
+<!-- QUOTE POP-UP: the form is copied in from the section above -->
+<dialog class="modal" aria-labelledby="modal-title">
+  <div class="modal-head"><h2 id="modal-title">Get A Free Quote</h2><button class="modal-close" type="button" aria-label="Close">&times;</button></div>
+</dialog>
+
+<script>
+(function () {
+  // Text filled with nothing, or with the word MISSING, becomes truly empty so the CSS above hides it
+  document.querySelectorAll("h1, h2, h3, p, cite, summary, .stat span, .part, .legal-name").forEach(function (el) {
+    if (!el.children.length && /^(MISSING|\s)*$/.test(el.textContent)) el.textContent = "";
+  });
+
+  // Mobile menu
+  var menu = document.getElementById("menu"), menuBtn = document.querySelector(".menu-btn");
+  function setMenu(open) { menu.classList.toggle("open", open); menuBtn.setAttribute("aria-expanded", open); }
+  menuBtn.addEventListener("click", function () { setMenu(!menu.classList.contains("open")); });
+  menu.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+
+  // Quote pop-up. Without it, quote buttons simply jump to the form section.
+  var modal = document.querySelector(".modal"), copy = document.getElementById("quote-form").cloneNode(true);
+  copy.removeAttribute("id");
+  modal.append(copy);
+  if (modal.showModal) document.querySelectorAll("[data-quote]").forEach(function (a) {
+    a.addEventListener("click", function (e) { e.preventDefault(); modal.showModal(); });
+  });
+  modal.addEventListener("click", function (e) { if (e.target === modal || e.target.closest(".modal-close")) modal.close(); });
+
+  // Mockup only: the form is not connected to anything, and says so.
+  document.querySelectorAll(".form").forEach(function (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      form.querySelector(".form-note").textContent = "This is a preview, so nothing was sent.";
+    });
+  });
+
+  // Fade and rise on scroll
+  var items = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window)) return items.forEach(function (el) { el.classList.add("seen"); });
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("seen"); io.unobserve(x.target); } });
+  });
+  items.forEach(function (el) { io.observe(el); });
+})();
+</script>
+<script type="application/json" id="style-options">
+{"h":[
+ {"id": "H1", "family": "Prata", "gf": "Prata", "css": "\"Prata\", \"Didot\", \"Times New Roman\", serif", "vars": {"--weight-h1": "400", "--weight-heading": "400", "--tracking-heading": "-0.01em", "--h1-scale": "1", "--h-scale": "1"}, "why": "A dressy serif with fine hairlines and curled ends, the closest cousin of the word PALACE in their logo."},
+ {"id": "H2", "family": "Cormorant Infant", "gf": "Cormorant+Infant:wght@700", "css": "\"Cormorant Infant\", \"Garamond\", \"Times New Roman\", serif", "vars": {"--weight-h1": "700", "--weight-heading": "700", "--tracking-heading": "-0.015em", "--h1-scale": "1.2", "--h-scale": "1.2"}, "why": "A storybook serif drawn with simple schoolbook letters, small and delicate like the dogs."},
+ {"id": "H3", "family": "Merienda", "gf": "Merienda:wght@700", "css": "\"Merienda\", \"Trebuchet MS\", cursive", "vars": {"--weight-h1": "700", "--weight-heading": "700", "--tracking-heading": "-0.02em", "--h1-scale": "0.88", "--h-scale": "0.88"}, "why": "Friendly brush lettering that picks up the script half of their logo and still reads easily on a phone."}
+],
+"b":[
+ {"id": "B1", "family": "Sen", "gf": "Sen:wght@400;500;600", "css": "\"Sen\", \"Helvetica Neue\", Arial, sans-serif", "vars": {"--body-adjust": "none"}, "why": "Round, open and plain, so the headline gets to be the fancy one."},
+ {"id": "B2", "family": "Ysabeau", "gf": "Ysabeau:wght@400;500;600", "css": "\"Ysabeau\", \"Gill Sans\", Optima, sans-serif", "vars": {"--body-adjust": "0.47"}, "why": "A sans with the slim, calligraphic shapes of an old serif, the most elegant of the three."},
+ {"id": "B3", "family": "EB Garamond", "gf": "EB+Garamond:wght@400;500;600", "css": "\"EB Garamond\", Garamond, Georgia, serif", "vars": {"--body-adjust": "0.46"}, "why": "A classic book serif for a page that feels like a printed invitation."}
+],
+"c":[
+ {"id": "C1", "name": "Playroom wall and gold chair", "vars": {"--color-primary": "#8C2A41", "--color-on-primary": "#FFFFFF", "--color-accent": "#F2C75C", "--color-on-accent": "#2B1508", "--color-heading": "#4A1322", "--color-text": "#43343A", "--color-muted": "#6B565D", "--color-page": "#FFFFFF", "--color-tint": "#FAF0EF", "--color-line": "#EAD6D6", "--color-hero": "#8C2A41", "--color-on-hero": "#FFFFFF", "--color-trim": "#B8862F", "--hero-overlay": "rgb(74 19 34 / 0.35)"}, "why": "The rose-red wall of their playroom, deepened, with a button in the gold of the chair."},
+ {"id": "C2", "name": "Logo black, gold and ivory", "vars": {"--color-primary": "#1D1A17", "--color-on-primary": "#FFFFFF", "--color-accent": "#CE9C3C", "--color-on-accent": "#1B1408", "--color-heading": "#1D1A17", "--color-text": "#3D3731", "--color-muted": "#665D53", "--color-page": "#FFFFFF", "--color-tint": "#FAF5EB", "--color-line": "#E6DCC8", "--color-hero": "#F7EDDB", "--color-on-hero": "#1D1A17", "--color-trim": "#B8862F", "--hero-overlay": "rgb(29 26 23 / 0.28)"}, "why": "The colors of their logo and Facebook banner: a pale ivory hero, black lettering and gold buttons."},
+ {"id": "C3", "name": "Turf and agility poles", "vars": {"--color-primary": "#1C5130", "--color-on-primary": "#FFFFFF", "--color-accent": "#FFCB2E", "--color-on-accent": "#1D1A08", "--color-heading": "#143C23", "--color-text": "#2F3D33", "--color-muted": "#53645A", "--color-page": "#FFFFFF", "--color-tint": "#EFF6EC", "--color-line": "#D2E0CF", "--color-hero": "#1C5130", "--color-on-hero": "#FFFFFF", "--color-trim": "#2F7A49", "--hero-overlay": "rgb(13 42 24 / 0.4)"}, "why": "The green turf of the play yard with a button in the yellow of the agility poles."}
+]}
+</script>
+<script>
+// Review-page style switcher. Does nothing unless the URL has ?h=, &b= or &c= (values 1-3).
+(function () {
+  var q = new URLSearchParams(location.search);
+  if (!q.has("h") && !q.has("b") && !q.has("c")) return;
+  var opts = JSON.parse(document.getElementById("style-options").textContent);
+  function pick(list, key) { var n = parseInt(q.get(key), 10); return list[(n >= 1 && n <= list.length) ? n - 1 : 0]; }
+  var h = pick(opts.h, "h"), b = pick(opts.b, "b"), c = pick(opts.c, "c");
+  var link = document.createElement("link");
+  link.rel = "stylesheet";
+  link.href = "https://fonts.googleapis.com/css2?family=" + h.gf + "&family=" + b.gf + "&display=swap";
+  document.head.appendChild(link);
+  var root = document.documentElement.style, vars = Object.assign({}, h.vars || {}, b.vars || {}, c.vars);
+  Object.keys(vars).forEach(function (k) { root.setProperty(k, vars[k]); });
+  root.setProperty("--font-heading", h.css);
+  root.setProperty("--font-body", b.css);
+})();
+</script>
+</body>
+</html>

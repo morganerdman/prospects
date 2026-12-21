@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | Petite Paw Palace</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Prata&family=Cormorant+Infant:wght@700&family=Merienda:wght@700&family=Sen:wght@400;500;600&family=Ysabeau:wght@400;500;600&family=EB+Garamond:wght@400;500;600&display=swap");
+:root {
+  --color-primary: #8C2A41;
+  --color-on-primary: #FFFFFF;
+  --color-accent: #F2C75C;
+  --color-on-accent: #2B1508;
+  --color-heading: #4A1322;
+  --color-text: #43343A;
+  --color-muted: #6B565D;
+  --color-page: #FFFFFF;
+  --color-tint: #FAF0EF;
+  --color-line: #EAD6D6;
+  --color-hero: #8C2A41;
+  --color-on-hero: #FFFFFF;
+  --color-trim: #B8862F;
+  --hero-overlay: rgb(74 19 34 / 0.35);
+  --radius: 12px;
+  --font-heading: "Prata", "Didot", "Times New Roman", serif;
+  --font-body: "Sen", "Helvetica Neue", Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-page); color: var(--color-text); font: 400 1rem/1.5 var(--font-body); font-synthesis-weight: none; font-variant-numeric: lining-nums; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p { margin: 0; }
+.wrap { width: min(100% - 40px, 1040px); margin-inline: auto; }
+header { padding-block: 48px; background: var(--color-hero); color: var(--color-on-hero); }
+header h1 { font: 400 2.75rem/1.1 var(--font-heading); }
+header p { max-width: 66ch; margin-top: 14px; }
+main { display: grid; gap: 56px; padding-block: 48px 72px; }
+section { display: grid; gap: 16px; }
+h2 { color: var(--color-heading); font: 400 1.75rem/1.2 var(--font-heading); }
+.opt { display: grid; gap: 12px; padding: 22px 0; border-top: 1px solid var(--color-line); }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.meta b { color: var(--color-heading); font-weight: 600; }
+.tag { padding: 3px 10px; border-radius: 6px; background: var(--color-accent); color: var(--color-on-accent); font-size: 0.8125rem; font-weight: 600; }
+.why { max-width: 70ch; color: var(--color-muted); font-size: 0.9375rem; }
+.sample-h { color: var(--color-heading); line-height: 1.1; }
+.name-b { color: var(--color-heading); font-size: 1.5rem; font-weight: 600; line-height: 1.2; }
+.sample-b { max-width: 64ch; font-size: 1.0625rem; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 12px 10px; }
+.sw { display: grid; gap: 3px; color: var(--color-muted); font-size: 0.8125rem; }
+.sw i { display: block; height: 52px; border: 1px solid rgb(0 0 0 / 0.1); border-radius: 8px; }
+.sw code { color: var(--color-heading); font: 500 0.8125rem/1.2 var(--font-body); }
+.strip { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; padding: 18px; border-radius: var(--radius); }
+.strip span:first-child { font: 400 1.375rem/1.2 var(--font-heading); }
+.btn { display: inline-flex; align-items: center; min-height: 50px; padding: 12px 24px; border-radius: var(--radius); font-weight: 600; font-size: 0.9375rem; }
+.demo { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(260px, 300px)); align-items: start; padding: 24px; border-radius: var(--radius); background: var(--color-tint); }
+.demo .btn { justify-self: start; background: var(--color-accent); color: var(--color-on-accent); }
+.card img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); }
+.card h3 { margin: 18px 0 6px; color: var(--color-heading); font: 400 1.5rem/1.25 var(--font-heading); }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Petite Paw Palace</h1>
+  <p>Brand card for the home page mockup. The defaults are H1 + B1 + C1, and the radius is 12px. There is no logo file yet, so the name is set as a wordmark in the header font. The signature is the hero: their own photo of a little dog on a gold armchair, cut out along the carved frame. The nailheads on the chair come back once, as a dotted trim on the review cards.</p>
+</div></header>
+<main class="wrap">
+  <section>
+    <h2>Header fonts</h2>
+    <div class="opt">
+      <div class="meta"><b>H1 Prata 400</b><span class="tag">Default</span></div>
+      <p class="sample-h" style="font-family:&#x27;Prata&#x27;, &#x27;Didot&#x27;, &#x27;Times New Roman&#x27;, serif;font-weight:400;letter-spacing:-0.01em;font-size:clamp(2.02rem,7.2vw,3.25rem)">Petite Paw Palace</p>
+      <p class="why">A dressy serif with fine hairlines and curled ends, the closest cousin of the word PALACE in their logo.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H2 Cormorant Infant 700</b></div>
+      <p class="sample-h" style="font-family:&#x27;Cormorant Infant&#x27;, &#x27;Garamond&#x27;, &#x27;Times New Roman&#x27;, serif;font-weight:700;letter-spacing:-0.015em;font-size:clamp(2.42rem,8.6vw,3.9rem)">Petite Paw Palace</p>
+      <p class="why">A storybook serif drawn with simple schoolbook letters, small and delicate like the dogs.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H3 Merienda 700</b></div>
+      <p class="sample-h" style="font-family:&#x27;Merienda&#x27;, &#x27;Trebuchet MS&#x27;, cursive;font-weight:700;letter-spacing:-0.02em;font-size:clamp(1.80rem,6.4vw,2.9rem)">Petite Paw Palace</p>
+      <p class="why">Friendly brush lettering that picks up the script half of their logo and still reads easily on a phone.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Body fonts</h2>
+    <div class="opt">
+      <div class="meta"><b>B1 Sen 400 / 500 / 600</b><span class="tag">Default</span></div>
+      <p class="name-b" style="font-family:&#x27;Sen&#x27;, &#x27;Helvetica Neue&#x27;, Arial, sans-serif;font-size-adjust:none">Petite Paw Palace</p>
+      <p class="sample-b" style="font-family:&#x27;Sen&#x27;, &#x27;Helvetica Neue&#x27;, Arial, sans-serif;font-size-adjust:none">Outside there’s a fenced turf yard with agility poles and a jump. Inside there’s a rose-red playroom with plenty of toys. Call (844) 545-7297.</p>
+      <p class="why">Round, open and plain, so the headline gets to be the fancy one.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B2 Ysabeau 400 / 500 / 600</b></div>
+      <p class="name-b" style="font-family:&#x27;Ysabeau&#x27;, &#x27;Gill Sans&#x27;, Optima, sans-serif;font-size-adjust:0.47">Petite Paw Palace</p>
+      <p class="sample-b" style="font-family:&#x27;Ysabeau&#x27;, &#x27;Gill Sans&#x27;, Optima, sans-serif;font-size-adjust:0.47">Outside there’s a fenced turf yard with agility poles and a jump. Inside there’s a rose-red playroom with plenty of toys. Call (844) 545-7297.</p>
+      <p class="why">A sans with the slim, calligraphic shapes of an old serif, the most elegant of the three.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B3 EB Garamond 400 / 500 / 600</b></div>
+      <p class="name-b" style="font-family:&#x27;EB Garamond&#x27;, Garamond, Georgia, serif;font-size-adjust:0.46">Petite Paw Palace</p>
+      <p class="sample-b" style="font-family:&#x27;EB Garamond&#x27;, Garamond, Georgia, serif;font-size-adjust:0.46">Outside there’s a fenced turf yard with agility poles and a jump. Inside there’s a rose-red playroom with plenty of toys. Call (844) 545-7297.</p>
+      <p class="why">A classic book serif for a page that feels like a printed invitation.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Color palettes</h2>
+    <div class="opt">
+      <div class="meta"><b>C1 Playroom wall and gold chair</b><span class="tag">Default</span></div>
+      <div class="swatches"><div class="sw"><i style="background:#8C2A41"></i><code>#8C2A41</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#F2C75C"></i><code>#F2C75C</code>accent</div><div class="sw"><i style="background:#2B1508"></i><code>#2B1508</code>on-accent</div><div class="sw"><i style="background:#4A1322"></i><code>#4A1322</code>heading</div><div class="sw"><i style="background:#43343A"></i><code>#43343A</code>text</div><div class="sw"><i style="background:#6B565D"></i><code>#6B565D</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#FAF0EF"></i><code>#FAF0EF</code>tint</div><div class="sw"><i style="background:#EAD6D6"></i><code>#EAD6D6</code>line</div><div class="sw"><i style="background:#8C2A41"></i><code>#8C2A41</code>hero</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-hero</div><div class="sw"><i style="background:#B8862F"></i><code>#B8862F</code>trim</div></div>
+      <div class="strip" style="background:#8C2A41;color:#FFFFFF"><span>Petite Paw Palace</span><span class="btn" style="background:#F2C75C;color:#2B1508">Get Free Quote</span></div>
+      <p class="why">The rose-red wall of their playroom, deepened, with a button in the gold of the chair. Hero overlay at the foot of the chair: rgb(74 19 34 / 0.35).</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C2 Logo black, gold and ivory</b></div>
+      <div class="swatches"><div class="sw"><i style="background:#1D1A17"></i><code>#1D1A17</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#CE9C3C"></i><code>#CE9C3C</code>accent</div><div class="sw"><i style="background:#1B1408"></i><code>#1B1408</code>on-accent</div><div class="sw"><i style="background:#1D1A17"></i><code>#1D1A17</code>heading</div><div class="sw"><i style="background:#3D3731"></i><code>#3D3731</code>text</div><div class="sw"><i style="background:#665D53"></i><code>#665D53</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#FAF5EB"></i><code>#FAF5EB</code>tint</div><div class="sw"><i style="background:#E6DCC8"></i><code>#E6DCC8</code>line</div><div class="sw"><i style="background:#F7EDDB"></i><code>#F7EDDB</code>hero</div><div class="sw"><i style="background:#1D1A17"></i><code>#1D1A17</code>on-hero</div><div class="sw"><i style="background:#B8862F"></i><code>#B8862F</code>trim</div></div>
+      <div class="strip" style="background:#F7EDDB;color:#1D1A17"><span>Petite Paw Palace</span><span class="btn" style="background:#CE9C3C;color:#1B1408">Get Free Quote</span></div>
+      <p class="why">The colors of their logo and Facebook banner: a pale ivory hero, black lettering and gold buttons. Hero overlay at the foot of the chair: rgb(29 26 23 / 0.28).</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C3 Turf and agility poles</b></div>
+      <div class="swatches"><div class="sw"><i style="background:#1C5130"></i><code>#1C5130</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#FFCB2E"></i><code>#FFCB2E</code>accent</div><div class="sw"><i style="background:#1D1A08"></i><code>#1D1A08</code>on-accent</div><div class="sw"><i style="background:#143C23"></i><code>#143C23</code>heading</div><div class="sw"><i style="background:#2F3D33"></i><code>#2F3D33</code>text</div><div class="sw"><i style="background:#53645A"></i><code>#53645A</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#EFF6EC"></i><code>#EFF6EC</code>tint</div><div class="sw"><i style="background:#D2E0CF"></i><code>#D2E0CF</code>line</div><div class="sw"><i style="background:#1C5130"></i><code>#1C5130</code>hero</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-hero</div><div class="sw"><i style="background:#2F7A49"></i><code>#2F7A49</code>trim</div></div>
+      <div class="strip" style="background:#1C5130;color:#FFFFFF"><span>Petite Paw Palace</span><span class="btn" style="background:#FFCB2E;color:#1D1A08">Get Free Quote</span></div>
+      <p class="why">The green turf of the play yard with a button in the yellow of the agility poles. Hero overlay at the foot of the chair: rgb(13 42 24 / 0.4).</p>
+    </div>
+  </section>
+  <section>
+    <h2>Button and card at 12px radius</h2>
+    <div class="demo">
+      <article class="card"><img src="web/service-grooming-terrier-on-table.jpg" alt="A small brown and white dog in a blue paw print bandana standing on the grooming table"><h3>Grooming</h3><p>A groomer for little dogs, in the same building as daycare and boarding.</p></article>
+      <span class="btn">Get Free Quote</span>
+    </div>
+  </section>
+</main>
+</body>
+</html>

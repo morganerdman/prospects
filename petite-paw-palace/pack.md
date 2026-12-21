@@ -1,6 +1,6 @@
 # Prospect: Petite Paw Palace
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/petite-paw-palace/
 
@@ -136,49 +136,77 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Colors:
-- Header font:
-- Body font:
-- Corner radius:
-- Logo:
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Prata 400, tracking -0.01em
+- Body font in use: Sen 400, 500, 600
+- Colors in use: primary #8C2A41, accent #F2C75C (heading #4A1322, text #43343A, tint #FAF0EF). Source: palette C1
+- Corner radius: 12px
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is a gold crown with script lettering, reference only)
+
+## Style options (Morgan picks one of each on the review page)
+- H1: Prata 400 | A dressy serif with fine hairlines and curled ends, the closest cousin of the word PALACE in their logo.   H2: Cormorant Infant 700 | A storybook serif drawn with simple schoolbook letters, small and delicate like the dogs.   H3: Merienda 700 | Friendly brush lettering that picks up the script half of their logo and still reads easily on a phone.
+- B1: Sen 400/500/600 | Round, open and plain, so the headline gets to be the fancy one.   B2: Ysabeau 400/500/600 | A sans with the slim, calligraphic shapes of an old serif, the most elegant of the three.   B3: EB Garamond 400/500/600 | A classic book serif for a page that feels like a printed invitation.
+- C1 Playroom wall and gold chair: primary #8C2A41, accent #F2C75C (text on it #2B1508), heading #4A1322, text #43343A, muted #6B565D, page #FFFFFF, tint #FAF0EF, line #EAD6D6, hero ground #8C2A41 with white text, trim #B8862F, overlay rgb(74 19 34 / 0.35) | The rose-red wall of their playroom, deepened, with a button in the gold of the chair.
+- C2 Logo black, gold and ivory: primary #1D1A17, accent #CE9C3C (text on it #1B1408), heading #1D1A17, text #3D3731, muted #665D53, page #FFFFFF, tint #FAF5EB, line #E6DCC8, hero ground #F7EDDB with #1D1A17 text, trim #B8862F, overlay rgb(29 26 23 / 0.28) | The colors of their logo and Facebook banner: a pale ivory hero, black lettering and gold buttons.
+- C3 Turf and agility poles: primary #1C5130, accent #FFCB2E (text on it #1D1A08), heading #143C23, text #2F3D33, muted #53645A, page #FFFFFF, tint #EFF6EC, line #D2E0CF, hero ground #1C5130 with white text, trim #2F7A49, overlay rgb(13 42 24 / 0.4) | The green turf of the play yard with a button in the yellow of the agility poles.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md. Hero text always sits on the plain hero ground, never on the photo (8:1 or better in all three).
+- Extra variables inside the options: palettes also set --color-hero (ground behind nav and hero) and --color-trim (nailhead dots, stars). Header options set --h1-scale and --h-scale. Body options set --body-adjust (font-size-adjust, so Ysabeau and EB Garamond don't look small).
 
 ## Hero
-- Headline:
-- Subhead:
-- Hero image:
+- Headline: Boarding, daycare and grooming for McKinney’s little dogs
+- Subhead: Daycare ends with a report card, with photos and videos of your dog’s day. (Google reviews 1 and 4)
+- Hero image: web/hero-dog-on-gold-chair.jpg (from fb-photos/19-white-fluffy-dog-on-chair.jpg, 958px wide, slightly brightened). Composition: the gold armchair is cut out of its photo along its own carved frame with a CSS clip-path, stands on the bottom edge of the hero and runs off the right side of the screen. On phones it stands under the copy. The source is under 1200px, so the chair is never shown wider than 860px and is not upscaled at normal density; it will be a little soft on large high-density screens. Ask for the original file.
 
 ## Page content
-- Service areas:
-- Testimonials on page (1 to 2):
+- Service areas: McKinney, Allen, Fairview, Princeton (no service area is listed anywhere, so these are the home city and nearby cities around the address; confirm)
+- Testimonials on page (1 to 2): "Everyone was friendly, acknowledged that my dog can be a little overwhelmed meeting too many dogs at once and introduced dogs gradually, sent an update with how he was doing, and sent a report card with photos and videos at the end of the day. As an anxious dog mom I felt very relieved about boarding him for the first time after this daycare trial! Thank you! 🥹" - Laryssa P. (Google); "I had such a great experience with Petite Paw Palace! I brought my two dogs in for a half-day stay and paid for the one-on-one play sessions, and it was absolutely worth it. The staff spent quality time with each of my dogs, making sure they got plenty of individual attention, exercise, and love. When I picked them up, they were exhausted in the best way from playing so much, which told me they had an amazing day! It’s clear the staff genuinely cares about the dogs and goes above and beyond to make them feel happy and comfortable. I highly recommend Petite Paw Palace to anyone looking for a place where their pups will be treated like family. We’ll definitely be back!" - Faith (Google, no last initial given)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name:
-- License line:
-- Email:
-- Thumbtack:
-- Trust stat 2:
-- Trust stat 3:
+- Legal name: Petite Paw Palace (display name repeated; no legal name found)
+- License line: MISSING
+- Email: left blank (info@petitepawpalace.com is only on their own website, not on Google, Facebook or Yelp)
+- Thumbtack: none found
+- Trust stat 1: 5.0 | from 5 Google reviews
+- Trust stat 2: MISSING (no Yelp "Established in"; the website's "over 15 years" line is disputed in Research notes and is not used anywhere)
+- Trust stat 3: MISSING (no Yelp rating)
+- Hours on page: Mon-Fri 8 AM-6 PM, Sat 9 AM-2 PM, Sun closed (Google wins over the website's different hours)
+- Social links: Facebook, Google, Yelp (the Yelp listing is claimed and correct, with no reviews yet)
 
 Written by designer:
-- Page title:
-- Page description:
-- Services heading:
-- Service blurbs:
-- About heading:
-- About body:
-- Footer tagline:
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities):
+- Page title: Small Dog Boarding, Daycare & Grooming in McKinney, TX | Petite Paw Palace
+- Page description: Boarding, daycare and grooming for small dogs at 1824 W Virginia St in McKinney, TX. Call Petite Paw Palace at (844) 545-7297.
+- Services heading: Stay the day, stay the night | or get a haircut
+- Services on page: 1. Daycare 2. Boarding 3. Grooming. Sourcing: Daycare is the pack's one listed service (Google review tag) and a Google category. Boarding is their primary Google category (Pet boarding service) and Grooming is also a Google category (Pet groomer). The Facebook page description names all three. Nothing was taken from the website's price list (baths, packages, puppy pre-school, memberships).
+- Service blurbs: 1. Playtime indoors and out in the yard, then a report card at the end of the day. (Google photos, reviews 1 and 4) 2. Overnight stays for small dogs. First time away? You can try a daycare day first. (Google category, Facebook description, review 1) 3. A groomer for little dogs, in the same building as daycare and boarding. (Google category and address, review 2, Facebook photos)
+- About heading: A whole place set up for little dogs
+- About body: Petite Paw Palace takes care of small dogs on West Virginia Street in McKinney. Outside there’s a fenced turf yard with agility poles and a jump. Inside there’s a rose-red playroom with plenty of toys. Customers say it’s clean, and that the staff really get to know each dog. (Facebook description, Google address, Google and Facebook photos, reviews 2 and 4)
+- Footer tagline: Boarding, daycare and grooming for small dogs in McKinney, TX.
+- FAQ 1: How will I know how my dog’s day went? | You’ll get a report card at the end of the day, with photos and videos of your dog. (Google reviews 1 and 4)
+- FAQ 2: Is it only for small dogs? | Yes. Boarding, daycare and grooming are all for small dogs. If you’re not sure about your dog’s size, call (844) 545-7297 and ask. (Facebook description; the 30 lb limit comes from the website, so it's a question below)
+- FAQ 3: My dog gets overwhelmed around other dogs. Can you help? | Tell the staff before your visit. For one first-time daycare guest, they introduced the other dogs gradually. (Google review 1)
+- FAQ 4: Can my dog get one-on-one time? | Yes. One Google reviewer paid for one-on-one play sessions during a half-day stay. Ask about them when you call. (Google review 5)
 
-Photo picks (path + short description; a photo can be reused):
-- Services:
-- About:
-- Gallery, up to 6:
-- Hero image description:
+Photo picks (path + short description; a photo can be reused). Several file names in fb-photos/ don't match what's in the picture; the descriptions here are of the actual photos:
+- Services: 1. web/service-daycare-dog-with-toy.jpg (photos/05) | A tan dog walking across the playroom with a tennis ball rope toy in its mouth 2. web/service-boarding-dog-on-blankets.jpg (fb-photos/20) | A tan dog in a red collar standing on soft blankets with toys behind it 3. web/service-grooming-terrier-on-table.jpg (fb-photos/04, 810px, shown at 440px or less) | A small brown and white dog in a blue paw print bandana standing on the grooming table
+- About: web/about-two-dogs-in-yard.jpg (photos/01) | Two small dogs running across the turf yard beside the yellow and blue agility poles
+- Gallery, up to 6: web/gallery-white-poodle.jpg (fb-photos/07), web/gallery-yorkie-on-turf.jpg (fb-photos/11), web/gallery-scruffy-dog-treat-tray.jpg (photos/03), web/gallery-two-dogs-on-turf.jpg (fb-photos/16), web/gallery-dog-agility-poles.jpg (photos/07), web/gallery-spotted-dog-green-harness.jpg (photos/02) | Small dogs at Petite Paw Palace in McKinney (each photo has its own alt text on the page)
+- Hero image description: A small white dog with brown and black ears standing on the seat of a carved gold armchair
 
 ## Pitch notes (not on the page)
-- What their web presence is missing:
-- Hook to open with:
+- What their web presence is missing: They already have a modern, fast website with online booking and published prices, so this is a hard sell on "you need a site." The angles are polish and reach. The site still has leftover pages from a veterinary template ("schedule your appointment with the doctor", "cared for at our hospital"), and its code tells Google the business is a veterinary clinic. The "Our Facility" menu item goes nowhere. Hours don't match Google. Instagram and TikTok aren't linked. There are 5 Google reviews, 0 on Yelp and 2 on Facebook, against 852 Facebook followers. The Yelp listing is claimed but empty: no photos, hours or description.
+- Hook to open with: "You have a photo of a little dog on a gold throne sitting deep in your Facebook page. This is what happens when it's the first thing people see." Backup: "Your website is telling Google you're a vet clinic. I can show you where."
 - Questions to ask in person:
+  - Which hours are right? Google says Mon-Fri 8 AM-6 PM and Sat 9 AM-2 PM. Your website says Mon-Fri 7:30 AM-6 PM and Sat 9 AM-5 PM. The mockup uses Google's.
+  - When did you open? The website says "over 15 years," but it also talks about your very first guests and your Google reviews start in July 2026. The mockup says nothing about years.
+  - Who owns the business? A reviewer thanks "Melanie, Morgan and the entire staff." Would you like names on the About section?
+  - What's the weight limit? We've seen 30 lbs or less on the website only, so the mockup just says "small dogs."
+  - Is a daycare trial before a first boarding stay required, or just a good idea?
+  - Are the one-on-one play sessions open to every daycare and boarding guest?
+  - Where do most of your customers drive in from? The mockup lists McKinney, Allen, Fairview and Princeton as areas.
+  - Do you want people to book through MoeGo or ask for a quote first? The mockup's buttons ask for a quote.
+  - Did you know the /mckinney-tx-veterinary-appointment/ and /rate-your-experience/ pages are still live?
+  - Is info@petitepawpalace.com the email you want on the site?
+  - Can we get the crown logo as a vector or large PNG, and the original of the gold chair photo? The biggest copies we found are 960px and 958px wide.
