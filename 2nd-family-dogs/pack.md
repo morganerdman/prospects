@@ -1,6 +1,6 @@
 # Prospect: 2nd Family Dogs
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/2nd-family-dogs/
 
@@ -174,57 +174,74 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Baloo 2 800 (headline, wordmark), 700 (other headings), tracking -0.01em
+- Body font in use: Mukta 400, 500, 600
+- Colors in use: primary #FFC62E, accent #B01E55 (text on primary and headings #3A2412, tint #FFF5D6). Source: palette C1
+- Corner radius: 14px (picture frames and mats use a crisp 4px)
+- Logo: none, use wordmark (manual/ is empty; the Facebook logo is a 200px reference only and is not on the page)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Baloo 2 700/800 | Heavy, rounded and good-natured, a close cousin of the chunky letters in their own logo.   H2: Crete Round 400 | Soft-edged slab serif with a storybook feel: the family-business direction, calmer and a little more grown up.   H3: Fraunces 600/700 | Old-style serif with soft curves, like a caption in a family photo album; the most polished of the three.
+- B1: Mukta 400/500/600 | Drawn by the same type studio as Baloo 2, so the two sit together naturally; open letters that read easily on a phone.   B2: Cantarell 400/700 | Wider and rounder, with a relaxed, neighborly tone; best with Baloo 2 or Crete Round.   B3: Faustina 400/500/600 | Sturdy reading serif that feels like a letter from the owner; best with Crete Round or Fraunces.
+- C1 Sunshade: primary #FFC62E (text on it #3A2412), accent #B01E55 (text on it #FFFFFF), heading #3A2412, text #4A392D, muted #6B5646, page #FFFFFF, tint #FFF5D6, line #EFDDB0, on-hero #3A2412, overlay rgb(255 198 46 / 0.88) | The yellow of their play yard canopies and indoor playroom walls, with raspberry from the pink bench the dogs pile onto.
+- C2 Pool day: primary #0B5876 (text on it #FFFFFF), accent #FFC62E (text on it #2A2008), heading #0A3F56, text #2C3E47, muted #516570, page #FFFFFF, tint #E8F5F9, line #C9E2EA, on-hero #FFFFFF, overlay rgb(9 64 86 / 0.72) | The deep blue of their swimming pool with canopy yellow on the buttons; cooler and summery.
+- C3 Logo green: primary #2C6A2E (text on it #FFFFFF), accent #5CC8D6 (text on it #0E2A2E), heading #1F4A21, text #2F3B2F, muted #55644F, page #FFFFFF, tint #EFF7E6, line #D3E4C4, on-hero #FFFFFF, overlay rgb(28 66 30 / 0.72) | The leaf green and aqua of the two dog heads on their current logo, deepened so white text reads clearly.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md. Hero text sits on the solid primary wall, never on the photo.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Dog boarding, daycare and grooming in McKinney, TX
+- Subhead: A family owned and operated place for dogs to stay and play, with 16,000 square feet outdoors, 5,000 indoors, a pool, and webcams so you can look in anytime.
+- Hero image: web/hero-four-dogs-pink-bench.jpg (from fb-photos/fb-15.jpg, 1440px). Composition: a family photo wall. The group portrait hangs on a nail in a frame with a white mat, beside the copy on wide screens and above it on phones. About and gallery photos sit in the same white mats.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: McKinney, Allen, Frisco, Plano (Yelp service area, home city first)
+- Testimonials on page (1 to 2): "Wonderful, caring staff. Our Golden is our baby. When we have to leave her, this place takes wonderful care of her. She absolutely loves the swimming pool. I appreciate being able to watch her on camera during the day. We know she is safe and loved." - Dee N. (Google). "This is our go-to for doggie daycare. Everyone who works there is friendly and clearly love dogs. Our dog gets excited every time we take him. It's nice to be able to look in via the Webcams from time to time." - Mike R. (Google).
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: 2nd Family Dogs
+- License line: MISSING
+- Email: info@2ndfamilydogs.com (listed as matching across Facebook and the website in Research notes; Google has none)
+- Thumbtack: none found
+- Trust stat 1: 4.6 | from 378 Google reviews
+- Trust stat 2: Since 2013 | family owned and operated (Yelp "Established in" and Specialties)
+- Trust stat 3: MISSING (Yelp rating is 4.3, under the 4.5 cutoff)
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog Boarding, Daycare & Grooming in McKinney, TX | 2nd Family Dogs
+- Page description: Family owned dog boarding, daycare and grooming on Highway 121 in McKinney, TX, with big play yards, a pool and webcams. Call (469) 854-6380.
+- Services heading: Baths, haircuts and | overnight stays
+- Service blurbs: 1. Bath and groom only: Just the bath and groom, done at our on-site salon. 2. Full grooming: The complete groom, with tubs and grooming tables right here. 3. Pet haircut: A fresh cut from the groomers in our salon. 4. Pet boarding: Overnight stays with room to play inside and out, plus webcams so you can check in. (Daycare isn't in the Yelp Services Offered list, so it has no card; it's in the headline, footer and a review.)
+- About heading: The job Carol always wanted
+- About body: After a career in the high tech world, Carol retired and opened a business to care for dogs, something she always wanted to do. 2nd Family Dogs opened its doors in Craig Ranch in March 2013, on Highway 121 between Stacy and Alma. It’s family owned and operated, and you’re welcome to come take a tour any time the lobby is open. (Yelp owner bio, history and specialties. "Award winning" left off: unverified.)
+- Footer tagline: Dog boarding, daycare and grooming in McKinney, TX. Where your dog is family! (second sentence is the tagline on their own logo)
+- FAQ 1: Can I check on my dog while I’m away? | Yes. You can watch our webcams anytime.
+- FAQ 2: Can I come see the place first? | Yes. Come take a tour any time our lobby is open. We welcome all visits.
+- FAQ 3: How much room do the dogs have to play? | There are 5,000 square feet of play space indoors and 16,000 square feet outdoors, plus a swimming pool.
+- FAQ 4: Do you offer a military discount? | Yes, we do. Ask about it when you call.
+- FAQ sources: 1. Yelp history and Google reviews. 2. Yelp history. 3. Yelp specialties; pool from Google photos and reviews. 4. Yelp amenities. No hours question, because it couldn't be answered without saying something about Friday.
+- Hours on page: Mon-Thu 7 AM–7 PM, Sat-Sun 9 AM–5 PM (Google). Friday is left blank on purpose: Google's "Closed" is a suspected Christmas Day edit or error.
+- Links on page: Google profile (footer icon and "Leave Us A Review"), Facebook, Yelp (4.3).
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/service-bath-towel.jpg (yelp-photos/yelp-34.jpg) | A staff member holding a small black and white dog wrapped in a towel 2. web/service-grooming-salon.jpg (photos/photo-03.jpg) | The grooming salon with a walk-in wash area, raised tubs and grooming tables 3. web/service-fluffy-dog.jpg (fb-photos/fb-06.jpg) | A fluffy black, white and gray dog resting its paws on an orange play ramp 4. web/service-boarding-suites.jpg (yelp-photos/yelp-28.jpg, 653px, cards only) | Three dogs in glass-front suites with blankets and bowls
+- About: web/about-staff-with-pack.jpg (photos/photo-02.jpg) | A staff member sitting in the play yard, surrounded by a big group of dogs
+- Gallery, up to 6: web/gallery-1-pool.jpg (photo-01), web/gallery-2-golden-hug.jpg (fb-03), web/gallery-3-husky.jpg (fb-11), web/gallery-4-yards-from-above.jpg (photo-04), web/gallery-5-staff-and-doodle.jpg (fb-14), web/gallery-6-yard-pack.jpg (fb-17) | Dogs in the outdoor play yards and pool at 2nd Family Dogs
+- Hero image description: Four small dogs lounging side by side on a bright pink bench with paw prints on the back
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: The site still says ©2018. On the contact page the "Lobby Hours" and "Directions" headings are swapped. Testimonials are signed "Happy Customer" while 378 Google reviews at 4.6 go unused. The homepage doesn't link to Facebook, Instagram or Yelp. Grooming add-ons have prices but the base packages don't, and the grooming page has no booking button. Large image files slow it down on phones.
+- Hook to open with: "You showed up in 2,483 Yelp searches, and Google says you're closed Fridays. Here's a home page that shows off the pool, the yards and your 4.6 from 378 Google reviews."
+- Questions to ask in person:
+  - Google lists you as closed on Fridays, but your website and Yelp say 7 AM to 7 PM. Was that meant for Christmas Day only? Friday is blank on the mockup until you confirm.
+  - Is Carol still the owner, and is she happy to have her name and story on the page?
+  - Is Carol also the owner of UltiMutts? Its Yelp replies are signed "Carol, Owner" under the account name "2nd F.", so it looks like a sister business. Should the two sites link to each other?
+  - Your Yelp profile says "award winning". Which award, and what year? It would go on the page once we can name it.
+  - Are 5,000 square feet indoors and 16,000 outdoors still right, and is the pool open all year or only in season?
+  - Are the webcams open to anyone or only to clients? Is the free phone app still running?
+  - Daycare isn't in your Yelp services list, and Google has no services list at all. Which services should be listed, and at what prices?
+  - Reviews name Justin (grooming) and Hannah by name. Are they still on the team, and can we feature them?
+  - Do you have the original logo file (SVG or large PNG)? The only copy online is 200px.
