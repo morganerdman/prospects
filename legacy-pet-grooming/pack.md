@@ -1,6 +1,6 @@
 # Prospect: Legacy Pet Grooming
 
-Status: QA IN PROGRESS
+Status: READY FOR REVIEW
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/legacy-pet-grooming/
 
