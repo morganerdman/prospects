@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | Eldorado Pet Grooming</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Bevan&family=Rokkitt:wght@600;800&family=Suez+One&family=Work+Sans:wght@400;500;600&family=Merriweather+Sans:wght@400;500;600&family=Andada+Pro:wght@400;500;600&display=swap");
+:root { --color-primary:#F5B62A;--color-on-primary:#2B1C07;--color-accent:#14633A;--color-on-accent:#FFFFFF;--color-heading:#2B1C07;--color-text:#42351F;--color-muted:#6A5A3F;--color-page:#FFFFFF;--color-tint:#FFF6DB;--color-line:#EBDDB4;--color-on-hero:#2B1C07;--hero-overlay:rgb(43 28 7 / 0.04); --radius:6px; --font-heading:"Bevan", Rockwell, Georgia, serif; --font-body:"Work Sans", "Helvetica Neue", Arial, sans-serif; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-tint); color: var(--color-text); font: 400 1rem/1.5 var(--font-body); -webkit-font-smoothing: antialiased; font-synthesis-weight: none; }
+h1, h2, h3, p { margin: 0; }
+.top { background: var(--color-primary); color: var(--color-on-primary); }
+.stripe { height: 14px; background: repeating-linear-gradient(-45deg, var(--color-accent) 0 11px, #FFF 11px 22px); }
+.wrap { width: min(100% - 32px, 1040px); margin: 0 auto; padding: 40px 0; display: grid; gap: 40px; }
+.top .wrap { gap: 12px; }
+h1 { font: 400 clamp(1.75rem, 7vw, 2.75rem)/1.1 var(--font-heading); }
+.top p { max-width: 68ch; }
+section { display: grid; gap: 14px; }
+section > h2 { color: var(--color-heading); font: 400 1.5rem/1.2 var(--font-heading); }
+.opt { display: grid; gap: 10px; padding: 20px; border: 1px solid var(--color-line); border-radius: var(--radius); background: #FFF; }
+.opt.default { border: 2px solid var(--color-accent); }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.meta b { color: var(--color-heading); font-size: 0.9375rem; font-weight: 600; }
+.tag { padding: 2px 8px; border-radius: 3px; background: var(--color-accent); color: var(--color-on-accent); font-size: 0.75rem; font-weight: 600; }
+.why, .notes { color: var(--color-muted); font-size: 0.9375rem; }
+.sample-h { color: var(--color-heading); font-size: calc(clamp(1.75rem, 7vw, 3rem) * var(--s)); line-height: 1.12; }
+.sample-b { max-width: 68ch; }
+.pal { display: grid; gap: 14px; }
+.panel { display: grid; gap: 14px; align-content: center; justify-items: start; padding: 20px; border-radius: var(--radius); background: var(--color-primary); color: var(--color-on-primary); }
+.panel p { font: 400 1.25rem/1.2 var(--font-heading); }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(88px, 1fr)); gap: 10px; }
+.sw { display: grid; gap: 4px; font-size: 0.75rem; color: var(--color-muted); }
+.sw i { display: block; height: 48px; border-radius: var(--radius); border: 1px solid rgb(0 0 0 / 0.12); }
+.sw code { font: 500 0.75rem/1.2 var(--font-body); color: var(--color-heading); }
+.btn-quote { display: inline-flex; align-items: center; gap: 30px; min-height: 50px; padding: 5px 5px 5px 20px; border-radius: var(--radius); background: var(--color-accent); color: var(--color-on-accent); font: 600 0.9375rem/1.2 var(--font-body); text-decoration: none; }
+.btn-quote::after { content: ""; width: 39px; height: 39px; border-radius: calc(var(--radius) / 2); background: #FFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b1b1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 18px no-repeat; }
+.demo { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.card { width: min(100%, 340px); overflow: hidden; border-radius: var(--radius); background: #FFF; }
+.card img { display: block; width: 100%; aspect-ratio: 5 / 4; object-fit: cover; }
+.card div { display: grid; gap: 7px; padding: 20px 20px 24px; }
+.card h3 { color: var(--color-heading); font: 400 1.4rem/1.2 var(--font-heading); }
+.card p { color: var(--color-muted); }
+@media (min-width: 810px) { .pal { grid-template-columns: 260px 1fr; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<h1>Eldorado Pet Grooming</h1>
+<p>Brand card for the home page mockup. Defaults are H1 + B1 + C1, outlined in green. Radius is 6px. There is no logo file, so the name is set as a wordmark in the header font. The diagonal stripe comes from the green striped bandanas on dogs in the salon's own photos.</p>
+</div><div class="stripe" aria-hidden="true"></div></header>
+<main class="wrap">
+<section><h2>Header fonts</h2>
+<div class="opt default"><div class="meta"><b>H1 Bevan 400</b><span class="tag">Default</span></div>
+<p class="sample-h" style="font-family:&quot;Bevan&quot;, Rockwell, Georgia, serif;font-weight:400;letter-spacing:-0.01em;--s:0.9">Eldorado Pet Grooming</p><p class="why">Fat, friendly slab letters like an old painted Texas shop sign; it makes the name Eldorado feel like a place.</p></div>
+<div class="opt"><div class="meta"><b>H2 Rokkitt 800</b></div>
+<p class="sample-h" style="font-family:&quot;Rokkitt&quot;, Rockwell, Georgia, serif;font-weight:800;letter-spacing:-0.015em;--s:1.16">Eldorado Pet Grooming</p><p class="why">A plainer slab with squared-off corners and even strokes, for a tidier version of the shop-sign idea.</p></div>
+<div class="opt"><div class="meta"><b>H3 Suez One 400</b></div>
+<p class="sample-h" style="font-family:&quot;Suez One&quot;, Georgia, serif;font-weight:400;letter-spacing:-0.01em;--s:1">Eldorado Pet Grooming</p><p class="why">A sturdy, soft-edged serif with a warmer, more settled feel; the least retro of the three.</p></div>
+</section>
+<section><h2>Body fonts</h2>
+<div class="opt default"><div class="meta"><b>B1 Work Sans 400 / 500 / 600</b><span class="tag">Default</span></div>
+<p style="font-family:&quot;Work Sans&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif;font-weight:600;font-size:1.375rem;color:var(--color-heading)">Eldorado Pet Grooming</p><p class="sample-b" style="font-family:&quot;Work Sans&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif">Eldorado Pet Grooming is a pet groomer at 1720 Eldorado Pkwy in McKinney. Because our pets are a part of our family, we know how important your pet is to yours. We accommodate all of your dog grooming needs, Tuesday through Saturday.</p><p class="why">Plain, roomy and easy to read on a phone, so the heavy headings can do the talking.</p></div>
+<div class="opt"><div class="meta"><b>B2 Merriweather Sans 400 / 500 / 600</b></div>
+<p style="font-family:&quot;Merriweather Sans&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif;font-weight:600;font-size:1.375rem;color:var(--color-heading)">Eldorado Pet Grooming</p><p class="sample-b" style="font-family:&quot;Merriweather Sans&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif">Eldorado Pet Grooming is a pet groomer at 1720 Eldorado Pkwy in McKinney. Because our pets are a part of our family, we know how important your pet is to yours. We accommodate all of your dog grooming needs, Tuesday through Saturday.</p><p class="why">Darker, sturdier letters that hold up at small sizes; good for customers who don't want to squint.</p></div>
+<div class="opt"><div class="meta"><b>B3 Andada Pro 400 / 500 / 600</b></div>
+<p style="font-family:&quot;Andada Pro&quot;, Georgia, serif;font-weight:600;font-size:1.375rem;color:var(--color-heading)">Eldorado Pet Grooming</p><p class="sample-b" style="font-family:&quot;Andada Pro&quot;, Georgia, serif">Eldorado Pet Grooming is a pet groomer at 1720 Eldorado Pkwy in McKinney. Because our pets are a part of our family, we know how important your pet is to yours. We accommodate all of your dog grooming needs, Tuesday through Saturday.</p><p class="why">A light slab serif for a homier page that matches the headings; best with Rokkitt or Suez One.</p></div>
+</section>
+<section><h2>Color palettes</h2>
+<div class="opt default"><div class="meta"><b>C1 Gold and green bandana</b><span class="tag">Default</span></div>
+<div class="pal"><div class="panel" style="--color-primary:#F5B62A;--color-on-primary:#2B1C07;--color-accent:#14633A;--color-on-accent:#FFFFFF;--color-heading:#2B1C07;--color-text:#42351F;--color-muted:#6A5A3F;--color-page:#FFFFFF;--color-tint:#FFF6DB;--color-line:#EBDDB4;--color-on-hero:#2B1C07;--hero-overlay:rgb(43 28 7 / 0.04)"><p>Eldorado Pet Grooming</p><a class="btn-quote" href="index.html?h=1&amp;b=1&amp;c=1">Get Free Quote</a></div><div class="swatches"><div class="sw"><i style="background:#F5B62A"></i><code>#F5B62A</code>primary</div><div class="sw"><i style="background:#2B1C07"></i><code>#2B1C07</code>on-primary</div><div class="sw"><i style="background:#14633A"></i><code>#14633A</code>accent</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-accent</div><div class="sw"><i style="background:#2B1C07"></i><code>#2B1C07</code>heading</div><div class="sw"><i style="background:#42351F"></i><code>#42351F</code>text</div><div class="sw"><i style="background:#6A5A3F"></i><code>#6A5A3F</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#FFF6DB"></i><code>#FFF6DB</code>tint</div><div class="sw"><i style="background:#EBDDB4"></i><code>#EBDDB4</code>line</div><div class="sw"><i style="background:#2B1C07"></i><code>#2B1C07</code>on-hero</div></div></div>
+<p class="why">Gold for the name Eldorado, with the green striped bandanas dogs are wearing in the salon's Yelp and Facebook photos. Hero photo overlay: rgb(43 28 7 / 0.04).</p></div>
+<div class="opt"><div class="meta"><b>C2 Blue grooming loop</b></div>
+<div class="pal"><div class="panel" style="--color-primary:#0B4B7E;--color-on-primary:#FFFFFF;--color-accent:#BDE4FF;--color-on-accent:#062A47;--color-heading:#0A3354;--color-text:#2C3B47;--color-muted:#526372;--color-page:#FFFFFF;--color-tint:#ECF5FC;--color-line:#CFE0EC;--color-on-hero:#FFFFFF;--hero-overlay:rgb(6 42 71 / 0.06)"><p>Eldorado Pet Grooming</p><a class="btn-quote" href="index.html?h=1&amp;b=1&amp;c=2">Get Free Quote</a></div><div class="swatches"><div class="sw"><i style="background:#0B4B7E"></i><code>#0B4B7E</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#BDE4FF"></i><code>#BDE4FF</code>accent</div><div class="sw"><i style="background:#062A47"></i><code>#062A47</code>on-accent</div><div class="sw"><i style="background:#0A3354"></i><code>#0A3354</code>heading</div><div class="sw"><i style="background:#2C3B47"></i><code>#2C3B47</code>text</div><div class="sw"><i style="background:#526372"></i><code>#526372</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#ECF5FC"></i><code>#ECF5FC</code>tint</div><div class="sw"><i style="background:#CFE0EC"></i><code>#CFE0EC</code>line</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-hero</div></div></div>
+<p class="why">The bright blue grooming loop that shows up in their own salon photos, deepened, with a pale sky button; clean and cool. Hero photo overlay: rgb(6 42 71 / 0.06).</p></div>
+<div class="opt"><div class="meta"><b>C3 Pink bow, silver coat</b></div>
+<div class="pal"><div class="panel" style="--color-primary:#F6B6C9;--color-on-primary:#33202A;--color-accent:#3B4152;--color-on-accent:#FFFFFF;--color-heading:#2B2F3D;--color-text:#3E4350;--color-muted:#5F6474;--color-page:#FFFFFF;--color-tint:#FDF1F5;--color-line:#EFD6DF;--color-on-hero:#33202A;--hero-overlay:rgb(51 32 42 / 0.04)"><p>Eldorado Pet Grooming</p><a class="btn-quote" href="index.html?h=1&amp;b=1&amp;c=3">Get Free Quote</a></div><div class="swatches"><div class="sw"><i style="background:#F6B6C9"></i><code>#F6B6C9</code>primary</div><div class="sw"><i style="background:#33202A"></i><code>#33202A</code>on-primary</div><div class="sw"><i style="background:#3B4152"></i><code>#3B4152</code>accent</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-accent</div><div class="sw"><i style="background:#2B2F3D"></i><code>#2B2F3D</code>heading</div><div class="sw"><i style="background:#3E4350"></i><code>#3E4350</code>text</div><div class="sw"><i style="background:#5F6474"></i><code>#5F6474</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#FDF1F5"></i><code>#FDF1F5</code>tint</div><div class="sw"><i style="background:#EFD6DF"></i><code>#EFD6DF</code>line</div><div class="sw"><i style="background:#33202A"></i><code>#33202A</code>on-hero</div></div></div>
+<p class="why">The pink satin bow and silver-gray coat of the long-haired dog in their Yelp photos; the softest, most dressed-up option. Hero photo overlay: rgb(51 32 42 / 0.04).</p></div>
+</section>
+<section><h2>Button and card at 6px radius</h2>
+<div class="demo"><a class="btn-quote" href="index.html">Get Free Quote</a>
+<article class="card"><img src="web/white-doodle-on-grooming-table.jpg" alt="A white doodle with a red bow standing on a grooming table beside a comb and scissors"><div><h3>Nail Trim</h3><p>Call or send us a note to set up a nail trim for your dog.</p></div></article></div>
+<p class="notes">Every text and button pair passes 4.5:1 (lowest: C1 6.18, C2 5.62, C3 5.36). Hero text sits on the solid panel, never on the photo.</p>
+</section>
+</main>
+</body>
+</html>

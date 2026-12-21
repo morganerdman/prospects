@@ -1,6 +1,6 @@
 # Prospect: Eldorado Pet Grooming
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/eldorado-pet-grooming/
 
@@ -133,49 +133,88 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Colors:
-- Header font:
-- Body font:
-- Corner radius:
-- Logo:
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Bevan 400 (single weight; headline, headings, wordmark, tracking -0.01em)
+- Body font in use: Work Sans 400, 500, 600
+- Colors in use: primary #F5B62A (gold, dark text on it), accent #14633A (green), heading #2B1C07, text #42351F, tint #FFF6DB. Source: palette C1
+- Corner radius: 6px
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is a photo of a cocker spaniel, not a logo, and is not on the page)
+- Signature detail: a diagonal bandana stripe on the hero panel's hem and along the top of the footer, from the green striped bandanas on the schnauzer (yelp-photos/03) and the cocker spaniel (Facebook profile photo).
+
+## Style options (Morgan picks one of each on the review page)
+- H1: Bevan 400 | Fat, friendly slab letters like an old painted Texas shop sign; it makes the name Eldorado feel like a place.
+- H2: Rokkitt 800/600 | A plainer slab with squared-off corners and even strokes, for a tidier version of the shop-sign idea.
+- H3: Suez One 400 | A sturdy, soft-edged serif with a warmer, more settled feel; the least retro of the three.
+- B1: Work Sans 400/500/600 | Plain, roomy and easy to read on a phone, so the heavy headings can do the talking.
+- B2: Merriweather Sans 400/500/600 | Darker, sturdier letters that hold up at small sizes; good for customers who don't want to squint.
+- B3: Andada Pro 400/500/600 | A light slab serif for a homier page that matches the headings; best with Rokkitt or Suez One.
+- C1 Gold and green bandana: primary #F5B62A, on-primary #2B1C07, accent #14633A, on-accent #FFFFFF, heading #2B1C07, text #42351F, muted #6A5A3F, page #FFFFFF, tint #FFF6DB, line #EBDDB4, on-hero #2B1C07, overlay rgb(43 28 7 / 0.04) | Gold for the name Eldorado, with the green striped bandanas dogs are wearing in the salon's Yelp and Facebook photos.
+- C2 Blue grooming loop: primary #0B4B7E, on-primary #FFFFFF, accent #BDE4FF, on-accent #062A47, heading #0A3354, text #2C3B47, muted #526372, page #FFFFFF, tint #ECF5FC, line #CFE0EC, on-hero #FFFFFF, overlay rgb(6 42 71 / 0.06) | The bright blue grooming loop that shows up in their own salon photos, deepened, with a pale sky button; clean and cool.
+- C3 Pink bow, silver coat: primary #F6B6C9, on-primary #33202A, accent #3B4152, on-accent #FFFFFF, heading #2B2F3D, text #3E4350, muted #5F6474, page #FFFFFF, tint #FDF1F5, line #EFD6DF, on-hero #33202A, overlay rgb(51 32 42 / 0.04) | The pink satin bow and silver-gray coat of the long-haired dog in their Yelp photos; the softest, most dressed-up option.
+- Contrast (lowest pair from DESIGN-RULES.md): C1 6.18, C2 5.62, C3 5.36. Hero text sits on the solid primary panel (9.0+ in all three), never on the photo, so the overlay is only a light tint.
 
 ## Hero
-- Headline:
-- Subhead:
-- Hero image:
+- Headline: Dog grooming on Eldorado Parkway in McKinney
+- Subhead: Grooming and nail trims at 1720 Eldorado Pkwy, Ste 104. Open Tuesday to Saturday, 8 AM to 5 PM.
+- Hero image: web/hero-cream-doodle.jpg (cropped from photos/08-white-doodle-standing.jpg, Google, 1640px wide after cropping). Composition: the photo fills the whole hero and a gold panel with a striped hem hangs from the nav over its empty left side. On phones and tablets the photo sits above the panel.
 
 ## Page content
-- Service areas:
+- Service areas: McKinney (Yelp lists only McKinney, TX)
 - Testimonials on page (1 to 2):
+  1. "They did an amazing job grooming both of my dogs! They look and smell wonderful, and I really appreciate the care and attention they received. Friendly staff and excellent service. Highly recommend!" - Antonia S. (Google)
+  2. "We love this place. They’re easy to book appointments with and they give our Golden Retriever the best grooming - she’s so soft when she comes out and smells wonderful. And their prices are very reasonable. Highly recommend." - Carol B. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name:
-- License line:
-- Email:
-- Thumbtack:
-- Trust stat 2:
-- Trust stat 3:
+- Legal name: MISSING
+- License line: MISSING
+- Email: eldoradopet@att.net (confirmed Facebook page; Google has none)
+- Thumbtack: none found
+- Trust stat 2: MISSING (Yelp has no "Established in", and its 3.1 rating is below 4.5)
+- Trust stat 3: MISSING
+- Yelp icon in the footer: left blank on purpose (3.1 rating). Facebook and Google icons are on.
 
 Written by designer:
-- Page title:
-- Page description:
-- Services heading:
-- Service blurbs:
-- About heading:
-- About body:
-- Footer tagline:
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities):
+- Page title: Dog Grooming in McKinney, TX | Eldorado Pet Grooming
+- Page description: Dog grooming and nail trims at 1720 Eldorado Pkwy in McKinney, TX. Open Tuesday to Saturday, 8 AM to 5 PM. Call (972) 984-1550.
+- Services heading: Nail trims at our | McKinney shop
+- Service blurbs: 1. Nail Trim: Call or send us a note to set up a nail trim for your dog. (only service in the pack's list, from Google review tags; set as one wide photo card with the heading and button beside it)
+- About heading: Our pets are part of the family too (from the Facebook description)
+- About body: Eldorado Pet Grooming is a pet groomer at 1720 Eldorado Pkwy in McKinney. Because our pets are a part of our family, we know how important your pet is to yours. We accommodate all of your dog grooming needs, Tuesday through Saturday. (Sources: Google category, address and days; Facebook description; Yelp specialties)
+- Footer tagline: Dog grooming and nail trims on Eldorado Parkway in McKinney, TX.
+- FAQ 1: When are you open? | Tuesday through Saturday, 8 AM to 5 PM. We’re closed Sunday and Monday. (Google hours)
+- FAQ 2: Where are you located? | 1720 Eldorado Pkwy, Ste 104, McKinney, TX 75069. (Google address)
+- FAQ 3: Do you trim nails? | Yes. Call (972) 984-1550 to set up a nail trim. (Google review tag "nail trim")
+- FAQ 4: Can I get a last-minute appointment? | Call (972) 984-1550 and ask. Some of our Google reviewers mention getting in at the last minute. (Google review tags "last minute appointments" and "same-day appointment"; Sami A.'s Google review)
 
 Photo picks (path + short description; a photo can be reused):
-- Services:
-- About:
+- Services: web/white-doodle-on-grooming-table.jpg (fb-photos/03-white-doodle-pink-bow-on-table.jpg, bottom cropped off to remove the phone watermark) | A white doodle with a red bow standing on a grooming table beside a comb and scissors
+- About: web/salon-front-counter.jpg (fb-cover.jpg, 960px, the only photo of the shop itself) | The front counter at Eldorado Pet Grooming, with grooming tables and kennels behind it
 - Gallery, up to 6:
-- Hero image description:
+  1. web/bichon-on-grooming-table.jpg (yelp-photos/06-white-bichon-on-grooming-table.jpg) | A white bichon with a rounded head trim standing on a grooming table
+  2. web/tan-doodle-smiling.jpg (photos/06-tan-doodle-sitting.jpg, Christmas garland cropped off) | A tan doodle sitting on a wood floor with its mouth open
+  3. web/chow-leopard-bandana.jpg (photos/02-chow-leopard-bandana.jpg) | A fluffy tan chow in a leopard-print bandana standing on its back legs
+  4. web/two-poodles-on-rug.jpg (photos/04-two-doodles-in-lobby.jpg; they look like poodles in a living room, not doodles in a lobby) | Two small poodles, one tan and one cream, sitting on a rug
+  5. web/white-dog-tongue-out.jpg (photos/05-white-fluffy-dog.jpg) | A fluffy white dog with its tongue out
+  6. web/golden-doodle-on-grooming-table.jpg (fb-photos/02-white-dog-on-chair.jpg, left half of a two-photo collage with the name graphic cropped off; it is a golden doodle, not a white dog) | A golden doodle with its tongue out on a grooming table at the salon
+- Hero image description: A cream-colored doodle with a fluffy coat looking up at the camera from a dark wood floor
+- Skipped: photos/01 (likely the same chow as 02), photos/03 (one eye closed), photos/07 (red around the eyes, busy kitchen), fb-photos/01 (heart frame and name graphic), yelp-photos/01 to 05, 07 and 08 (frames, app buttons in the shot, or low resolution).
 
 ## Pitch notes (not on the page)
-- What their web presence is missing:
-- Hook to open with:
+- What their web presence is missing: The website Facebook links to (eldoradopetgrooming.net) didn't load when we checked on December 21, 2026. The last archived copy has a home page with little more than "Welcome" and the phone number, no online booking, "GALLARY" in the menu, and the wrong ZIP on the contact page (75040 instead of 75069). Google has no website link and no services list, and the profile may be unclaimed. Yelp has no website link either, and shows a 4 PM closing time where Google says 5 PM. Yelp rates them 3.1 from 42 reviews, against 4.2 from 144 on Google, so people who start on Yelp never see the better score.
+- Hook to open with: "You came up in 1,986 Yelp searches, and your Yelp page has no website for those people to click. The site linked from your Facebook page didn't load when we checked, so I built you one that does."
 - Questions to ask in person:
+  - Does eldoradopetgrooming.net load for you, and do you still control the domain? (Check it again right before the visit.)
+  - Do you close at 5 PM (Google) or 4 PM (Yelp and your old website)? The mockup uses Google's 5 PM. Is there a last drop-off time?
+  - Are you the owner? Zeth L. answers the Yelp reviews as manager, and customers also write "Seth". We have no confirmed owner name, so ask before using one.
+  - Has anyone claimed your Google profile? It looks unclaimed.
+  - What services should be listed? Only nail trims are confirmed from Google. Your old website lists a Full Groom and a Full Bath; are those current, and what's in each?
+  - Do you still groom cats? The old website says yes and a Yelp reviewer brought in a Maine Coon.
+  - Is it appointment only, and do you want people to be able to book or request a time online?
+  - What year did you open? A long-time customer on Yelp says they've come "since the day they opened".
+  - Do you serve people outside McKinney? One Yelp reviewer drives in from Anna.
+  - Is eldoradopet@att.net the right email for quote requests?
+  - Do you have a logo file and newer photos of the shop? The front counter photo is from Facebook and only 960px wide.
+  - Are you OK with these customer photos from your Google page being on the site?
