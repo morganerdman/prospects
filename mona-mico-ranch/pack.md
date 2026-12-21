@@ -1,6 +1,6 @@
 # Prospect: Mona Mico Ranch
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/mona-mico-ranch/
 
@@ -135,57 +135,78 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Londrina Solid 900 (H1, rating) / 400 (other headings, wordmark in capitals)
+- Body font in use: Andika 400, 700
+- Colors in use: primary #3B5722, accent #F8D084 (heading #293C19, text #363F2D, tint #F1F5EA, path #C6B189). Source: palette C1
+- Corner radius: 14px
+- Logo: none, use wordmark (there is no manual/ folder; fb-logo-source.jpg is a photo of two children with a donkey, not a logo. The real logo, a heart made of a leash with paw prints, is only visible on banners in the photos)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Londrina Solid 900/400 | Tall, hand-cut letters, the closest match to the hand-lettered name on their own banner.   H2: Rye 400 | Wood-type lettering like the sign over a ranch gate, to go with the wagon wheels on the house.   H3: Arima 700/600 | Soft, brushed curves, the gentlest of the three and the closest to a family business.
+- B1: Andika 400/700 | Drawn for people learning to read, so every letter is plain and open. Friendly next to the hand-cut headline.   B2: Ubuntu 400/500/700 | Rounded corners and a more modern feel, compact enough for long lines on a phone.   B3: Brygada 1918 400/500/600 | A sturdy old-style book serif, the most traditional choice and a natural partner for Rye.
+- C1 Grass, gravel and house paint: primary #3B5722, accent #F8D084 (text on it #2A2210), heading #293C19, text #363F2D, muted #59634D, page #FFFFFF, tint #F1F5EA, line #D7DECA, hero #3B5722 with #FFFFFF text, path #C6B189, overlay rgb(41 60 25 / 0.72) | The ranch itself: grass green, the pale gravel of the path, and a button in the soft yellow of the house.
+- C2 Yellow house, blue pot: primary #3A2114, accent #2F69B5 (text on it #FFFFFF), heading #3A2114, text #463930, muted #6B5A4E, page #FFFFFF, tint #FDF4E3, line #E8DAC2, hero #F6CF8B with #3A2114 text, path #A9643C, overlay rgb(58 33 20 / 0.72) | The sunniest of the three: the house yellow fills the first screen, with the rust of the front boulder and the cobalt of the painted pot by the door.
+- C3 Pug sign and red paws: primary #22262D, accent #C5261E (text on it #FFFFFF), heading #22262D, text #3B4048, muted #5D636D, page #FFFFFF, tint #F0F2F4, line #D8DCE1, hero #22262D with #FFFFFF text, path #4A505A, overlay rgb(34 38 45 / 0.72) | Charcoal from the cut-out Mona and Mico sign and the logo, with the red of the paw prints in their old portrait.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md. Hero text sits on the solid hero color, never on the photo, so --hero-overlay only tints the page behind the quote pop-up.
+- Each palette also sets --color-hero, --color-path and --color-star. Header options also set --case-mark, --h1-scale, --h-scale and --lead-h1.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Pet boarding and grooming on a McKinney ranch
+- Subhead: Named after Mona and Mico, two of our family’s first pugs. Open every day, 10 AM to 5 PM.
+- Hero image: web/hero-doodle-mona-mico.jpg (from photos/google-01.jpg, Google, 1353px, saved at 1100px because it only fills half the screen). Composition: the ranch has a gravel path of paw-shaped stepping stones up to the house. The same path climbs beside the hero photo, using a real stone cut out of photos/google-08.jpg (web/paw-stones.webp). Text left, path and photo right; on phones the path and photo sit under the copy.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: McKinney, Princeton, Fairview, Allen (no Yelp service area listed, so these are the home city plus nearby cities around the address; confirm with the owner)
+- Testimonials on page (1 to 2): "Maria was fantastic with our goldendoodle girl Rockie! Not only was the grooming exactly what I asked for, but more importantly our girl was not stressed like she has been at other places we’ve taken her. This is the first time she’s been interested in the other person and not trying to climb on me to save her and take her away! This was before and after her haircut. Pricing is great and I feel like Maria really loves what she does and cares about each of our babies we leave in her care. Definitely a return customer!" - Heather J. (Google); "We had a last minute change in plans and needed a place for Max. He loved the farm and all the animals and was super happy while he was there. I will definitely be using Mona Mico Ranch in the future for our fur baby!" - chindy500 (Google; username shown as displayed)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: Mona Mico Ranch (display name repeated; no legal name found)
+- License line: MISSING
+- Email: MISSING (monamicoranch@gmail.com is only printed on flyers in Yelp photos; ask before using it)
+- Thumbtack: none found
+- Trust stat 2: MISSING (no Yelp "Established in", no Yelp rating)
+- Trust stat 3: MISSING
+- Hours on page: every day 10 AM-5 PM (Google)
+- Social links: Facebook, Google and Yelp. The Yelp listing is claimed and matches name, address and phone; it has no star rating, so no rating is shown.
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Pet Boarding & Grooming in McKinney, TX | Mona Mico Ranch
+- Page description: Pet boarding, grooming and pet sitting at a ranch on E University Dr in McKinney, TX. Open every day, 10 AM to 5 PM. Call (972) 800-0800.
+- Services heading: Stay with us, | or stop in for a haircut
+- Services on page: 1. Pet boarding 2. Pet grooming 3. Pet sitting
+- Services sourcing: the pack's list has one item, "Pet sitting", from a search snapshot of Yelp. Google has no Services list, but its categories are Pet boarding service (primary), Pet groomer and Pet sitter, its owner description says "grooming and personalized boarding", and the Google reviews describe both. Google comes first, so boarding (their primary category) leads, then grooming, then pet sitting. There is no gift card on purpose: Gift shop is a Google category but not a service, so it's in About and the FAQ. Doggy day care appears only on old flyers and 2012 Yelp reviews, so it's left off.
+- Service blurbs: 1. A place for your dog to stay at the ranch while you’re away, even for a full week. (Google category, Google review 6) 2. Haircuts done the way you ask for them. (Google review 2) 3. Someone to look after your pet when you can’t be there. (plain reading of the service)
+- About heading: It started with two pugs
+- About body: Mona Mico Ranch is named after Mona and Mico, two of our family’s first pugs. We board and groom pets at the ranch on East University Drive, and we make pet gifts by hand. Follow the paw-print stones to the yellow house. There are goats here too. (Facebook description; Google categories and owner description; Google photos; Facebook cover photo)
+- Footer tagline: Pet boarding, grooming and pet sitting on East University Drive in McKinney, TX.
+- FAQ 1: Are you open on weekends? | Yes. The ranch is open every day of the week, 10 AM to 5 PM. (Google hours)
+- FAQ 2: Can my dog stay for a whole week? | Yes, dogs have stayed with us for a week. Call with your dates and we’ll talk it through. (Google review 6; Google description says to call)
+- FAQ 3: Do you groom dogs too? | Yes. We do grooming as well as boarding. Tell us what cut you’d like when you call. (Google category, reviews 2 and 5)
+- FAQ 4: Do you sell pet gifts? | Yes. We make pet gifts by hand and sell them at the ranch. Call to ask what we have right now. (Google categories Gift shop and Pet store, Google owner description)
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/fb-dog-resting-bed.jpg (fb-photos/fb-05, left edge trimmed to remove a piece of equipment) | A red-brown dog lying on a quilted bed with a gray dog lying behind it 2. web/g-doodle-grooming-table.jpg (photos/google-02) | A curly goldendoodle standing on the grooming table with its mouth open 3. web/fb-golden-hand.jpg (fb-photos/fb-02) | A golden retriever resting its chin near an open hand on the arm of a sofa
+- About: web/g-paw-stone-path.jpg (photos/google-06) | A gravel path with paw-shaped stepping stones leading to the yellow ranch house
+- Gallery, up to 6: web/y-dogs-picnic-table.jpg (yelp-photos/yelp-06), web/fb-two-doodles.jpg (fb-photos/fb-11), web/fb-dog-ranch-road.jpg (fb-photos/fb-03), web/g-ranch-house.jpg (photos/google-07), web/fb-goats.jpg (fb-cover.jpg, 540px, small tile only), web/fb-dogs-kitchen.jpg (fb-photos/fb-09) | Each photo has its own alt text on the page
+- Hero image description: A groomed goldendoodle sitting under a black cut-out sign of two pugs labeled Mico and Mona
+- Photos left off: every photo with children (fb-logo-source, fb-01, fb-04, fb-12, yelp-02, yelp-03, yelp-04), the portrait with text over it (yelp-01), the entrance shots with vehicles or the traffic cone (google-03 to google-05), and the puppy whose ears look recently cropped and sore (fb-15).
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: The whole website. www.monamicoranch.com is linked from Google and printed on their cards and flyers, and it opens a Wix error page. There is nowhere to see services, photos, reviews or hours, and no way to ask about a stay except by phone. Google has only 6 reviews (all 5 stars, the newest from May 2024) and Yelp shows none.
+- Hook to open with: "I tapped the website on your Google listing and got an error page. Here's what people could see instead, starting with Mona and Mico and your paw-print path." Backup: "You showed up in 198 Yelp searches with no working website to send people to."
+- Questions to ask in person:
+  - Did you know monamicoranch.com is showing an error? Do you still have the login for the domain and the Wix account?
+  - Is it "Mona Mico Ranch" (Google, Yelp) or "Mona & Mico Ranch" (Facebook)? The mockup uses the Google name.
+  - Who is the owner? Reviews mention Maria, and your Google description names Lexi, Keith, Mami Maria and Mama Phemy. Who should be in the About section?
+  - Which services do you offer today: boarding, grooming, pet sitting, day care? Is pet sitting at the ranch or in the customer's home?
+  - Do you board other pets, or only dogs? The mockup says "pet boarding", as Google does, but every review is about a dog.
+  - Are you really open 10 AM to 5 PM every day, including Sundays and holidays? Is that also drop-off and pick-up time for boarding?
+  - Do you still have the goats, and can boarding dogs see the other animals?
+  - Do you still sell the handmade gifts at the ranch? Those could become their own section.
+  - Are monamicoranch@gmail.com and 832-878-3184 (both on your flyers) still in use?
+  - Which towns do your customers come from? Princeton, Fairview and Allen are our guess.
+  - Can we get the heart-and-paws logo as a file? We only have it in photos of your banner.

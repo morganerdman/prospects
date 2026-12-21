@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | Mona Mico Ranch</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@400;900&family=Rye&family=Arima:wght@600;700&family=Andika:wght@400;700&family=Ubuntu:wght@400;500;700&family=Brygada+1918:wght@400;500;600&display=swap");
+:root {
+  --color-primary: #3B5722;
+  --color-on-primary: #FFFFFF;
+  --color-accent: #F8D084;
+  --color-on-accent: #2A2210;
+  --color-heading: #293C19;
+  --color-text: #363F2D;
+  --color-muted: #59634D;
+  --color-page: #FFFFFF;
+  --color-tint: #F1F5EA;
+  --color-line: #D7DECA;
+  --color-on-hero: #FFFFFF;
+  --color-hero: #3B5722;
+  --color-path: #C6B189;
+  --color-star: #F8D084;
+  --hero-overlay: rgb(41 60 25 / 0.72);
+  --radius: 14px;
+  --font-heading: "Londrina Solid", "Arial Narrow", Arial, sans-serif;
+  --font-body: "Andika", "Trebuchet MS", Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-page); color: var(--color-text); font: 400 1rem/1.5 var(--font-body); -webkit-font-smoothing: antialiased; font-synthesis: none; }
+h1, h2, h3, p { margin: 0; }
+.wrap { width: min(100% - 40px, 1040px); margin-inline: auto; }
+header { padding-block: 48px; background: var(--color-primary); color: var(--color-on-primary); }
+header h1 { font: 900 3.5rem/1.05 var(--font-heading); text-transform: uppercase; }
+header p { max-width: 66ch; margin-top: 12px; }
+main { display: grid; gap: 48px; padding-block: 48px 72px; }
+section { display: grid; gap: 16px; }
+h2 { color: var(--color-heading); font: 400 2.125rem/1.15 var(--font-heading); }
+.opt { display: grid; gap: 10px; padding: 20px 0; border-top: 1px solid var(--color-line); }
+.opt.default { border-top: 4px solid var(--color-accent); }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.meta b { color: var(--color-heading); font-weight: 600; }
+.tag { padding: 3px 9px; border-radius: 3px; background: var(--color-accent); color: var(--color-on-accent); font-size: 0.8125rem; font-weight: 600; }
+.why { max-width: 70ch; color: var(--color-muted); font-size: 0.9375rem; }
+.sample-h { color: var(--color-heading); line-height: 1.05; }
+.name-b { color: var(--color-heading); font-size: 1.5rem; font-weight: 600; line-height: 1.2; }
+.sample-b { max-width: 64ch; font-size: 1.0625rem; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px; }
+.sw { display: grid; gap: 3px; color: var(--color-muted); font-size: 0.8125rem; }
+.sw i { display: block; height: 52px; border: 1px solid rgb(0 0 0 / 0.1); border-radius: var(--radius); }
+.sw code { color: var(--color-heading); font: 500 0.8125rem/1.2 var(--font-body); }
+.strip { padding: 18px; border-radius: var(--radius); }
+.btn { display: inline-flex; align-items: center; min-height: 50px; padding: 12px 22px; border-radius: var(--radius); font-weight: 600; font-size: 0.9375rem; }
+.demo { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(260px, 300px)); align-items: start; padding: 24px; border-radius: var(--radius); background: var(--color-tint); }
+.demo .btn { justify-self: start; background: var(--color-accent); color: var(--color-on-accent); }
+.card img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 38%; border-radius: var(--radius); }
+.card h3 { margin: 15px 0 6px; color: var(--color-heading); font: 400 1.6875rem/1.2 var(--font-heading); }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Mona Mico Ranch</h1>
+  <p>Brand card for the home page mockup. The defaults are H1 + B1 + C1. Radius is 14px, soft like the edge of a stepping stone. There is no usable logo file yet, so the name is set as a wordmark in the header font. The signature is the hero: the ranch’s own paw-shaped stepping stones, cut out of their photo, climb a gravel path beside a dog sitting under the Mona and Mico sign.</p>
+</div></header>
+<main class="wrap">
+  <section>
+    <h2>Header fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>H1 Londrina Solid 900 / 400</b><span class="tag">Default</span></div>
+      <p class="sample-h" style="font-family:'Londrina Solid', 'Arial Narrow', Arial, sans-serif;font-weight:900;letter-spacing:0.005em;text-transform:uppercase;font-size:clamp(2.75rem,11vw,4.75rem)">Mona Mico Ranch</p>
+      <p class="why">Tall, hand-cut letters, the closest match to the hand-lettered name on their own banner.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H2 Rye 400</b></div>
+      <p class="sample-h" style="font-family:'Rye', 'Rockwell', Georgia, serif;font-weight:400;letter-spacing:0em;text-transform:none;font-size:clamp(1.75rem,7vw,3.25rem)">Mona Mico Ranch</p>
+      <p class="why">Wood-type lettering like the sign over a ranch gate, to go with the wagon wheels on the house.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H3 Arima 700 / 600</b></div>
+      <p class="sample-h" style="font-family:'Arima', 'Trebuchet MS', sans-serif;font-weight:700;letter-spacing:-0.02em;text-transform:none;font-size:clamp(2.25rem,8vw,3.75rem)">Mona Mico Ranch</p>
+      <p class="why">Soft, brushed curves, the gentlest of the three and the closest to a family business.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Body fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>B1 Andika 400 / 700</b><span class="tag">Default</span></div>
+      <p class="name-b" style="font-family:'Andika', 'Trebuchet MS', Arial, sans-serif">Mona Mico Ranch</p>
+      <p class="sample-b" style="font-family:'Andika', 'Trebuchet MS', Arial, sans-serif">Named after Mona and Mico, two of our family’s first pugs. Open every day, 10 AM to 5 PM. Call (972) 800-0800.</p>
+      <p class="why">Drawn for people learning to read, so every letter is plain and open. Friendly next to the hand-cut headline.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B2 Ubuntu 400 / 500 / 700</b></div>
+      <p class="name-b" style="font-family:'Ubuntu', 'Trebuchet MS', Arial, sans-serif">Mona Mico Ranch</p>
+      <p class="sample-b" style="font-family:'Ubuntu', 'Trebuchet MS', Arial, sans-serif">Named after Mona and Mico, two of our family’s first pugs. Open every day, 10 AM to 5 PM. Call (972) 800-0800.</p>
+      <p class="why">Rounded corners and a more modern feel, compact enough for long lines on a phone.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B3 Brygada 1918 400 / 500 / 600</b></div>
+      <p class="name-b" style="font-family:'Brygada 1918', Georgia, serif">Mona Mico Ranch</p>
+      <p class="sample-b" style="font-family:'Brygada 1918', Georgia, serif">Named after Mona and Mico, two of our family’s first pugs. Open every day, 10 AM to 5 PM. Call (972) 800-0800.</p>
+      <p class="why">A sturdy old-style book serif, the most traditional choice and a natural partner for Rye.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Color palettes</h2>
+    <div class="opt default">
+      <div class="meta"><b>C1 Grass, gravel and house paint</b><span class="tag">Default</span></div>
+      <div class="swatches"><div class="sw"><i style="background:#3B5722"></i><code>#3B5722</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#F8D084"></i><code>#F8D084</code>accent</div><div class="sw"><i style="background:#2A2210"></i><code>#2A2210</code>on-accent</div><div class="sw"><i style="background:#293C19"></i><code>#293C19</code>heading</div><div class="sw"><i style="background:#363F2D"></i><code>#363F2D</code>text</div><div class="sw"><i style="background:#59634D"></i><code>#59634D</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#F1F5EA"></i><code>#F1F5EA</code>tint</div><div class="sw"><i style="background:#D7DECA"></i><code>#D7DECA</code>line</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-hero</div><div class="sw"><i style="background:#3B5722"></i><code>#3B5722</code>hero</div><div class="sw"><i style="background:#C6B189"></i><code>#C6B189</code>path</div><div class="sw"><i style="background:#F8D084"></i><code>#F8D084</code>star</div></div>
+      <div class="strip" style="background:linear-gradient(90deg,#3B5722 0 calc(100% - 150px),#C6B189 calc(100% - 150px))"><span class="btn" style="background:#F8D084;color:#2A2210">Get Free Quote</span></div>
+      <p class="why">The ranch itself: grass green, the pale gravel of the path, and a button in the soft yellow of the house. Pop-up backdrop (--hero-overlay): rgb(41 60 25 / 0.72).</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C2 Yellow house, blue pot</b></div>
+      <div class="swatches"><div class="sw"><i style="background:#3A2114"></i><code>#3A2114</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#2F69B5"></i><code>#2F69B5</code>accent</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-accent</div><div class="sw"><i style="background:#3A2114"></i><code>#3A2114</code>heading</div><div class="sw"><i style="background:#463930"></i><code>#463930</code>text</div><div class="sw"><i style="background:#6B5A4E"></i><code>#6B5A4E</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#FDF4E3"></i><code>#FDF4E3</code>tint</div><div class="sw"><i style="background:#E8DAC2"></i><code>#E8DAC2</code>line</div><div class="sw"><i style="background:#3A2114"></i><code>#3A2114</code>on-hero</div><div class="sw"><i style="background:#F6CF8B"></i><code>#F6CF8B</code>hero</div><div class="sw"><i style="background:#A9643C"></i><code>#A9643C</code>path</div><div class="sw"><i style="background:#3A2114"></i><code>#3A2114</code>star</div></div>
+      <div class="strip" style="background:linear-gradient(90deg,#F6CF8B 0 calc(100% - 150px),#A9643C calc(100% - 150px))"><span class="btn" style="background:#2F69B5;color:#FFFFFF">Get Free Quote</span></div>
+      <p class="why">The sunniest of the three: the house yellow fills the first screen, with the rust of the front boulder and the cobalt of the painted pot by the door. Pop-up backdrop (--hero-overlay): rgb(58 33 20 / 0.72).</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C3 Pug sign and red paws</b></div>
+      <div class="swatches"><div class="sw"><i style="background:#22262D"></i><code>#22262D</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#C5261E"></i><code>#C5261E</code>accent</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-accent</div><div class="sw"><i style="background:#22262D"></i><code>#22262D</code>heading</div><div class="sw"><i style="background:#3B4048"></i><code>#3B4048</code>text</div><div class="sw"><i style="background:#5D636D"></i><code>#5D636D</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#F0F2F4"></i><code>#F0F2F4</code>tint</div><div class="sw"><i style="background:#D8DCE1"></i><code>#D8DCE1</code>line</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-hero</div><div class="sw"><i style="background:#22262D"></i><code>#22262D</code>hero</div><div class="sw"><i style="background:#4A505A"></i><code>#4A505A</code>path</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>star</div></div>
+      <div class="strip" style="background:linear-gradient(90deg,#22262D 0 calc(100% - 150px),#4A505A calc(100% - 150px))"><span class="btn" style="background:#C5261E;color:#FFFFFF">Get Free Quote</span></div>
+      <p class="why">Charcoal from the cut-out Mona and Mico sign and the logo, with the red of the paw prints in their old portrait. Pop-up backdrop (--hero-overlay): rgb(34 38 45 / 0.72).</p>
+    </div>
+  </section>
+  <section>
+    <h2>Button and card at 14px radius</h2>
+    <div class="demo">
+      <article class="card"><img src="web/g-doodle-grooming-table.jpg" alt="A curly goldendoodle standing on the grooming table with its mouth open"><h3>Pet grooming</h3><p>Haircuts done the way you ask for them.</p></article>
+      <span class="btn">Get Free Quote</span>
+    </div>
+  </section>
+</main>
+</body>
+</html>
