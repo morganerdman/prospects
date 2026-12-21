@@ -1,6 +1,6 @@
 # Prospect: Castle Creek Pet Resort & Spa
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/castle-creek-pet-resort-spa/
 
@@ -162,57 +162,75 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Enriqueta 700 (H1, wordmark) / 600 (other headings), tracking -0.015em
+- Body font in use: Hind 400, 500, 600
+- Colors in use: primary #8C2A20, accent #F7C443 (heading #3B1510, text #45332E, tint #F1F5E9). Source: palette C1
+- Corner radius: 4px
+- Logo: none, use wordmark (manual/ is empty; the Facebook profile picture is a photo of a dachshund in a sunflower dress, not a logo)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Enriqueta 700/600 | A sturdy slab serif like the lettering on a ranch gate, with enough curve to stay friendly.   H2: Rowdies 700 | Thick, uneven letters with a bit of bounce, for the daycare side of the business.   H3: Cinzel 700/600 | Carved stone capitals that take the Castle in the name seriously, for the most resort-like look.
+- B1: Hind 400/500/600 | Open, plain and very easy to read on a phone, so the slab headings keep the character.   B2: Sofia Sans 400/500/600 | Slightly narrow with soft corners, a modern and lighter voice.   B3: Noticia Text 400/700 | A warm screen-friendly serif that makes the page read more like a country inn.
+- C1 Barn roof and sunflower: primary #8C2A20, accent #F7C443 (text on it #33180A), heading #3B1510, text #45332E, muted #6A544D, page #FFFFFF, tint #F1F5E9, line #D9E1CB, overlay rgb(140 42 32 / 0.72) | The red barn roof on the ranch behind the yard, with a button in the yellow of the sunflowers on their dachshund’s dress.
+- C2 Pasture and fetch ball: primary #2B5E2F, accent #FF9F45 (text on it #2C1503), heading #173A1B, text #2F3D30, muted #546554, page #FFFFFF, tint #EDF4E8, line #CBDAC3, overlay rgb(43 94 47 / 0.72) | The green of the yard carried into the page, with a button in the orange of the fetch balls.
+- C3 Grooming room lavender: primary #483B7D, accent #FFA3B9 (text on it #3A0F22), heading #2A2150, text #3A3650, muted #5F5A78, page #FFFFFF, tint #F2F0FA, line #D7D2EA, overlay rgb(72 59 125 / 0.72) | The lavender walls of the grooming room and photo backdrop, with a button in the pink of a small dog’s sweater.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md. Hero text always sits on the solid primary, never on the photo, so the overlay value is only there in case the photo is ever moved behind the text.
+- Header options also set --h1-scale and --h-scale (slightly smaller sizes for Rowdies and Cinzel, which run wide).
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Dog boarding and daycare on a McKinney horse ranch
+- Subhead: Overnight stays, play days and grooming, with a big grassy yard and horses just over the fence.
+- Hero image: web/hero-boxer-leaping.jpg (from photos/google-08.jpg, Google, 2000px, cropped to 1762px). Composition: the three white ranch rails in the photo carry on across the page above the headline, drawn at the same heights, meeting the photo at a white post. The boxer leaps out from the edge of the copy panel. On phones and tablets the photo sits under the copy with one white rail along its top edge.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: McKinney, Frisco, Prosper, Allen (no Yelp service area; nearby cities around the address)
+- Testimonials on page (1 to 2): "Nice facility for boarding dogs. Friendly staff. Our dogs love going here. Modern facilities with indoor and outdoor sections of each boarding room. Play time opportunities for all the dogs. As our dogs age, they also take special care to handle medicines too. Highly recommend." - Mike Y. (Google); "This is a great place to bring your fur buddies. The staff loves critters and takes excellent care of them. I brought my fur buddy here and he came home very happy barking his stories of the day to me. Thank you Castle Creek for making Jack’s day." - Michele F. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: Castle Creek Pet Resort & Spa (display name repeated; no legal name found)
+- License line: MISSING
+- Email: MISSING on purpose (the sources disagree, see Research notes; asked below)
+- Thumbtack: none found
+- Trust stat 2: Since 2014 | caring for pets (Yelp "Established in")
+- Trust stat 3: MISSING (Yelp rating 3.9 is under 4.5)
+- Hours on page: Mon-Fri 8 AM-6 PM, Sat 10 AM-12 PM, Sun closed (Google and Yelp agree). The weekday lunch closure is only on their website, so it is a question below.
+- Social links: Facebook and Google. The Yelp icon is left off because the Yelp rating is 3.9.
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog Boarding & Daycare in McKinney, TX | Castle Creek Pet Resort & Spa
+- Page description: Dog boarding, daycare and grooming on a horse ranch at 4050 Virginia Pkwy in McKinney, TX. Call (214) 491-6900.
+- Services heading: Here for the day, | or here for the night
+- Services on page: 1. Daycare 2. Dog boarding (the whole pack list, in order, as two large cards. Grooming is not in the list, so it has no card; it is mentioned in the subhead, About, FAQ and footer from the Google category "Pet groomer" and Yelp specialties.)
+- Service blurbs: 1. A day out in the fenced yard with other dogs to run around with. (Google photos, Google review 2) 2. Overnight stays in a room with an indoor side and an outdoor side, plus time to play. (Google review 6, Yelp review 10)
+- About heading: The neighbors are horses
+- About body: Castle Creek is a 13,000 square foot pet resort on a family-owned horse ranch in McKinney. Dogs board here in suites, spend the day at daycare or come in to the grooming spa. When they’re out in the yard, there may be a horse grazing just past the fence. (Yelp specialties; horses in fb-cover, yelp-08 and yelp-14)
+- Footer tagline: Dog boarding, daycare and grooming on Virginia Parkway in McKinney, TX.
+- FAQ 1: Do you groom dogs too? | Yes. There’s a full-service grooming spa here, along with boarding and daycare. (Yelp specialties, Google category)
+- FAQ 2: Do the boarding rooms have outdoor space? | Yes. Each boarding room has an indoor section and an outdoor section. (Google review 6, Yelp review 10)
+- FAQ 3: Are you open on weekends? | We’re open Saturday from 10 AM to 12 PM and closed on Sunday. (Google hours)
+- FAQ 4: Where are you? | At 4050 Virginia Pkwy in McKinney, on a family-owned horse ranch. (Google address, Yelp specialties)
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/g-pack-with-staff.jpg (photos/google-01) | Seven dogs gathered around a man in a cap in the fenced yard 2. web/y-dog-in-suite-hall.jpg (yelp-photos/yelp-10, 960px, the only indoor photo) | A dark, curly-coated dog lying on the tile floor beside a row of boarding suites
+- About: web/fb-dogs-and-horse.jpg (fb-cover.jpg, 1101px) | Five dogs playing on the grass while a chestnut horse grazes behind the white fence
+- Gallery, up to 6: web/g-two-dogs-ball.jpg (photos/google-04), web/g-groomed-shih-tzu.jpg (photos/google-02), web/g-great-dane-jump.jpg (photos/google-05), web/y-horse-at-fence.jpg (yelp-photos/yelp-14), web/y-beagle-ball.jpg (yelp-photos/yelp-03), web/fb-poodle.jpg (fb-photos/fb-17) | Dogs in the yard and grooming room at Castle Creek (each photo has its own alt text on the page)
+- Hero image description: A brown and white boxer in mid-leap across the Castle Creek yard, with a white ranch fence behind it
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: They have a site, but parts of it were never finished. The About page is live with the template’s "I’m a paragraph. Click here to add your own text" filler and a stock photo of a book with roses, and the staff and owner pages are the same. Browser tabs still say "newsite". On a phone, the red amenities box shows up empty. Every booking is by phone, there are no reviews on the site despite 4.7 stars from 91 on Google, and grooming packages are listed with no prices.
+- Hook to open with: "You’ve got dogs playing next to horses and 4.7 stars from 91 Google reviews. Your About page still says ‘Click here to add your own text.’ Here’s what it could look like." Backup: "You showed up in 242 Yelp searches for pet sitting nearby, on a listing nobody has claimed yet."
+- Questions to ask in person:
+  - Which email should customers use? Your website, Google and Yelp show castlecreekfrontdesk@gmail.com, but Facebook shows castlecreekpetresort@gmail.com. The mockup leaves email off until you say.
+  - Your website says the office closes for lunch from 12 to 2 on weekdays. Is that still right? Google doesn’t show it, so people may be turning up to a locked door.
+  - Is 2014 the year you opened? It comes from Yelp and it’s in the hero.
+  - Are the horses still there, and is the ranch still in the family? Who should be named as the owner? We found first names (Ashley, Utah, Rick, Dez) in reviews but nothing that says who owns it.
+  - Do all the boarding rooms have an outdoor side, or only some? Two reviewers describe it.
+  - Should grooming get its own card on the page? Google has no Services list for you, only review tags, so the mockup shows daycare and boarding.
+  - Do you still offer pet photography? It’s in your Yelp description.
+  - Did you know the Yelp page is unclaimed? It sits at 3.9 from 23 reviews, so the mockup leaves Yelp off.
+  - Would an online request form help? One Google reviewer complained there’s no online system and no confirmations.
+  - Is there a logo file? The Facebook picture is a dachshund in a sunflower dress, so the name is set in type for now.
