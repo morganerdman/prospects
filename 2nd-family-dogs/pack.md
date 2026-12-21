@@ -1,6 +1,6 @@
 # Prospect: 2nd Family Dogs
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/2nd-family-dogs/
 
