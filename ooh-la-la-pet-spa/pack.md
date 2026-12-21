@@ -1,6 +1,6 @@
 # Prospect: Ooh La La Pet Spa
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/ooh-la-la-pet-spa/
 
