@@ -1,6 +1,6 @@
 # Prospect: Bark! The Boutique Hotel for Dogs
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/bark-the-boutique-hotel-for-dogs/
 
@@ -191,49 +191,81 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Colors:
-- Header font:
-- Body font:
-- Corner radius:
-- Logo:
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Prompt 800 (H1, wordmark) / 600 (other headings), tracking -0.025em
+- Body font in use: Rethink Sans 400, 500, 600
+- Colors in use: primary #231F20, accent and hero #FC6E0A (heading #231F20, text #3D3839, tint #F0F2F3). Source: palette C1
+- Corner radius: 4px
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is 438px, reference only). "Bark!" is set large with "The Boutique Hotel for Dogs" under it, the way their sign stacks the name.
+
+## Style options (Morgan picks one of each on the review page)
+- H1: Prompt 800/600 | Heavy geometric capitals and round bowls, the closest match to the lettering in their own BARK! logo.   H2: Bowlby One 400 | Fat, stubby poster letters. The loudest bark of the three.   H3: Madimi One 400 | One soft, rounded weight that is friendlier and quieter, like the name on a food bowl.
+- B1: Rethink Sans 400/500/600 | Clean and geometric like the logo, with open letters that stay clear on a phone.   B2: Radio Canada 400/500/600 | Slightly wider and warmer, with a hint of a pen stroke. Easy company for a loud headline.   B3: Frank Ruhl Libre 400/500/600 | A bookish serif, like the note paper in a hotel room. Leans into the boutique side of the name.
+- C1 Logo orange and suite steel: primary #231F20, accent #FC6E0A (text on it #231F20), heading #231F20, text #3D3839, muted #615B5D, page #FFFFFF, tint #F0F2F3, line #D6DADC, hero and nav #FC6E0A with text #231F20 and button #231F20 (text #FFFFFF), stars #E05A00, overlay clear | The orange and black of the BARK! sign, with the pale steel grey of the suite doors in the hallway.
+- C2 Pool day: primary #0A3F5E, accent #FF8F2B (text on it #241405), heading #0A3450, text #28424F, muted #4C6370, page #FFFFFF, tint #E8F4FA, line #C6DCE7, hero and nav #0E5E8A with text #FFFFFF and button #FF8F2B (text #241405), stars #D96A00, overlay clear | The blue of the dog pools takes over the page and the logo orange moves to the buttons.
+- C3 Turf and purple ramp: primary #1E4A2C, accent #5A3A8E (text on it #FFFFFF), heading #1E3A24, text #33463A, muted #53624F, page #FFFFFF, tint #F0F6E6, line #CCD9BB, hero and nav #D9E8BF with text #1E3A24 and button #5A3A8E (text #FFFFFF), stars #5A3A8E, overlay clear | A light, calm version: pale turf green up top, with buttons in the purple of the play ramps.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md. The hero photo sits beside the text, so hero text is always on a solid color: C1 5.7:1, C2 7.0:1, C3 9.6:1.
+- Palettes also set --color-hero, --color-hero-btn, --color-on-hero-btn and --color-star. Header options also set --h1-scale and --h-scale.
 
 ## Hero
-- Headline:
-- Subhead:
-- Hero image:
+- Headline: Overnight stays and all-day play for McKinney dogs
+- Subhead: Boarding and daycare on McKinney Ranch Parkway. Several of our reviewers say their dogs run for the door when they pull in. (Google reviews 3, 9 and 10)
+- Hero image: web/hero-barking-dog.jpg (from fb-photos/16-black-and-white-dog-smiling.jpg, Facebook, 1536px, cropped to the dog). Composition: solid logo orange running up through the nav, with the photo cut into the exclamation mark from the BARK! logo, standing at the end of the headline. On phones it's the same layout, with the mark beside the headline.
 
 ## Page content
-- Service areas:
-- Testimonials on page (1 to 2):
+- Service areas: McKinney, Allen, Fairview, Frisco (nearby cities around the address; no service area is listed anywhere)
+- Testimonials on page (1 to 2): "Our 85 lb pit bull loves it there. He runs into the building the minute we pull in. He has been for doggie day care and boarding and they take great care of him. Staff are so friendly. While there’s always a little guilt in dropping your baby off, It goes away the minute I see him get excited when he realizes where he is." - Christina M. (Google); "Bark Hotel is a great place for dogs to play for the day or board for the night. They do great activities with them and they have an immense outdoor space for them with dog pools to cool off in the summer. Their overnight boarding facilities are great as well. Amazing staff that truly care for our dogs. My dog always runs in and ready to play for daycare and comes home so excited and ready to sleep good for the night. Highly recommend this place." - June B. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name:
-- License line:
-- Email:
-- Thumbtack:
-- Trust stat 2:
-- Trust stat 3:
+- Legal name: Bark! The Boutique Hotel for Dogs (display name repeated; no legal name found)
+- License line: MISSING
+- Email: concierge@barkhotelfordogs.com (Google has none; the established Facebook page lists the same email as the website, see Research notes)
+- Thumbtack: none found
+- Trust stat 2: MISSING (Yelp's 2013 is the year earlier owners bought it, not the year it opened, so it stays off the page; Yelp rating is 3.9, under the 4.5 cutoff)
+- Trust stat 3: MISSING
+- Phone on page: (972) 402-6653 (Google first; it may be a call-tracking number, see the first question below)
+- Hours on page: Mon-Fri 7 AM-7 PM, Sat 8 AM-4 PM, Sun 12-4 PM (Google; Yelp and the website agree)
+- Social links: Facebook (established page) and Google. The Yelp icon is left off because the Yelp rating is 3.9.
+- Left off on purpose: "family-owned", owner history and year, prices, current grooming availability, staff names, and the in-home visits described only on their website.
 
 Written by designer:
-- Page title:
-- Page description:
-- Services heading:
-- Service blurbs:
-- About heading:
-- About body:
-- Footer tagline:
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities):
+- Page title: Dog Boarding & Daycare in McKinney, TX | Bark!
+- Page description: Overnight boarding and daycare for dogs at 2100 McKinney Ranch Pkwy in McKinney, TX. Open seven days a week. Call (972) 402-6653.
+- Services heading: Stay the night, | or just come to play
+- Services on page: 1. Dog walks 2. Boarding (Google tag "Kennel") 3. Daycare and playtime (Google tag "Playtime") 4. Meet and greet. Pack order kept, wording tidied.
+- Service blurbs: 1. We’ll take your dog out for a walk. 2. Overnight stays for your dog while you’re out of town. 3. A day of running around with other dogs on the turf. 4. A first visit, so your dog and our staff can get to know each other. (plain readings of the Google tags; photos and Google reviews back up 2 and 3)
+- Gallery heading: Out in the yard (replaces the template's "Our Work", which doesn't suit a dog hotel)
+- About heading: Our guests get the run of the yard
+- About body: Bark! is a boutique hotel for dogs, and it’s also a daycare and a spa. Outside there’s a big fenced turf yard, with platforms to climb and pools to cool off in when it’s hot. The Bark-tique sells dog food and snacks. (owner description on Google and Yelp; Google review 10; Google, Facebook and Yelp photos)
+- Footer tagline: Dog boarding and daycare on McKinney Ranch Parkway in McKinney, TX.
+- FAQ 1: Are you open on weekends? | Yes. We’re open Saturday from 8 AM to 4 PM and Sunday from 12 to 4 PM. (Google hours)
+- FAQ 2: Can my dog come just for the day? | Yes. Dogs can come for daycare or stay overnight for boarding. (Google categories and reviews)
+- FAQ 3: Do the dogs get to swim? | Yes. The outdoor yard has dog pools for cooling off in the summer. (Google review 10, photos)
+- FAQ 4: Do you have a military discount? | Yes, we offer one. Mention it when you call. (Yelp amenities)
 
 Photo picks (path + short description; a photo can be reused):
-- Services:
-- About:
-- Gallery, up to 6:
-- Hero image description:
+- Services: 1. web/g-golden-on-grass.jpg (photos/07) | A golden retriever standing on a grassy slope 2. web/fb-suite-hallway.jpg (middle panel cropped from fb-cover.jpg) | The suite hallway at Bark!, with steel-framed doors down both sides and orange walls 3. web/fb-two-dogs-turf.jpg (fb-photos/02) | A cream-colored doodle and a tan long-haired dog side by side on the turf 4. web/y-nose-to-nose.jpg (yelp-photos/07) | A fluffy white dog and a brown and white hound touching noses on a bench
+- About: web/fb-lab-on-platform.jpg (fb-photos/06) | A black dog standing on a wooden platform in the yard while other dogs mill around it
+- Gallery, up to 6: web/y-pack-in-yard.jpg (yelp-photos/17), web/fb-two-dogs-looking-up.jpg (fb-photos/14), web/fb-tan-dog-turf.jpg (fb-photos/11), web/fb-paws-up.jpg (fb-photos/18), web/fb-black-doodles.jpg (fb-photos/20), web/y-dogs-in-pool.jpg (yelp-photos/18) | Dogs in the yard and pool at Bark! (each photo has its own alt text on the page)
+- Hero image description: A brown and white dog standing up in the play yard with its head back and mouth wide open
+- Photo note: the hallway is the only picture of the suites and it's just 266px wide, so it's kept small. Swap it for a full-size original if we get one.
 
 ## Pitch notes (not on the page)
-- What their web presence is missing:
-- Hook to open with:
+- READ FIRST: this looks corporate-owned. The website footer says "©2026 Destination Pet", careers go to Destination Pet's job site, and Yelp marks it as a chain. The people at the desk may not be able to buy a website. Decide whether it's worth the visit.
+- What their web presence is missing: They have a modern, fast site, but it's a corporate template that leans on the Yourgi app and could belong to any pet resort. The "Meet The Team" page has no team on it, the blog is generic pet filler, the prices page lists grooming "per night", and the Facebook link goes to a second page with 23 followers instead of the one with 3,680. The yard, the pools and what customers say about them barely come through.
+- Hook to open with: "Three different Google reviewers say their dog runs for your door. Your home page talks about an app. This one opens with a dog mid-bark, in your orange."
 - Questions to ask in person:
+  - Which phone number do you want customers to call? Google shows (972) 402-6653, which looks like a call-tracking number. Your website, Yelp and Facebook all say (972) 542-8377. The mockup uses the Google number until you confirm.
+  - Who makes website and marketing decisions, you or Destination Pet? Is any of it still family-owned, as the About page says?
+  - What should the sign on the page say: "Bark! The Boutique Hotel for Dogs" (Google, Yelp) or "Bark Hotel for Dogs" (your website and newer Facebook page)?
+  - Are you grooming right now? A June 2025 review says there was no groomer for months. The mockup says "spa" once and gives grooming no card.
+  - Are dog walks part of a boarding stay, or the in-home visits listed on your website? Google only has a "dog walks" tag.
+  - What happens at a meet and greet, and is it the same as the temperament test reviewers mention?
+  - What year did Bark open? Yelp says 2013, but the history there suggests around 2010.
+  - Is the military discount on Yelp still current? Your site also lists teachers and first responders.
+  - Which cities do most of your customers come from? The mockup lists McKinney, Allen, Fairview and Frisco.
+  - Yelp sits at 3.9 against 4.5 on Google, so the mockup leaves Yelp off. OK with that?
+  - Can we get the BARK! logo as a vector or large PNG, and full-size photos of the suites?
