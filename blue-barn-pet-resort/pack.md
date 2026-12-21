@@ -1,6 +1,6 @@
 # Prospect: Blue Barn Pet Resort
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/blue-barn-pet-resort/
 
