@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | Ooh La La Pet Spa</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Sansita+Swashed:wght@600;700&family=Rozha+One&family=Limelight&family=Livvic:wght@400;500;600&family=Maven+Pro:wght@400;500;600&family=Pontano+Sans:wght@400;500;600&display=swap");
+:root {
+  --color-primary: #7B1645;
+  --color-on-primary: #FFFFFF;
+  --color-accent: #FFDB2E;
+  --color-on-accent: #3A0B24;
+  --color-heading: #541033;
+  --color-text: #4A3340;
+  --color-muted: #6E5361;
+  --color-page: #FFFFFF;
+  --color-tint: #FDF1F1;
+  --color-line: #EACDD3;
+  --color-hero: #F9D6D8;
+  --color-on-hero: #5E1038;
+  --hero-overlay: rgb(249 214 216 / 0.06);
+  --radius: 20px;
+  --font-heading: "Sansita Swashed", Georgia, serif;
+  --font-body: "Livvic", "Helvetica Neue", Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-page); color: var(--color-text); font: 400 1rem/1.5 var(--font-body); -webkit-font-smoothing: antialiased; font-synthesis-weight: none; }
+h1, h2, h3, p { margin: 0; }
+.wrap { width: min(100% - 40px, 1040px); margin-inline: auto; }
+header { padding-block: 48px; background: var(--color-hero); color: var(--color-on-hero); }
+header h1 { font: 700 2.75rem/1.05 var(--font-heading); }
+header p { max-width: 66ch; margin-top: 12px; }
+main { display: grid; gap: 48px; padding-block: 48px 72px; }
+section { display: grid; gap: 16px; }
+h2 { color: var(--color-heading); font: 600 1.75rem/1.15 var(--font-heading); }
+.opt { display: grid; gap: 10px; padding: 20px 0; border-top: 1px solid var(--color-line); }
+.opt.default { border-top: 4px solid var(--color-accent); }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.meta b { color: var(--color-heading); font-weight: 600; }
+.tag { padding: 3px 9px; border-radius: 999px; background: var(--color-accent); color: var(--color-on-accent); font-size: 0.8125rem; font-weight: 600; }
+.why { max-width: 70ch; color: var(--color-muted); font-size: 0.9375rem; }
+.sample-h { color: var(--color-heading); line-height: 1.05; }
+.name-b { color: var(--color-heading); font-size: 1.5rem; font-weight: 600; line-height: 1.2; }
+.sample-b { max-width: 64ch; font-size: 1.0625rem; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px; }
+.sw { display: grid; gap: 3px; color: var(--color-muted); font-size: 0.8125rem; }
+.sw i { display: block; height: 52px; border: 1px solid rgb(0 0 0 / 0.1); border-radius: var(--radius); }
+.sw code { color: var(--color-heading); font: 500 0.8125rem/1.2 var(--font-body); }
+.strip { padding: 18px; border-radius: var(--radius); }
+.btn { display: inline-flex; align-items: center; min-height: 50px; padding: 12px 22px; border-radius: var(--radius); font-weight: 600; font-size: 0.9375rem; }
+.demo { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(260px, 300px)); align-items: start; padding: 24px; border-radius: var(--radius); background: var(--color-tint); }
+.demo .btn { justify-self: start; background: var(--color-accent); color: var(--color-on-accent); }
+.card img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 50%; border-radius: var(--radius); }
+.card h3 { margin: 15px 0 6px; color: var(--color-heading); font: 600 1.375rem/1.2 var(--font-heading); }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Ooh La La Pet Spa</h1>
+  <p>Brand card for the home page mockup. The defaults are H1 + B1 + C1. Radius is 20px, soft like the pompoms. There is no logo file yet, so the name is set as a wordmark in the header font. The signature is the hero: the poodle standing in pink clouds, with flat clouds in the panel color rolling over the edge of the photo.</p>
+</div></header>
+<main class="wrap">
+  <section>
+    <h2>Header fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>H1 Sansita Swashed 600 / 700</b><span class="tag">Default</span></div>
+      <p class="sample-h" style="font-family:'Sansita Swashed', Georgia, serif;font-weight:700;letter-spacing:-0.01em;font-size:clamp(2.40rem,8.0vw,3.75rem)">Ooh La La Pet Spa</p>
+      <p class="why">Full, rounded letters that finish in small curls, like the curls drawn inside their heart logo.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H2 Rozha One 400</b></div>
+      <p class="sample-h" style="font-family:'Rozha One', Didot, Georgia, serif;font-weight:400;letter-spacing:-0.005em;font-size:clamp(2.45rem,8.2vw,3.83rem)">Ooh La La Pet Spa</p>
+      <p class="why">Thick and thin strokes like a fashion magazine cover, the most dressed-up of the three.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H3 Limelight 400</b></div>
+      <p class="sample-h" style="font-family:'Limelight', Didot, Georgia, serif;font-weight:400;letter-spacing:-0.01em;font-size:clamp(2.06rem,6.9vw,3.23rem)">Ooh La La Pet Spa</p>
+      <p class="why">Old Paris theater-sign letters that take the name literally and put on a show.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Body fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>B1 Livvic 400 / 500 / 600</b><span class="tag">Default</span></div>
+      <p class="name-b" style="font-family:'Livvic', 'Helvetica Neue', Arial, sans-serif">Ooh La La Pet Spa</p>
+      <p class="sample-b" style="font-family:'Livvic', 'Helvetica Neue', Arial, sans-serif">Baths, haircuts, nail trims and even nail polish, at a family-owned salon on Virginia Parkway. Call (972) 540-0300.</p>
+      <p class="why">A plain sans with softly bent strokes, so it sits well next to a curly headline and stays easy to read.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B2 Maven Pro 400 / 500 / 600</b></div>
+      <p class="name-b" style="font-family:'Maven Pro', 'Helvetica Neue', Arial, sans-serif">Ooh La La Pet Spa</p>
+      <p class="sample-b" style="font-family:'Maven Pro', 'Helvetica Neue', Arial, sans-serif">Baths, haircuts, nail trims and even nail polish, at a family-owned salon on Virginia Parkway. Call (972) 540-0300.</p>
+      <p class="why">Wider and more modern, with curved corners that keep the page friendly.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B3 Pontano Sans 400 / 500 / 600</b></div>
+      <p class="name-b" style="font-family:'Pontano Sans', 'Helvetica Neue', Arial, sans-serif">Ooh La La Pet Spa</p>
+      <p class="sample-b" style="font-family:'Pontano Sans', 'Helvetica Neue', Arial, sans-serif">Baths, haircuts, nail trims and even nail polish, at a family-owned salon on Virginia Parkway. Call (972) 540-0300.</p>
+      <p class="why">Light and tidy, the quietest choice under a showy headline.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Color palettes</h2>
+    <div class="opt default">
+      <div class="meta"><b>C1 Pink clouds and gold heart</b><span class="tag">Default</span></div>
+      <div class="swatches"><div class="sw"><i style="background:#7B1645"></i><code>#7B1645</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#FFDB2E"></i><code>#FFDB2E</code>accent</div><div class="sw"><i style="background:#3A0B24"></i><code>#3A0B24</code>on-accent</div><div class="sw"><i style="background:#541033"></i><code>#541033</code>heading</div><div class="sw"><i style="background:#4A3340"></i><code>#4A3340</code>text</div><div class="sw"><i style="background:#6E5361"></i><code>#6E5361</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#FDF1F1"></i><code>#FDF1F1</code>tint</div><div class="sw"><i style="background:#EACDD3"></i><code>#EACDD3</code>line</div><div class="sw"><i style="background:#F9D6D8"></i><code>#F9D6D8</code>hero</div><div class="sw"><i style="background:#5E1038"></i><code>#5E1038</code>on-hero</div></div>
+      <div class="strip" style="background:#F9D6D8;color:#5E1038"><span class="btn" style="background:#FFDB2E;color:#3A0B24">Get Free Quote</span></div>
+      <p class="why">The pale pink of the clouds, the raspberry of the poodle's bandana, and a button in the yellow of their heart logo. Wash over the hero photo: rgb(249 214 216 / 0.06).</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C2 Yellow heart and salon floor</b></div>
+      <div class="swatches"><div class="sw"><i style="background:#1B4A52"></i><code>#1B4A52</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#C5174B"></i><code>#C5174B</code>accent</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-accent</div><div class="sw"><i style="background:#12383F"></i><code>#12383F</code>heading</div><div class="sw"><i style="background:#2D464B"></i><code>#2D464B</code>text</div><div class="sw"><i style="background:#4F666B"></i><code>#4F666B</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#EDF4F3"></i><code>#EDF4F3</code>tint</div><div class="sw"><i style="background:#CADAD9"></i><code>#CADAD9</code>line</div><div class="sw"><i style="background:#FFE14A"></i><code>#FFE14A</code>hero</div><div class="sw"><i style="background:#12383F"></i><code>#12383F</code>on-hero</div></div>
+      <div class="strip" style="background:#FFE14A;color:#12383F"><span class="btn" style="background:#C5174B;color:#FFFFFF">Get Free Quote</span></div>
+      <p class="why">The logo yellow turned all the way up, with the blue-green of the salon floor and a button in the pink-red of a painted nail. Wash over the hero photo: rgb(255 225 74 / 0.05).</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C3 Blue rug and pink bow</b></div>
+      <div class="swatches"><div class="sw"><i style="background:#1D2E58"></i><code>#1D2E58</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#FFA9B9"></i><code>#FFA9B9</code>accent</div><div class="sw"><i style="background:#1A2347"></i><code>#1A2347</code>on-accent</div><div class="sw"><i style="background:#1A2747"></i><code>#1A2747</code>heading</div><div class="sw"><i style="background:#333E55"></i><code>#333E55</code>text</div><div class="sw"><i style="background:#566179"></i><code>#566179</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#F0F3F9"></i><code>#F0F3F9</code>tint</div><div class="sw"><i style="background:#D2D9E7"></i><code>#D2D9E7</code>line</div><div class="sw"><i style="background:#1D2E58"></i><code>#1D2E58</code>hero</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-hero</div></div>
+      <div class="strip" style="background:#1D2E58;color:#FFFFFF"><span class="btn" style="background:#FFA9B9;color:#1A2347">Get Free Quote</span></div>
+      <p class="why">The deep blue of the rug under the black and white cat, with a button in the pink of a poodle's bow. The evening version. Wash over the hero photo: rgb(29 46 88 / 0.08).</p>
+    </div>
+  </section>
+  <section>
+    <h2>Button and card at 20px radius</h2>
+    <div class="demo">
+      <article class="card"><img src="web/g-poodle-tie.jpg" alt="A brown and white poodle in a rainbow tie sitting on the grooming table"><h3>Pet grooming</h3><p>Baths and haircuts for dogs, from small pups to a 100 lb Bernedoodle.</p></article>
+      <span class="btn">Get Free Quote</span>
+    </div>
+  </section>
+</main>
+</body>
+</html>

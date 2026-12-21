@@ -1,6 +1,6 @@
 # Prospect: Ooh La La Pet Spa
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/ooh-la-la-pet-spa/
 
@@ -169,57 +169,79 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Sansita Swashed 700 (H1, wordmark) / 600 (other headings), tracking -0.01em
+- Body font in use: Livvic 400, 500, 600
+- Colors in use: primary #7B1645, accent #FFDB2E, hero panel #F9D6D8 (heading #541033, text #4A3340, tint #FDF1F1). Source: palette C1
+- Corner radius: 20px
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is a 200px yellow heart with a dog and cat inside, reference only)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Sansita Swashed 700/600 | Full, rounded letters that finish in small curls, like the curls drawn inside their heart logo.   H2: Rozha One 400 | Thick and thin strokes like a fashion magazine cover, the most dressed-up of the three.   H3: Limelight 400 | Old Paris theater-sign letters that take the name literally and put on a show.
+- B1: Livvic 400/500/600 | A plain sans with softly bent strokes, so it sits well next to a curly headline and stays easy to read.   B2: Maven Pro 400/500/600 | Wider and more modern, with curved corners that keep the page friendly.   B3: Pontano Sans 400/500/600 | Light and tidy, the quietest choice under a showy headline.
+- C1 Pink clouds and gold heart: primary #7B1645, accent #FFDB2E (text on it #3A0B24), hero panel #F9D6D8 (text on it #5E1038), heading #541033, text #4A3340, muted #6E5361, page #FFFFFF, tint #FDF1F1, line #EACDD3, overlay rgb(249 214 216 / 0.06) | The pale pink of the clouds, the raspberry of the poodle's bandana, and a button in the yellow of their heart logo.
+- C2 Yellow heart and salon floor: primary #1B4A52, accent #C5174B (text on it #FFFFFF), hero panel #FFE14A (text on it #12383F), heading #12383F, text #2D464B, muted #4F666B, page #FFFFFF, tint #EDF4F3, line #CADAD9, overlay rgb(255 225 74 / 0.05) | The logo yellow turned all the way up, with the blue-green of the salon floor and a button in the pink-red of a painted nail.
+- C3 Blue rug and pink bow: primary #1D2E58, accent #FFA9B9 (text on it #1A2347), hero panel #1D2E58 (text on it #FFFFFF), heading #1A2747, text #333E55, muted #566179, page #FFFFFF, tint #F0F3F9, line #D2D9E7, overlay rgb(29 46 88 / 0.08) | The deep blue of the rug under the black and white cat, with a button in the pink of a poodle's bow. The evening version.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md. Each palette also sets two extra variables, --color-hero and --color-on-hero, used for the nav, the hero panel, its clouds and the reviews band. Hero text always sits on that solid panel, never on the photo.
+- Header options also set --h1-scale and --h-scale (Limelight is wide, so it runs smaller).
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Dog and cat grooming in McKinney, with a little ooh la la
+- Subhead: Baths, haircuts, nail trims and even nail polish, at a family-owned salon on Virginia Parkway.
+- Hero image: web/hero-poodle-clouds.jpg (from photos/google-01.jpg, Google, 1646px, saved at 1400px). Composition: the poodle on her pink cloud backdrop stands beside the text, and flat clouds in the panel color roll over the photo's edge. On phones the photo sits under the copy, with the clouds along its top.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: McKinney, Allen, Prosper, Frisco (Yelp lists no service area, so these are the home city and nearby cities)
+- Testimonials on page (1 to 2): "We love ooh la la! They handle our poodles hair wonderfully and always send us updates on our babies while in their care - so glad we found them!" - Megan G. (Google); "Just wow!!!! Our baby mayo looks soo cute and fresh. It’s his first time here, the staff were so so friendly, welcoming and amazing. Mayo was so relaxed and happy while leaving. Also, thank you ooh la la for the cute tie and bandana♥️" - Rishita T. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: Ooh La La Pet Spa (display name repeated; no legal name found)
+- License line: MISSING
+- Email: oohlalapetspatx@gmail.com (Facebook, confirmed match; Google has none)
+- Thumbtack: none found
+- Trust stat 2: MISSING (no Yelp "Established in"; the website's "almost 12 years ago" is undated; Yelp rating is 3.6, under the 4.5 cutoff)
+- Trust stat 3: MISSING
+- Hours on page: Google's (Tue 8 AM-5 PM, Wed-Sat 8 AM-6 PM, closed Sun and Mon). Yelp's differ and are not used.
+- Social links: Facebook and Google. The Yelp icon is left off because the Yelp rating is 3.6.
+- Kept off the page: the 915 cat-care number, the website-only prices, the 20% new client offer, the website-only "Cat Day" and staff list.
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog & Cat Grooming in McKinney, TX | Ooh La La Pet Spa
+- Page description: Family-owned dog and cat grooming at 2310 Virginia Pkwy in McKinney, TX. Baths, haircuts, nail trims and nail polish. Call (972) 540-0300.
+- Services heading: From the bath | to the bandana
+- Services on page: 1. Nail trimming 2. Pet grooming 3. Pet spa services 4. Cat grooming (pack list, in order)
+- Service blurbs: 1. Trims and smooth filing, plus polish if your dog likes a little color. (Google reviews 2 and 10, Yelp photo 20) 2. Baths and haircuts for dogs, from small pups to a 100 lb Bernedoodle. (Google reviews 1 and 8) 3. A full groom with a finishing touch, like a bow, a bandana or a tie. (plain reading of the tag; Google review 6 and Google photos 1, 7, 8) 4. Baths and haircuts for cats too, long hair included. (Yelp specialties, Facebook description, Google photo 6, Yelp photo 7)
+- About heading: Mikael has worked with animals since 1997
+- About body: Ooh La La Pet Spa is a family-owned dog and cat grooming salon. Owner Mikael started out as a veterinary assistant in 1997 and began grooming in 2006. She uses both kinds of experience to give your pet a safe and happy place to be groomed. (Facebook description, Yelp owner bio and specialties)
+- Footer tagline: Dog and cat grooming on Virginia Parkway in McKinney, TX.
+- FAQ 1: Do you groom cats? | Yes. Ooh La La is a full-service salon for both dogs and cats. (Yelp specialties)
+- FAQ 2: Do you take big dogs? | Yes. Customers bring in everyone from small pups to a 100 lb Bernedoodle. (Google reviews 1, 4 and 8)
+- FAQ 3: Can my dog get painted nails? | Yes. Ask for polish when you book a nail trim or filing. (Google review 10, Yelp photo 20)
+- FAQ 4: What days are you open? | Tuesday 8 AM to 5 PM, and Wednesday through Saturday 8 AM to 6 PM. The salon is closed Sunday and Monday. (Google hours)
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/y-painted-nails.jpg (yelp-photos/yelp-20.jpg, cropped) | A hand holding a dog’s paw with pink-red painted nails 2. web/g-poodle-tie.jpg (photos/google-07.jpg) | A brown and white poodle in a rainbow tie sitting on the grooming table 3. web/g-poodle-bow.jpg (photos/google-08.jpg) | A gray poodle with a brushed-out coat, a rainbow bow and a rainbow bandana 4. web/g-cat.jpg (photos/google-06.jpg, cropped) | A black and white cat with a full ruff and a short-trimmed body, sitting on a blue rug
+- About: web/g-doodle.jpg (photos/google-02.jpg, cropped to the dog) | A large, fluffy cream-colored dog sitting on the sidewalk after a groom
+- Gallery, up to 6: web/g-black-poodle.jpg (photos/google-05.jpg), web/y-apricot-poodle.jpg (yelp-photos/yelp-15.jpg), web/y-pink-bandana.jpg (yelp-photos/yelp-17.jpg), web/y-pomeranian.jpg (yelp-photos/yelp-09.jpg), web/y-cream-poodle.jpg (yelp-photos/yelp-14.jpg), web/y-frenchie.jpg (yelp-photos/yelp-01.jpg) | Dogs groomed at Ooh La La Pet Spa (each photo has its own alt text on the page)
+- Hero image description: A freshly groomed gray poodle with pompom legs, a pink bow and a pink bandana, posed on a pink cloud backdrop
+- Holiday photos (all 20 Facebook photos, the Facebook cover, the Valentine and St. Patrick's Shibas) are left out so the page works in any season.
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: The site is a free Carrd page on oohlalapetspa.crd.co, not their own address. There's no form or online booking, so every appointment is a phone call. The "Main Services" section doesn't list any services, and the prices are a photo that's hard to read on a phone and that Google can't read at all. None of their 118 Google reviews show up. The page is about 5.7 MB of images, so it's slow on mobile data. The pet portraits, which are the best thing they have, are stuck on Facebook and Google.
+- Hook to open with: "You already take great pet portraits. This page opens with the poodle in the clouds, right next to your 4.5 stars from 118 Google reviews." Backup: "You showed up in 2,023 Yelp searches with no website listed there to send people to."
+- Questions to ask in person:
+  - Which hours are right? Google says Tue 8-5 and Wed-Sat 8-6. Yelp says Tue 8:30-5, Wed-Fri 8-5 and Sat 8-4. The mockup uses Google's.
+  - Your website's cat section gives 915-472-0926. Is that Valerie's own line or a typo? The mockup only uses (972) 540-0300.
+  - Is Tuesday still cat day, with dogs Wednesday to Saturday? If so it should go on the page. Right now that's only on your website.
+  - What year did you open? Your site says "almost 12 years ago" with no date. A "Since" line would sit well next to the rating.
+  - Is the 20% off for new clients still running? It's on your website but not on the mockup.
+  - Are the prices on your website's image current, and would you like them on the new site as text?
+  - Google has no Services list for you, so the four cards come from Google review tags. Which services should lead? Does "Pet spa" mean a full package?
+  - Is Mikael happy to be named in the About section, and is there a photo of her we could use?
+  - Do you own oohlalapetspa.com? It exists but doesn't load.
+  - The Yelp page is unclaimed and sits at 3.6. Want help claiming it? The mockup leaves Yelp off.
+  - Are the owners of the pets in these photos fine with them being on the website?
+  - Can we get the heart logo as a vector or large PNG? The only copy we found is 200px.
