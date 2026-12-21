@@ -1,6 +1,6 @@
 # Prospect: Bark! The Boutique Hotel for Dogs
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/bark-the-boutique-hotel-for-dogs/
 
