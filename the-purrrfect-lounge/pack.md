@@ -1,6 +1,6 @@
 # Prospect: The Purrrfect Lounge
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/the-purrrfect-lounge/
 
@@ -125,57 +125,80 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Forum 400 (single weight; headline, headings, wordmark, FAQ, cities)
+- Body font in use: Mona Sans 400, 500, 600
+- Colors in use: primary #38163F, accent #2C6444 (hero wall #D0C5E1, heading #2E1235, text #3B3041, tint #F3F0F7). Source: palette C1
+- Corner radius: 4px (the arched hero photo is the only big curve)
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg and fb-cover.jpg are the plum cat-on-a-sofa logo, used only as type and color reference)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Forum 400 | Roman carved-stone proportions, the closest match to the lettering on their logo and the sign over the door.   H2: Belleza 400 | A slim fashion-magazine sans with flared strokes, for a boutique-hotel feel.   H3: Playfair 500/600 | A warmer storybook serif with round, curled ends, like the arms of the sofa in their logo.
+- B1: Mona Sans 400/500/600 | Wide, even letters like the LUXURY CAT BOARDING line on their sign; easiest of the three on a phone.   B2: Afacad 400/500/600 | Narrower and softer, the most casual voice of the three.   B3: Libre Caslon Text 400/700 | A bookish screen serif, like a letter from a small hotel.
+- C1 Lavender lobby: primary #38163F, accent #2C6444 (text on it #FFFFFF), hero wall #D0C5E1, heading and hero text #2E1235, text #3B3041, muted #65596D, page #FFFFFF, tint #F3F0F7, line #D9D1E3, overlay rgb(208 197 225 / 0.9) | The lavender lobby walls and white chair rail, plum from their logo, and a green button from the leafy vines over the suites.
+- C2 Sage suites: primary #24372E, accent #5C3B7D (text on it #FFFFFF), hero wall #C5D1C6, heading and hero text #1D2D25, text #334039, muted #56645C, page #FFFFFF, tint #EEF2ED, line #D0D9D0, overlay rgb(197 209 198 / 0.9) | The soft gray-green paint inside the suites, with a purple button the color of the suite doors.
+- C3 Lobby rug: primary #2E2027, accent #F0A38E (text on it #2B130D), hero wall #2E2027, hero text #FFFFFF, heading #2E2027, text #43363C, muted #6B5A61, page #FFFFFF, tint #EFF1F5, line #D8DBE3, overlay rgb(46 32 39 / 0.8) | The round cat rug in the lobby: near-black brown ground, coral flowers for the button, and the blue-gray of its cats behind the sections.
+- Extra variables to carry over when a choice is approved: each palette also sets --color-wall (the hero background) and each header font sets --h1-scale (evens out how big it looks).
+- All three palettes pass 4.5:1 on every pair in DESIGN-RULES.md, plus hero text on the hero wall.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Cat boarding in McKinney, with private suites and no dogs
+- Subhead: Luxury boarding only for cats, with overnight and extended stays on Virginia Pkwy.
+- Hero image: web/hero-cat-by-wooden-house.jpg (from photos/05-staff-playing-with-tabby-cat.jpg, Google, 810px wide). Composition: photo beside the text. The hero is drawn like a wall in the lounge: painted on top, a white chair rail, white paneling below with the Google rating on it, and the photo standing in an arch like their front door. The overlay color is only the loading tint behind the photo, because hero text never sits on it.
+- Photo choice: the Facebook suite photos are wider (1536px) but all show empty rooms, and most are dark. The Google photo has a cat looking at the camera beside one of the real cat houses. It shows at about 490px wide on desktop and 340px on phones, so 810px is enough. A larger original from the owner would be better for the real site.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: McKinney, Frisco, Plano, Prosper (Yelp service area ZIPs, home city first; The Colony is the fifth and left off because the max is 4)
+- Testimonials on page (1 to 2): Google review 4 in full ("This is one of the best places ever. My cat was placed in her own room with a window...") - CeceB (Google); Google review 2 in full ("A fantastic place for cats to be cared for when you are on vacation...") - Arthur M. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: The Purrrfect Lounge (display name repeated; no legal name found)
+- License line: MISSING
+- Email: thepurrrfectlounge@gmail.com (confirmed Facebook page; Google has none)
+- Thumbtack: none found
+- Trust stat 2: MISSING (Yelp 5.0 clears the 4.5 rule but comes from 1 review, by someone who says she hasn't boarded a cat there. It would weaken the Google 5.0 from 8, so it's left off. No Yelp "Established in".)
+- Trust stat 3: MISSING
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Cat Boarding in McKinney, TX | The Purrrfect Lounge
+- Page description: Cat-only boarding in private suites at 5601 Virginia Pkwy in McKinney, TX. Overnight and extended stays. Call (469) 843-1315.
+- Services heading: MISSING (section hidden: no services list from Google, Yelp or review tags)
+- Service blurbs: MISSING
+- About heading: A boarding house just for cats
+- About body: The Purrrfect Lounge boards cats and nothing else. They stay overnight or longer in private suites, with cage-free options and help with feeding and medication. Owner Ursula McGrue held the grand opening in October 2026, and the business is veteran-owned and women-owned. (Sources: Google owner description, Google owner posts and attributes; owner's full name from Community Impact, first name also in a Google review.)
+- Footer tagline: Luxury cat boarding in McKinney, TX. (wording on their own sign)
+- FAQ 1: Do you board dogs or other pets? | No. The Purrrfect Lounge only boards cats. (Facebook description; Google review; Yelp specialties)
+- FAQ 2: When are you open? | Regular hours are 9 AM to 3 PM, Monday through Sunday. Drop-off and pick-up can be closed on holidays, so please call before coming on or near one. (Google hours; Google owner post about Thanksgiving)
+- FAQ 3: Can you help with my cat’s medication? | Yes. Feeding and medication support are available during a stay. Call to talk through what your cat needs. (Google owner description)
+- FAQ 4: Is the building wheelchair accessible? | Yes. There’s accessible parking near the entrance and no steps or stairs, and the main entrance and restroom are ADA-compliant. (Yelp amenities)
+- Gallery heading changed from "Our Work" to "Inside the lounge" (a place, not a trade).
 
-Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+Photo picks (path + short description; a photo can be reused). Several Google file names don't match what's in the picture; the descriptions here are what's visible:
+- Services: MISSING (section hidden)
+- About: web/front-entrance-sign.jpg (photos/08-cat-on-window-seat.jpg, cropped) | The Purrrfect Lounge Luxury Cat Boarding sign in a stone archway above the double front doors
+- Gallery, up to 6 (each photo has its own alt text):
+  1. web/cat-on-window-sill.jpg (photos/06-fluffy-cat-in-wooden-cat-house.jpg, cropped) | A gray and white cat sitting on the sill of a tall window inside a suite
+  2. web/suite-birdhouse-tree.jpg (fb-photos/08) | A suite with a birdhouse-style cat tree, wall steps and a rope bridge
+  3. web/person-holding-cat.jpg (photos/04-lobby-colorful-cat-mural.jpg) | A woman lifting a fluffy cat in a suite with leafy vines overhead
+  4. web/lobby-cat-rug.jpg (photos/02-facility-exterior-front-entrance.jpg) | The lavender lobby with a round rug showing cats and flowers
+  5. web/suite-guitar-cat-art.jpg (fb-photos/14) | A suite with wall shelves, a small cat house, bowls and a picture of a cat playing guitar
+  6. web/suite-window-shelves.jpg (fb-photos/01) | A corner suite with a big window, wall shelves and a wooden cat house
+- Hero image description: A long-haired tabby cat lying on a wood floor beside a wooden cat house with a cat-shaped doorway
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: They have a modern site (thepurrrfectlounge.com), but the home page uses stock photos instead of their own suites and shows no reviews, even with a 5.0 on Google. Every reservation and contact link leaves for a customer portal that opens on a login screen, and there's no contact form. The main button is misspelled ("Exlore Our Rooms") and the rates page still has draft wording ("Soft Beding", "Includes everything the Small room w/o window provides"). There's no gallery. The hero video had no backup image and didn't load in our test; check it in a normal browser before bringing it up.
+- Hook to open with: "You showed up in 925 Yelp searches, and your Yelp page has no website link. When people do find your site, they see stock photos of cats instead of the suites you built. This page starts with a real cat in a real suite."
+- Questions to ask in person:
+  - Ursula, can we use your name on the site? It's on the page now, from the Community Impact article.
+  - Which hours are right for Wednesday and Thursday? Google and Yelp say 9 AM; your website footer says 9:30 AM, and another line says closed to the public before 10.
+  - Which holidays are closed for drop-off and pick-up? Your site lists December 24 to 26, but Google shows regular hours.
+  - Facebook has you listed as "Animal Shelter". Want help changing that to pet boarding?
+  - Google has no services list. Can we add suites, long stays, medication and playtime there? Then the page can get its services section.
+  - Your site shows rates ($50 to $90 a day, 2-day minimum, $60 deposit). Do you want prices on the home page?
+  - Is the deposit refundable? The FAQ gives two different answers. And is FELV required? The FAQ says yes; the services page doesn't list it.
+  - Would "Book a suite" or "Schedule a tour" suit you better than "Get Free Quote" on the main button?
+  - Do you want to keep the PetManager portal for booking, with a simple request form in front of it for new customers?
+  - Can we get your logo file (SVG or PNG) and the original of the photo of the cat by the wooden house? Whose cat is it, and is the owner fine with it being the main photo?
