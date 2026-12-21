@@ -1,6 +1,6 @@
 # Prospect: The Mutt Puddle
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/the-mutt-puddle-mckinney/
 
@@ -185,61 +185,80 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand:
-- Header font in use:
-- Body font in use:
-- Colors in use:
-- Corner radius:
-- Logo:
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Tenor Sans 400
+- Body font in use: Crimson Pro 400, 500, 600
+- Colors in use: primary #3A2F42, accent #245E82, hero background #DDD3E8 (heading #32273A, text #433A4A, tint #F4F0F8). Source: palette C1
+- Corner radius: 6px
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is a 200px line drawing of a poodle standing in a rippling puddle, used only as the idea for the hero puddle)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1:
-- H2:
-- H3:
-- B1:
-- B2:
-- B3:
-- C1:
-- C2:
-- C3:
+- H1: Tenor Sans 400 | Calm letters with softly flared strokes, like the nameplate of a good hair salon, and easy to read on a phone.
+- H2: Cormorant 600 | A fine pen-drawn serif that sits closest to the script and scrollwork stamped on their photos.
+- H3: Chonburi 400 | Bold, curvy, high-contrast letters with some glamour, like the bows and lit mirrors.
+- B1: Crimson Pro 400/500/600 | A warm book serif that gives the page a magazine feel next to the plain Tenor Sans headings.
+- B2: Kumbh Sans 400/500/600 | Round, open and modern; the easiest of the three at small sizes.
+- B3: Epilogue 400/500/600 | A crisp, slightly quirky sans for a sharper, more fashion-minded look.
+- C1 Blue grooming table: primary #3A2F42, accent #245E82 (text on it #FFFFFF), heading #32273A, text #433A4A, muted #665C6E, page #FFFFFF, tint #F4F0F8, line #DDD4E4, hero text #32273A on hero background #DDD3E8, puddle #8DBAD4, overlay rgb(221 211 232 / 0.85) | The lavender walls, dark ceiling beams and blue grooming table in their own photos, with the table blue on the buttons.
+- C2 Raspberry glitter table: primary #35122B, accent #F29ABB (text on it #35122B), heading #3D1431, text #46323F, muted #71586A, page #FFFFFF, tint #FBF1F5, line #ECD5E0, hero text #FFFFFF on hero background #3D1431, puddle #A3215F, overlay rgb(61 20 49 / 0.8) | The dark raspberry glitter tabletop two of their dogs pose on, with a pink button. The dressiest of the three.
+- C3 Aqua rug and peonies: primary #124448, accent #B32F58 (text on it #FFFFFF), heading #103B3E, text #2E4345, muted #50676A, page #FFFFFF, tint #EEF7F5, line #CBE0DC, hero text #103B3E on hero background #C8E7E0, puddle #F3CFD3, overlay rgb(200 231 224 / 0.85) | The fluffy aqua rug and deep pink flowers from their photo corner; fresh and bright.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (lowest pair: C1 5.62, C2 5.75, C3 5.52). Hero text never sits on the photo or on primary. It sits on --hero-ground, so check --color-on-hero against --hero-ground (C1 and C3 are dark text on a pale hero on purpose).
+- Palettes also set two extra variables, --hero-ground and --hero-puddle. Header options also set --h1-scale so the three fonts read at the same size.
 
 ## Hero
-- Headline:
-- Subhead:
-- Hero image:
+- Headline: A full-spectrum pet salon in McKinney
+- Subhead: Dog and cat grooming on Eldorado Parkway, Monday through Saturday. Walk-ins are accepted.
+- Hero image: web/hero-shih-tzu-on-table.jpg (from photos/07-brown-doodle-red-bow-on-table.jpg, Google, 1868px; cropped and resized to 1400px). Composition: photo beside the text (above it on phones) on a flat lavender ground. The photo has a curved foot and stands in a filled "puddle" with ripple rings, from the poodle-in-a-puddle logo. The puddle matches the blue grooming table in the photo.
 
 ## Page content
-- Service areas:
-- Testimonials on page (1 to 2):
+- Service areas: McKinney, Frisco, Fairview, Prosper (no Yelp service area, so nearby cities around the address; Allen is left off because it has its own Mutt Puddle location)
+- Testimonials on page (1 to 2): Google review 3, Vanessa S. (first grooming for Mochi, matches the First Haircut card and names McKinney); Google review 8, Tim F. Both Google, quoted in full.
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name:
-- License line:
-- Email:
-- Thumbtack:
-- Trust stat 2:
-- Trust stat 3:
+- Legal name: MISSING
+- License line: MISSING
+- Email: MISSING (the website lists one per location, but it is hidden from scrapers; none on Google or the McKinney Facebook page)
+- Thumbtack: none found
+- Trust stat 2: Since 2007 | the salon’s first year (Yelp "Established in: 2007". It is about the salon, not the current owners: Yelp says "New owners", so nothing on the page claims years for them)
+- Trust stat 3: MISSING (Yelp rating is 3.4, under the 4.5 minimum)
+- Yelp icon in the footer: left blank because the Yelp rating is 3.4. Facebook and Google icons are linked.
 
 Written by designer:
-- Page title:
-- Page description:
-- Services heading:
-- Service blurbs:
-- About heading:
-- About body:
-- Footer tagline:
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities):
+- Page title: Pet Salon in McKinney, TX | The Mutt Puddle
+- Page description: Dog and cat grooming at 3180 Eldorado Pkwy in McKinney, TX. Open Monday through Saturday, walk-ins accepted. Call (972) 540-2705.
+- Services heading: Nail filing | and first haircuts
+- Service blurbs: 1. Nail Filing: A file smooths the edges of your pet’s nails. 2. First Haircut: For a pet who has never been to a groomer before. (3 and 4 blank; the list has two entries. Heading and button sit to the left of the two cards on desktop.)
+- About heading: Grooming, baths and styling on Eldorado Parkway
+- About body: The Mutt Puddle is a full-spectrum pet salon at 3180 Eldorado Parkway in McKinney. It offers dog and cat grooming and bathing, pet styling and skin care for dogs, plus a self-bathing option if you’d rather do the washing yourself. The salon is women-owned. (Sources: Google owner description "full-spectrum pet salon"; Google address; Yelp Specialties; Google and Yelp women-owned attribute.)
+- Footer tagline: Dog and cat grooming on Eldorado Parkway in McKinney, TX.
+- FAQ 1: When are you open? | Monday 8:30 AM to 4 PM and Tuesday through Saturday 8:30 AM to 5 PM. The salon is closed on Sunday. (Google hours)
+- FAQ 2: Do you take walk-ins? | Yes, walk-ins are accepted. You can also call (972) 540-2705 before you come. (Google attribute)
+- FAQ 3: Do you groom cats? | Yes. The salon offers grooming and bathing for both dogs and cats. (Yelp Specialties)
+- FAQ 4: Is the salon wheelchair accessible? | Yes. The entrance and the parking are wheelchair accessible, and the parking lot is free. (Google attributes)
 
 Photo picks (path + short description; a photo can be reused):
-- Services:
-- About:
-- Gallery, up to 6:
-- Hero image description:
+- Services: 1. web/nails-poodle-mix-paws.jpg (photos/03) | Curly tan dog lying on a grooming table with both front paws stretched out 2. web/haircut-apricot-poodle-mix.jpg (photos/06) | Curly brown dog with a white chest and a rounded haircut, standing on a grooming table
+- About: web/about-cavalier-red-bow.jpg (photos/05, cropped to cut out most of the holiday garland) | Black, brown and white dog wearing a red bow, lying on a mat in the lavender-walled salon
+- Gallery, up to 6: web/g-dark-dog-pink-bib.jpg (yelp-photos/40), web/g-white-curly-dog.jpg (yelp-photos/04), web/g-golden-retriever.jpg (yelp-photos/12), web/g-yorkie-pink-bow.jpg (yelp-photos/11), web/g-cream-dog-face.jpg (yelp-photos/27), web/g-white-afghan.jpg (yelp-photos/17) | Six different dogs, each with its own alt text. The script "The Mutt Puddle" on the photos is the salon's own watermark.
+- Hero image description: Freshly groomed brown and white dog tilting its head on a blue grooming table at The Mutt Puddle
+- web/ total: 1.2 MB, 10 images, JPEG q80, metadata stripped. Four gallery photos are only 467 to 581px wide (Yelp originals) and look a little soft on large sharp screens.
+- Skipped on purpose: the Facebook set (almost all Christmas shots), fb-photos/04 and 08 and yelp-photos/22 (they carry an "AI-generated content" mark), yelp-photos/21 (dog in a tub under a chandelier, looks AI-made), and photos/08 (mint-green room that may be the Allen salon).
 
 ## Pitch notes (not on the page)
-- What their web presence is missing:
-- Hook to open with:
+- What their web presence is missing: They have a website, and it's fairly modern with online booking, so this is an upgrade pitch, not a "you have no site" pitch. The gaps: the home and Self Service pages still carry leftover text from another business ("One Day Coordination - We ensure everything runs smoothly on your big day"). The Facebook and Instagram icons go to facebook.com and instagram.com, not to their pages. FAQ and Privacy Policy in the footer aren't links. There's no service menu or prices, and one home page covers both cities, so a McKinney customer has to work out which location to call. Google has no Services list. Yelp shows 3.4 from 94 reviews against 4.4 from 266 on Google, so a McKinney page that leads with the Google rating helps.
+- Hook to open with: "Your website still says you'll make sure everything runs smoothly on someone's big day. That reads like it came from a wedding site. Here's a page that's only about the McKinney salon, with your own dogs on it."
+- Second hook: "You showed up in 2,082 Yelp searches, and people see a 3.4 there. Google has you at 4.4 from 266 reviews. This page puts that one first."
+- One owner, two locations: The Mutt Puddle Allen has its own pack (the-mutt-puddle-allen) and the same person may see both mockups. Pitch them together, or decide which one to open with, and keep the two looks clearly related or clearly different on purpose. The name to ask for is Miriah P. (she signs Yelp replies as "OWNER").
 - Questions to ask in person:
+  - Are you Miriah, and do you own both the McKinney and Allen salons? Would you want one site with two location pages, or a page for each?
+  - What's on your full service menu, with prices? Google only shows "nail filing" and "first haircut" as review tags, so those are the only two cards here.
+  - Is the self-serve wash still available at the McKinney salon, and do cats still get groomed there? Both come from your Yelp text.
+  - Do you want walk-ins? Google says you accept them, but your site pushes booking. The main button here says "Get Free Quote"; would "Book online" fit better?
+  - Yelp says established in 2007 with new owners since. What year did you take over, and is "Since 2007" something you want to say?
+  - Which photos were taken in McKinney? The lavender and pink room and the mint-green room show up on both locations' listings.
+  - Which towns do your customers come from? Frisco, Fairview and Prosper are just the nearest ones for now.
+  - Can we get the poodle-in-a-puddle logo as a full-size file? The only copy we found is 200px.
+  - Should the address show Suite 800? Facebook and Yelp include it, Google doesn't.
