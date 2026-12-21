@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | McKinney Gundogs</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Hepta+Slab:wght@600;700&family=Oswald:wght@500;600&family=Domine:wght@600;700&family=PT+Sans:wght@400;700&family=Piazzolla:wght@400;600;700&family=Titillium+Web:wght@400;600;700&display=swap");
+:root {
+  --color-primary: #304F3D;
+  --color-on-primary: #F7F4EA;
+  --color-accent: #F28A3C;
+  --color-on-accent: #26140A;
+  --color-heading: #20382B;
+  --color-text: #333D36;
+  --color-muted: #59645C;
+  --color-page: #FFFFFF;
+  --color-tint: #EFF2EA;
+  --color-line: #D3DACF;
+  --color-on-hero: #F7F4EA;
+  --hero-overlay: rgb(48 79 61 / 0.08);
+  --radius: 4px;
+  --font-heading: "Hepta Slab", Rockwell, Georgia, serif;
+  --font-body: "PT Sans", "Helvetica Neue", Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-page); color: var(--color-text); font: 400 1rem/1.5 var(--font-body); -webkit-font-smoothing: antialiased; font-synthesis-weight: none; }
+h1, h2, h3, p { margin: 0; }
+.wrap { width: min(100% - 40px, 1040px); margin-inline: auto; }
+header { padding-block: 48px; background: var(--color-primary); color: var(--color-on-primary); }
+header h1 { font: 700 clamp(2rem,8vw,3.25rem)/1.05 var(--font-heading); letter-spacing: -0.035em; }
+header p { max-width: 66ch; margin-top: 12px; }
+main { display: grid; gap: 48px; padding-block: 48px 72px; }
+section { display: grid; gap: 16px; }
+h2 { color: var(--color-heading); font: 600 1.625rem/1.15 var(--font-heading); letter-spacing: -0.035em; }
+.opt { display: grid; gap: 10px; padding: 20px 0; border-top: 1px solid var(--color-line); }
+.opt.default { border-top: 4px solid var(--color-accent); }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.meta b { color: var(--color-heading); font-weight: 700; }
+.tag { padding: 3px 9px; border-radius: 2px; background: var(--color-accent); color: var(--color-on-accent); font-size: 0.8125rem; font-weight: 700; }
+.why { max-width: 70ch; color: var(--color-muted); font-size: 0.9375rem; }
+.sample-h { color: var(--color-heading); line-height: 1.05; }
+.name-b { color: var(--color-heading); font-size: 1.5rem; font-weight: 700; line-height: 1.2; }
+.sample-b { max-width: 64ch; font-size: 1.0625rem; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(80px, 1fr)); gap: 10px; }
+.sw { display: grid; gap: 3px; color: var(--color-muted); font-size: 0.8125rem; }
+.sw i { display: block; height: 52px; border: 1px solid rgb(0 0 0 / 0.1); border-radius: var(--radius); }
+.sw code { color: var(--color-heading); font: 400 0.8125rem/1.2 var(--font-body); }
+.strip { padding: 18px; border-radius: var(--radius); }
+.btn { display: inline-flex; align-items: center; min-height: 50px; padding: 12px 22px; border-radius: var(--radius); font-weight: 700; font-size: 0.9375rem; }
+.demo { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(260px, 300px)); align-items: start; padding: 24px; border-radius: var(--radius); background: var(--color-tint); }
+.demo .btn { justify-self: start; background: var(--color-accent); color: var(--color-on-accent); }
+.card img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border-radius: var(--radius); }
+.card h3 { margin: 15px 0 6px; color: var(--color-heading); font: 600 1.375rem/1.2 var(--font-heading); letter-spacing: -0.035em; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>McKinney Gundogs</h1>
+  <p>Brand card for the home page mockup. The defaults are H1 + B1 + C1. Radius is 4px, close to square, like a canvas bumper or a leather strap. There is no usable logo file yet, so the name is set as a wordmark in the header font. The signature is the hero: one long headline across a solid field of logo green, and the leaping Lab running off the right edge of the screen below it.</p>
+</div></header>
+<main class="wrap">
+  <section>
+    <h2>Header fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>H1 Hepta Slab 700 / 600</b><span class="tag">Default</span></div>
+      <p class="sample-h" style="font-family:'Hepta Slab', Rockwell, Georgia, serif;font-weight:700;letter-spacing:-0.035em;text-transform:none;font-size:clamp(2rem,8vw,3.5rem)">McKinney Gundogs</p>
+      <p class="why">A sturdy antique slab, drawn from old wood type. It sits closest to the engraved lettering on the McKinney Gundogs cap.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H2 Oswald 600 / 500</b></div>
+      <p class="sample-h" style="font-family:'Oswald', 'Arial Narrow', Arial, sans-serif;font-weight:600;letter-spacing:0em;text-transform:uppercase;font-size:clamp(2.5rem,10vw,4.375rem)">McKinney Gundogs</p>
+      <p class="why">Tall and narrow like a field trial poster. The loudest and most modern of the three.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H3 Domine 700 / 600</b></div>
+      <p class="sample-h" style="font-family:'Domine', Georgia, serif;font-weight:700;letter-spacing:-0.02em;text-transform:none;font-size:clamp(2.125rem,8.6vw,3.75rem)">McKinney Gundogs</p>
+      <p class="why">A calm bookish serif, like the pages of a sporting magazine. The most traditional choice.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Body fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>B1 PT Sans 400 / 700</b><span class="tag">Default</span></div>
+      <p class="name-b" style="font-family:'PT Sans', 'Helvetica Neue', Arial, sans-serif">McKinney Gundogs</p>
+      <p class="sample-b" style="font-family:'PT Sans', 'Helvetica Neue', Arial, sans-serif">Cole trains bird dogs for the field and family dogs for the house, then shows you how to keep it up at home. Call (662) 607-1795.</p>
+      <p class="why">Plain and open, a little humanist, so it stays out of the way of a heavy slab and reads easily on a phone.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B2 Piazzolla 400 / 600 / 700</b></div>
+      <p class="name-b" style="font-family:'Piazzolla', Georgia, serif">McKinney Gundogs</p>
+      <p class="sample-b" style="font-family:'Piazzolla', Georgia, serif">Cole trains bird dogs for the field and family dogs for the house, then shows you how to keep it up at home. Call (662) 607-1795.</p>
+      <p class="why">A sharp, compact serif that makes the page read like a field guide.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B3 Titillium Web 400 / 600 / 700</b></div>
+      <p class="name-b" style="font-family:'Titillium Web', 'Helvetica Neue', Arial, sans-serif">McKinney Gundogs</p>
+      <p class="sample-b" style="font-family:'Titillium Web', 'Helvetica Neue', Arial, sans-serif">Cole trains bird dogs for the field and family dogs for the house, then shows you how to keep it up at home. Call (662) 607-1795.</p>
+      <p class="why">Squared and technical, like the lettering on training gear. Best with Oswald.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Color palettes</h2>
+    <div class="opt default">
+      <div class="meta"><b>C1 Logo green and collar orange</b><span class="tag">Default</span></div>
+      <div class="swatches"><div class="sw"><i style="background:#304F3D"></i><code>#304F3D</code>primary</div><div class="sw"><i style="background:#F7F4EA"></i><code>#F7F4EA</code>on-primary</div><div class="sw"><i style="background:#F28A3C"></i><code>#F28A3C</code>accent</div><div class="sw"><i style="background:#26140A"></i><code>#26140A</code>on-accent</div><div class="sw"><i style="background:#20382B"></i><code>#20382B</code>heading</div><div class="sw"><i style="background:#333D36"></i><code>#333D36</code>text</div><div class="sw"><i style="background:#59645C"></i><code>#59645C</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#EFF2EA"></i><code>#EFF2EA</code>tint</div><div class="sw"><i style="background:#D3DACF"></i><code>#D3DACF</code>line</div><div class="sw"><i style="background:#F7F4EA"></i><code>#F7F4EA</code>on-hero</div></div>
+      <div class="strip" style="background:#304F3D"><span class="btn" style="background:#F28A3C;color:#26140A">Get Free Quote</span></div>
+      <p class="why">The exact green behind the logo, with a button in the blaze orange of the spaniel’s collar. Hero photo tint: rgb(48 79 61 / 0.08).</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C2 Dry grass and leather</b></div>
+      <div class="swatches"><div class="sw"><i style="background:#E5D3A1"></i><code>#E5D3A1</code>primary</div><div class="sw"><i style="background:#2E2413"></i><code>#2E2413</code>on-primary</div><div class="sw"><i style="background:#7C2B1D"></i><code>#7C2B1D</code>accent</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-accent</div><div class="sw"><i style="background:#35290F"></i><code>#35290F</code>heading</div><div class="sw"><i style="background:#443A28"></i><code>#443A28</code>text</div><div class="sw"><i style="background:#675B45"></i><code>#675B45</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#F8F3E3"></i><code>#F8F3E3</code>tint</div><div class="sw"><i style="background:#DFD5BA"></i><code>#DFD5BA</code>line</div><div class="sw"><i style="background:#2E2413"></i><code>#2E2413</code>on-hero</div></div>
+      <div class="strip" style="background:#E5D3A1"><span class="btn" style="background:#7C2B1D;color:#FFFFFF">Get Free Quote</span></div>
+      <p class="why">A light version: the straw color of the training field, with a button in the oxblood leather of the Lab’s collar. Hero photo tint: rgb(94 66 20 / 0.06).</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C3 Pond at dusk</b></div>
+      <div class="swatches"><div class="sw"><i style="background:#17394A"></i><code>#17394A</code>primary</div><div class="sw"><i style="background:#F2F6F7"></i><code>#F2F6F7</code>on-primary</div><div class="sw"><i style="background:#EBBE4A"></i><code>#EBBE4A</code>accent</div><div class="sw"><i style="background:#22190A"></i><code>#22190A</code>on-accent</div><div class="sw"><i style="background:#122E3C"></i><code>#122E3C</code>heading</div><div class="sw"><i style="background:#2D3C44"></i><code>#2D3C44</code>text</div><div class="sw"><i style="background:#54656E"></i><code>#54656E</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#EAF1F4"></i><code>#EAF1F4</code>tint</div><div class="sw"><i style="background:#CDDAE0"></i><code>#CDDAE0</code>line</div><div class="sw"><i style="background:#F2F6F7"></i><code>#F2F6F7</code>on-hero</div></div>
+      <div class="strip" style="background:#17394A"><span class="btn" style="background:#EBBE4A;color:#22190A">Get Free Quote</span></div>
+      <p class="why">Deep pond blue with the yellow of the fall trees behind the pointer. The coolest, quietest direction. Hero photo tint: rgb(23 57 74 / 0.12).</p>
+    </div>
+  </section>
+  <section>
+    <h2>Button and card at 4px radius</h2>
+    <div class="demo">
+      <article class="card"><img src="web/service-lab-with-bumper.jpg" alt="A wet black Lab sitting by a pond with a canvas training bumper in its mouth"><h3>Gun dog training</h3><p>Field work for retrievers and pointing breeds, including refreshers for a dog that’s gotten rusty.</p></article>
+      <span class="btn">Get Free Quote</span>
+    </div>
+  </section>
+</main>
+</body>
+</html>

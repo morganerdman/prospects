@@ -1,6 +1,6 @@
 # Prospect: McKinney Gundogs
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/mckinney-gundogs/
 
@@ -135,57 +135,76 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Hepta Slab 700 (headline, wordmark) / 600 (other headings), tracking -0.035em
+- Body font in use: PT Sans 400, 700
+- Colors in use: primary #304F3D, accent #F28A3C (heading #20382B, text #333D36, tint #EFF2EA). Source: palette C1
+- Corner radius: 4px
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is the green 1080px mark with the standing dog, reference only)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Hepta Slab 700/600 | A sturdy antique slab, drawn from old wood type. It sits closest to the engraved lettering on the McKinney Gundogs cap.   H2: Oswald 600/500 | Tall and narrow like a field trial poster. The loudest and most modern of the three.   H3: Domine 700/600 | A calm bookish serif, like the pages of a sporting magazine. The most traditional choice.
+- B1: PT Sans 400/700 | Plain and open, a little humanist, so it stays out of the way of a heavy slab and reads easily on a phone.   B2: Piazzolla 400/600/700 | A sharp, compact serif that makes the page read like a field guide.   B3: Titillium Web 400/600/700 | Squared and technical, like the lettering on training gear. Best with Oswald.
+- C1 Logo green and collar orange: primary #304F3D (text on it #F7F4EA), accent #F28A3C (text on it #26140A), heading #20382B, text #333D36, muted #59645C, page #FFFFFF, tint #EFF2EA, line #D3DACF, photo tint rgb(48 79 61 / 0.08) | The exact green behind the logo, with a button in the blaze orange of the spaniel’s collar.
+- C2 Dry grass and leather: primary #E5D3A1 (text on it #2E2413), accent #7C2B1D (text on it #FFFFFF), heading #35290F, text #443A28, muted #675B45, page #FFFFFF, tint #F8F3E3, line #DFD5BA, photo tint rgb(94 66 20 / 0.06) | A light version: the straw color of the training field, with a button in the oxblood leather of the Lab’s collar.
+- C3 Pond at dusk: primary #17394A (text on it #F2F6F7), accent #EBBE4A (text on it #22190A), heading #122E3C, text #2D3C44, muted #54656E, page #FFFFFF, tint #EAF1F4, line #CDDAE0, photo tint rgb(23 57 74 / 0.12) | Deep pond blue with the yellow of the fall trees behind the pointer. The coolest, quietest direction.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Gun dog training in McKinney, TX
+- Subhead: Cole trains bird dogs for the field and family dogs for the house, then shows you how to keep it up at home. (Google reviews 1, 3, 5, 9)
+- Hero image: web/hero-lab-leaping-water.jpg (from fb-photos/08-black-lab-swimming-through-water.jpg, Facebook, 2000px). Phones load a tighter crop, web/hero-lab-leaping-water-phone.jpg. Composition: the logo green fills the block, the headline runs across the top on one line, and the leaping Lab sits below it in a photo that runs off the right edge of the screen. No text sits on the photo. On phones the photo comes first, then the copy.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: McKinney, Allen, Frisco, Prosper (no service area is listed anywhere, so these are nearby cities; confirm with Cole)
+- Testimonials on page (1 to 2): "Sally, my English Pointer, had gotten rusty, and McKinney Gundogs got her back on point. Her refresher training made a real difference. She's pointing again with confidence and looks like the bird dog she's meant to be. You can tell he knows pointing breeds and really cares about the dogs he works with." - Eric Z. (Google); "I sent my 6 month old puppy to Cole for 3.5 weeks for the obedience board and training. The results were far more than I was expecting or knew was possible for a dog that age. When my dog went to Cole he had zero obedience training and behavioral issues like jumping on people and barking. Now he is entirely obedient and acts correctly in the home." - Mason (Google; the profile shows only the first name)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: McKinney Gundogs (display name repeated; "LLC" comes only from the website footer and a directory)
+- License line: MISSING ("fully insured" is only on the website, so it stays off the page)
+- Email: MISSING
+- Thumbtack: none found
+- Trust stat 2: MISSING (no Yelp listing)
+- Trust stat 3: MISSING
+- Address on page: 116 S Tennessee St, McKinney, TX 75069 (Google; Facebook shows a different one, see questions)
+- Hours on page: none (Google lists none; Facebook's "Always open" is a default)
+- Social links: Facebook and Google
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Gun Dog Training in McKinney, TX | McKinney Gundogs
+- Page description: Gun dog and obedience training with Cole at McKinney Gundogs in McKinney, TX. Rated 5.0 from 11 Google reviews. Call (662) 607-1795.
+- Services heading: For the field | and for the house
+- Services on page: 1. Gun dog training 2. Obedience training (the pack list has two; "Obedience" is tidied to "Obedience training"). Layout: heading and button in the first column, two tall photo cards beside it.
+- Service blurbs: 1. Field work for retrievers and pointing breeds, including refreshers for a dog that’s gotten rusty. (Google reviews 3 and 8, photos) 2. Listening and house manners for puppies and grown dogs. Yours doesn’t have to be a hunting breed. (Google reviews 1 and 5)
+- About heading: Cole trains the dog, then he teaches you
+- About body: Cole is the trainer at McKinney Gundogs. Customers call him patient and kind, and say he takes the time to understand each dog’s personality. He has worked with Labs, an English Pointer and a field bred golden, and with dogs who only needed obedience. Owners go home with things to practice, so the training sticks. (Google reviews 1, 3, 4, 6, 9, 10)
+- Footer tagline: Gun dog and obedience training in McKinney, TX.
+- FAQ 1: Does my dog have to be a hunting breed? | No. Cole also does obedience training. One customer’s dog isn’t a gun dog breed at all and came just for that. (Google review 1)
+- FAQ 2: Can a dog that’s already trained come back for a refresher? | Yes. Sally, an English Pointer who had gotten rusty, came in for refresher training and is pointing with confidence again. (Google review 3)
+- FAQ 3: Can my dog stay with you while it trains? | Yes. Several customers have had their dogs board and train with Cole. Call to ask about dates. (Google reviews 5, 7, 8, 9)
+- FAQ 4: Will I learn how to keep the training going? | Yes. Cole gives feedback and take-home tasks, so you know what to practice with your dog. (Google reviews 1 and 9)
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/service-lab-with-bumper.jpg (fb-photos/20) | A wet black Lab sitting by a pond with a canvas training bumper in its mouth 2. web/service-red-lab-sidewalk.jpg (photos/02, cropped below the shop sign) | A red dog sitting on a sidewalk beside pumpkins with its leash on the ground, wearing pink rubber clogs
+- About: web/about-trainer-with-puppy.jpg (photos/01) | A smiling man in a McKinney Gundogs cap kneeling on a blanket with a black Lab puppy
+- Gallery, up to 6: web/gallery-trainer-three-labs.jpg (fb-photos/19), web/gallery-shorthaired-pointer.jpg (fb-photos/04), web/gallery-trainer-whistle-lab.jpg (fb-photos/17), web/gallery-red-retriever-running.jpg (fb-photos/14), web/gallery-red-dog-reeds.jpg (photos/05), web/gallery-spaniel-portrait.jpg (fb-photos/01) | Dogs and trainer at work with McKinney Gundogs (each photo has its own alt text on the page)
+- Hero image description: A black Lab leaping across a pond at full stretch, throwing up spray behind it
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: Not a website. The current site is modern, quick and mobile friendly, so don't pitch this as a rescue. The gaps are around it: Google and Facebook show two different addresses, Google has no hours and no Services list, none of the 11 Google reviews has a reply, there's no Yelp listing, and the site links to Instagram but not to Facebook (17 followers) or the YouTube channel. The photography is the strongest thing they own, and this page gives it the whole first screen.
+- Hook to open with: "Every one of your 11 Google reviews is five stars, and Google and Facebook send people to two different addresses. Which one is right?"
+- Questions to ask in person:
+  - Google says 116 S Tennessee St and Facebook says 208 E Virginia St. Which is correct? The mockup uses Google's. Do clients come to that address at all, or do you meet them in the field?
+  - Is The Canine Cookie Company yours too, as one reviewer says? Both addresses are tied to it. Should the two sites link to each other?
+  - Your site says "By appointment." Do you want that on Google, or real hours?
+  - Which cities do you serve? McKinney, Allen, Frisco and Prosper are our guess from the map.
+  - Your site says "fully insured" and "over a decade" of training. Can we use both on the page? They aren't on Google or Facebook, so we left them off.
+  - Which programs should lead? Your site lists puppy, foundation obedience, family gundog and finished gundog, but Google has no Services list. We used only the two things reviewers mention most and left prices off.
+  - Is boarding on its own something you offer, or only with training?
+  - Is McKinney Gundogs LLC the right legal name for the footer?
+  - Two reviewers write "McKinney Gun Dogs." Do people struggle to find you under the one-word spelling?
+  - (662) is a Mississippi area code. Do local callers ever hesitate, and would you like a local number?
+  - Can we get the logo with the standing dog as a vector or large PNG? The page uses a plain wordmark until then.
+  - Who took the field photos, and are you free to use them on a website? Is the Lab in tall grass (your Facebook cover) one of your dogs? We left that one off.
