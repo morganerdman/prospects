@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | PetSuites McKinney</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Parkinsans:wght@600;700&family=Comfortaa:wght@700&family=Red+Hat+Display:wght@800;900&family=Schibsted+Grotesk:wght@400;500;600&family=Wix+Madefor+Text:wght@400;500;600&family=IBM+Plex+Serif:wght@400;500;600&display=swap");
+:root { --color-primary:#3D2418;--color-on-primary:#FFFFFF;--color-accent:#8FCBF2;--color-on-accent:#13242F;--color-heading:#2E1A12;--color-text:#43352E;--color-muted:#6C5B52;--color-page:#FFFFFF;--color-tint:#EAF4FB;--color-line:#CFE0EA;--color-on-hero:#FFFFFF;--hero-overlay:rgb(45 26 17 / 0.68); --radius:20px; --font-heading:"Parkinsans", "Trebuchet MS", Arial, sans-serif; --font-body:"Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-tint); color: var(--color-text); font: 400 1rem/1.5 var(--font-body); font-synthesis: none; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { color: var(--color-heading); font-family: var(--font-heading); font-weight: 600; letter-spacing: -0.025em; line-height: 1.15; }
+h1 { font-size: 2rem; font-weight: 700; }
+h2 { font-size: 1.5rem; }
+.wrap { width: min(100% - 32px, 1040px); margin: 0 auto; padding: 40px 0 64px; display: grid; gap: 40px; }
+header, section { display: grid; gap: 14px; }
+header p, .why, .meta { color: var(--color-muted); max-width: 68ch; }
+.opt { display: grid; gap: 10px; padding: 22px; border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-page); }
+.opt.default { border: 2px solid var(--color-primary); }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 0.9375rem; }
+.meta b { color: var(--color-heading); }
+.tag { padding: 2px 10px; border-radius: 99px; background: var(--color-accent); color: var(--color-on-accent); font-size: 0.8125rem; font-weight: 600; }
+.why { font-size: 0.9375rem; }
+.sample-h { color: var(--color-heading); font-size: clamp(1.75rem, 7.5vw, 3.25rem); line-height: 1.1; overflow-wrap: anywhere; }
+.sample-bn { color: var(--color-heading); font-size: 1.375rem; font-weight: 600; line-height: 1.2; }
+.sample-b { font-size: 1.0625rem; max-width: 60ch; }
+.swatches { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+@media (min-width: 700px) { .swatches { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.sw { display: grid; gap: 3px; font-size: 0.8125rem; color: var(--color-muted); }
+.sw i { height: 52px; border-radius: 10px; border: 1px solid rgb(0 0 0 / 0.1); }
+.sw code { font: 500 0.8125rem/1.2 var(--font-body); color: var(--color-heading); }
+.mini { display: inline-block; padding: 14px; border-radius: var(--radius); }
+.mini span { display: block; padding: 12px 20px; border-radius: var(--radius); font-weight: 600; font-size: 0.9375rem; }
+.demo { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.btn { display: inline-flex; align-items: center; gap: 30px; min-height: 50px; padding: 5px 5px 5px 20px; border-radius: var(--radius); background: var(--color-accent); color: var(--color-on-accent); font: 600 0.9375rem/1.2 var(--font-body); text-decoration: none; }
+.btn::after { content: ""; width: 39px; height: 39px; border-radius: calc(var(--radius) / 2); background: #FFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b1b1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 18px no-repeat; }
+.card { width: min(100%, 340px); padding: 7px 7px 20px; border-radius: calc(var(--radius) * 1.5); background: var(--color-page); }
+.card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 3%; border-radius: var(--radius); }
+.card div { display: grid; gap: 7px; padding: 15px 12px 0; }
+.card h3 { font-size: 1.5rem; }
+.card p { color: var(--color-muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>PetSuites McKinney</h1><p>Brand card for the home page mockup. Defaults are H1, B1 and C1. Radius 20px. There is no logo file, so the business name is set as a plain wordmark. The colors come from the dogs and bandanas in this location’s own photos, and stay away from the chain’s purple and lime.</p></header>
+<section><h2>Header fonts</h2>
+<div class="opt default"><div class="meta"><b>H1 Parkinsans</b><span class="tag">Default</span></div>
+<p class="sample-h" style="font-family:&quot;Parkinsans&quot;, &quot;Trebuchet MS&quot;, Arial, sans-serif;font-weight:700;letter-spacing:-0.025em">PetSuites McKinney</p><p class="why">Sturdy letters with small flicks and odd angles, like a dog tilting its head. Friendly without turning into a cartoon.</p></div>
+<div class="opt"><div class="meta"><b>H2 Comfortaa</b></div>
+<p class="sample-h" style="font-family:&quot;Comfortaa&quot;, &quot;Arial Rounded MT Bold&quot;, Arial, sans-serif;font-weight:700;letter-spacing:-0.045em">PetSuites McKinney</p><p class="why">Round, soft and airy: the gentlest direction, closest to a spa.</p></div>
+<div class="opt"><div class="meta"><b>H3 Red Hat Display</b></div>
+<p class="sample-h" style="font-family:&quot;Red Hat Display&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif;font-weight:900;letter-spacing:-0.03em">PetSuites McKinney</p><p class="why">Heavy, clean and confident, more like a hotel sign than a groomer&#x27;s. The most grown-up of the three.</p></div>
+</section>
+<section><h2>Body fonts</h2>
+<div class="opt default"><div class="meta"><b>B1 Schibsted Grotesk</b><span class="tag">Default</span></div>
+<p class="sample-bn" style="font-family:&quot;Schibsted Grotesk&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif">PetSuites McKinney</p><p class="sample-b" style="font-family:&quot;Schibsted Grotesk&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif">A bath, a full haircut or just a trim to even things up. Tell us how you like your dog’s coat to look before we start.</p><p class="why">A news-reading sans with a little warmth, built for small screens. Plain enough to let Parkinsans do the talking.</p></div>
+<div class="opt"><div class="meta"><b>B2 Wix Madefor Text</b></div>
+<p class="sample-bn" style="font-family:&quot;Wix Madefor Text&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif">PetSuites McKinney</p><p class="sample-b" style="font-family:&quot;Wix Madefor Text&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif">A bath, a full haircut or just a trim to even things up. Tell us how you like your dog’s coat to look before we start.</p><p class="why">Open, slightly wide letters that feel light and relaxed. Sits well next to Comfortaa.</p></div>
+<div class="opt"><div class="meta"><b>B3 IBM Plex Serif</b></div>
+<p class="sample-bn" style="font-family:&quot;IBM Plex Serif&quot;, Georgia, serif">PetSuites McKinney</p><p class="sample-b" style="font-family:&quot;IBM Plex Serif&quot;, Georgia, serif">A bath, a full haircut or just a trim to even things up. Tell us how you like your dog’s coat to look before we start.</p><p class="why">A crisp serif that reads like a hotel welcome letter. A strong contrast with Red Hat Display.</p></div>
+</section>
+<section><h2>Color palettes</h2>
+<div class="opt default"><div class="meta"><b>C1 Shiba and sky</b><span class="tag">Default</span></div>
+<div class="swatches"><div class="sw"><i style="background:#3D2418"></i><code>#3D2418</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#8FCBF2"></i><code>#8FCBF2</code>accent</div><div class="sw"><i style="background:#13242F"></i><code>#13242F</code>on-accent</div><div class="sw"><i style="background:#2E1A12"></i><code>#2E1A12</code>heading</div><div class="sw"><i style="background:#43352E"></i><code>#43352E</code>text</div><div class="sw"><i style="background:#6C5B52"></i><code>#6C5B52</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#EAF4FB"></i><code>#EAF4FB</code>tint</div><div class="sw"><i style="background:#CFE0EA"></i><code>#CFE0EA</code>line</div></div>
+<p><span class="mini" style="background:#3D2418"><span style="background:#8FCBF2;color:#13242F">Get Free Quote</span></span></p>
+<p class="why">Dark coat brown from the Shiba in the hero photo, with a clear sky blue button that stands out against all that fur. Hero fade on phones: rgb(45 26 17 / 0.68).</p></div>
+<div class="opt"><div class="meta"><b>C2 Two bandanas</b></div>
+<div class="swatches"><div class="sw"><i style="background:#1F3F93"></i><code>#1F3F93</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#F58B3D"></i><code>#F58B3D</code>accent</div><div class="sw"><i style="background:#261205"></i><code>#261205</code>on-accent</div><div class="sw"><i style="background:#16295E"></i><code>#16295E</code>heading</div><div class="sw"><i style="background:#2F3850"></i><code>#2F3850</code>text</div><div class="sw"><i style="background:#565F7A"></i><code>#565F7A</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#FFF1E6"></i><code>#FFF1E6</code>tint</div><div class="sw"><i style="background:#F0DCCB"></i><code>#F0DCCB</code>line</div></div>
+<p><span class="mini" style="background:#1F3F93"><span style="background:#F58B3D;color:#261205">Get Free Quote</span></span></p>
+<p class="why">Cobalt from the paw-print bandanas and orange from the corgi&#x27;s. The brightest, most playful option. Hero fade on phones: rgb(18 36 88 / 0.66).</p></div>
+<div class="opt"><div class="meta"><b>C3 Berry and apricot</b></div>
+<div class="swatches"><div class="sw"><i style="background:#7A2140"></i><code>#7A2140</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#F7B27C"></i><code>#F7B27C</code>accent</div><div class="sw"><i style="background:#2E1208"></i><code>#2E1208</code>on-accent</div><div class="sw"><i style="background:#4F142A"></i><code>#4F142A</code>heading</div><div class="sw"><i style="background:#3F2E34"></i><code>#3F2E34</code>text</div><div class="sw"><i style="background:#6E565E"></i><code>#6E565E</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#FBEFF1"></i><code>#FBEFF1</code>tint</div><div class="sw"><i style="background:#EFD5DB"></i><code>#EFD5DB</code>line</div></div>
+<p><span class="mini" style="background:#7A2140"><span style="background:#F7B27C;color:#2E1208">Get Free Quote</span></span></p>
+<p class="why">Deep berry from the pink bones on the doodle&#x27;s bandana, with a button the color of its apricot curls. Hero fade on phones: rgb(70 16 36 / 0.66).</p></div>
+</section>
+<section><h2>Button and card</h2><div class="demo"><a class="btn" href="index.html">Get Free Quote</a>
+<article class="card"><img src="web/goldendoodle-on-grooming-table.jpg" alt="A curly apricot doodle in a paw-print bandana sitting on a round grooming table"><div><h3>Grooming</h3><p>A bath, a full haircut or just a trim to even things up. Tell us how you like your dog’s coat to look before we start.</p></div></article></div></section>
+</div>
+</body>
+</html>

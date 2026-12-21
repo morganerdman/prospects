@@ -1,6 +1,6 @@
 # Prospect: PetSuites McKinney
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/petsuites-mckinney/
 
@@ -139,61 +139,75 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand:
-- Header font in use:
-- Body font in use:
-- Colors in use:
-- Corner radius:
-- Logo:
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Parkinsans 700 (headline, wordmark) / 600 (headings)
+- Body font in use: Schibsted Grotesk 400, 500, 600
+- Colors in use: primary #3D2418, accent #8FCBF2 (heading #2E1A12, text #43352E, tint #EAF4FB). Source: palette C1
+- Corner radius: 20px
+- Logo: none, use a plain wordmark (manual/ is empty; the chain's logo and its purple and lime are not used or imitated)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1:
-- H2:
-- H3:
-- B1:
-- B2:
-- B3:
-- C1:
-- C2:
-- C3:
+- H1: Parkinsans 700/600 | Sturdy letters with small flicks and odd angles, like a dog tilting its head. Friendly without turning into a cartoon.
+- H2: Comfortaa 700 | Round, soft and airy: the gentlest direction, closest to a spa.
+- H3: Red Hat Display 900/800 | Heavy, clean and confident, more like a hotel sign than a groomer's. The most grown-up of the three.
+- B1: Schibsted Grotesk 400/500/600 | A news-reading sans with a little warmth, built for small screens. Plain enough to let Parkinsans do the talking.
+- B2: Wix Madefor Text 400/500/600 | Open, slightly wide letters that feel light and relaxed. Sits well next to Comfortaa.
+- B3: IBM Plex Serif 400/500/600 | A crisp serif that reads like a hotel welcome letter. A strong contrast with Red Hat Display.
+- C1 Shiba and sky: primary #3D2418, accent #8FCBF2 (text on it #13242F), heading #2E1A12, text #43352E, muted #6C5B52, page #FFFFFF, tint #EAF4FB, line #CFE0EA, on-hero #FFFFFF, overlay rgb(45 26 17 / 0.68) | Dark coat brown from the Shiba in the hero photo, with a clear sky blue button that stands out against all that fur.
+- C2 Two bandanas: primary #1F3F93, accent #F58B3D (text on it #261205), heading #16295E, text #2F3850, muted #565F7A, page #FFFFFF, tint #FFF1E6, line #F0DCCB, on-hero #FFFFFF, overlay rgb(18 36 88 / 0.66) | Cobalt from the paw-print bandanas and orange from the corgi's. The brightest, most playful option.
+- C3 Berry and apricot: primary #7A2140, accent #F7B27C (text on it #2E1208), heading #4F142A, text #3F2E34, muted #6E565E, page #FFFFFF, tint #FBEFF1, line #EFD5DB, on-hero #FFFFFF, overlay rgb(70 16 36 / 0.66) | Deep berry from the pink bones on the doodle's bandana, with a button the color of its apricot curls.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (min ratios: C1 5.78, C2 5.73, C3 5.93; hero overlay over pure white: 5.78 / 5.04 / 5.34). Hero copy sits on solid primary.
+- Header options also set --h1-scale (optical size per font).
 
 ## Hero
-- Headline:
-- Subhead:
-- Hero image:
+- Headline: Dog grooming, boarding and daycare in McKinney
+- Subhead: Book a groom on its own, or have your dog stay and play with us. You’ll find us on Eldorado Parkway, open seven days a week.
+- Hero image: web/hero-shiba-giving-paw.jpg (from photos/03-shiba-inu-bandana-on-table.jpg, 2000px, resized to 1500). Composition: photo fills the right half edge to edge on desktop, with the arm reaching in from the copy side towards the dog. On phones the photo fills the top and fades into the brown panel under the headline.
 
 ## Page content
-- Service areas:
-- Testimonials on page (1 to 2):
+- Service areas: McKinney, Allen, Frisco, Fairview (Yelp lists no service area, so nearby cities around the 75070 address)
+- Testimonials on page (1 to 2): "My sweet boy loved his bath and came home so happy! He looked adorable, and the staff took really good care of him." - Lindsey F. (Google); "I feel very comfortable boarding my dogs at PetSuites McKinney. I love that I can check in on them through the webcam to see what they are up to. The team always shares pictures of their play sessions, and my dogs are smiling in every one. Thank you for taking such good care of them!" - Jude B. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name:
-- License line:
-- Email:
-- Thumbtack:
-- Trust stat 2:
-- Trust stat 3:
+- Legal name: MISSING
+- License line: MISSING
+- Email: mckinney@petsuitesofamerica.com (confirmed Facebook page; Google has none)
+- Thumbtack: MISSING
+- Trust stat 2: MISSING (Yelp rating is 3.7, below 4.5)
+- Trust stat 3: MISSING (no "Established in" on Yelp)
+- Yelp icon: left off the page because the Yelp rating is 3.7
 
 Written by designer:
-- Page title:
-- Page description:
-- Services heading:
-- Service blurbs:
-- About heading:
-- About body:
-- Footer tagline:
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities):
+- Page title: Dog Grooming, Boarding & Daycare in McKinney, TX | PetSuites McKinney
+- Page description: Dog grooming, boarding, daycare, training and puppy preschool at 3851 Eldorado Pkwy in McKinney, TX. Call (945) 224-0156.
+- Services heading: Baths, haircuts | and tidy-up trims
+- Service blurbs: 1. Grooming: A bath, a full haircut or just a trim to even things up. Tell us how you like your dog’s coat to look before we start. (Google reviews: Sofi F., Lindsey F., fangirls exe, Rebecca G.) One service only, so it is a single wide card with the photo beside the text.
+- About heading: A pet resort on Eldorado Parkway
+- About body: PetSuites McKinney offers dog boarding, dog daycare, grooming, training and puppy preschool. Dogs can join supervised Group Play or have one-on-one Individual Play, with time to relax in between. While your dog is here, you can look in by webcam, and we’ll send photos and a Pawgress Report. (Google owner description)
+- Footer tagline: Dog grooming, boarding, daycare, training and puppy preschool in McKinney, TX.
+- FAQ 1: When are you open? | Monday to Friday 6:30 AM to 7 PM, Saturday 7 AM to 5 PM, and Sunday 12 to 5 PM. (Google hours)
+- FAQ 2: Can I check on my dog during a stay? | Yes. There are webcams you can watch, and we send photos and Pawgress Reports while your dog is with us. (Google owner description)
+- FAQ 3: What if my dog doesn’t like group play? | Ask about Individual Play. It’s one-on-one, and we offer it alongside supervised Group Play. (Google owner description)
+- FAQ 4: Is there parking? | Yes. There’s a free parking lot on site, and the building is wheelchair accessible. (Google attributes)
 
 Photo picks (path + short description; a photo can be reused):
-- Services:
-- About:
-- Gallery, up to 6:
-- Hero image description:
+- Services: 1. web/goldendoodle-on-grooming-table.jpg (photos/02) | A curly apricot doodle in a paw-print bandana sitting on a round grooming table
+- About: web/dogs-on-play-structure.jpg (fb-photos/04) | A German shepherd sitting on indoor turf with four more dogs on the yellow play platforms behind
+- Gallery, up to 6: web/cockapoo-blue-bandana.jpg (photos/01), web/black-dog-truck-bandana.jpg (photos/07), web/white-dog-round-trim.jpg (fb-photos/01), web/gray-doodle-green-bandana.jpg (photos/04), web/corgi-orange-bandana.jpg (photos/08), web/black-white-doodle-paw-bandana.jpg (photos/05, only 600px wide) | Freshly groomed dogs in bandanas on the grooming table
+- Hero image description: A Shiba Inu in a flowered bandana sits on the grooming table with its paw resting in a person’s hand
 
 ## Pitch notes (not on the page)
-- What their web presence is missing:
-- Hook to open with:
+- **Who to pitch:** This is one location of the national PetSuites chain (the brand site says over 80 locations), and the website is a corporate template. The local manager may not control the website or have a budget for one. Find that out before spending much time here.
+- What their web presence is missing: They already have a site, but it could be any PetSuites. The copy is brand-wide, the home page leads with daycare and boarding promos, grooming sits behind "Learn More" links, and booking goes to a corporate portal. None of the local groomers' work is up front, even though this location's own Google photos are full of freshly groomed dogs. Google has no Services list, and Yelp has none either.
+- Hook to open with: "You came up in 431 Yelp searches, and your Google reviews mention your groomers by name. But your website reads the same as every other PetSuites. Here's what a page about just this McKinney team could look like."
 - Questions to ask in person:
+  - Who decides on the website and marketing: you, or corporate? Are you allowed to run your own local page?
+  - Which phone number should people call? Google has (945) 224-0156 (used on the page), your website 0157, Facebook 0154 and Yelp 0158. They look like tracking numbers.
+  - Would you like help adding a Services list to your Google profile? There isn't one now. The page shows only Grooming because that is the only service Google's review tags back up.
+  - Which grooming services should have their own card (full groom, bath, nail trim, de-shed)? Can people book grooming on weekends?
+  - Are Sam, Sammie and Patricia still grooming here? Reviews name them, and the page could too.
+  - Yelp shows 3.7 from only 6 reviews. Do you ask happy customers to review you there?
+  - Can a real site use your logo and brand colors, or does corporate have to approve that?
