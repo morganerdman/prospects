@@ -3,7 +3,7 @@
 `template.html` has 80 tokens. Every one maps to a field in `prospect-pack.md` (the copy in this folder, which adds the "Page copy" block).
 
 ## Filling rules
-1. Copy `template.html` to the prospect's folder, with photos in `photos/` beside it. Image tokens take a path such as `photos/hero.jpg`.
+1. Copy `template.html` to the prospect's folder, with photos in `photos/` beside it. Image tokens take a path relative to the business folder, such as `web/hero.jpg` (or `.webp`/`.png` when the image needs transparency).
 2. Replace every token. Nothing in double curly braces may remain.
 3. For missing data, replace the token with nothing. `MISSING` also hides visible text and images, but blank is cleaner. Treat "none found" as blank.
 4. Fill numbered tokens in order, with no gaps. Services, areas and gallery use item 1 to decide whether the section shows.

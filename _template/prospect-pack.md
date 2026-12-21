@@ -32,9 +32,10 @@ Anything that looks like an error (e.g. "Open 24 hours" on one day only, a phone
 2. ...
 
 ## Services
-- Source: {{Google profile / Yelp Services Offered / Google review tags}}
+- Source: {{Google profile / Yelp Services Offered / Google review tags / Google categories}}
+- Google categories: {{list from the Google profile}}
 - List: {{Service 1}}, {{Service 2}}, {{Service 3}}, {{Service 4}}
-Fallback order: Google profile Services list, then Yelp Services Offered, then Google review tags.
+Fallback order: Google profile Services list, then Yelp Services Offered, then Google review tags, then Google categories.
 
 ## Website
 {{none / URL}} {{"HAS SITE - SKIP" if current and decent}}

@@ -55,7 +55,7 @@ A section may hide when its data is missing. It never moves.
 - on-primary on primary
 - on-accent on accent
 - text and muted on page and tint
-- hero text on the photo with its overlay
+- hero text on whatever it sits on (the photo with its overlay, or the page if the photo is beside the text; then `--hero-overlay` can be `transparent`)
 
 **Fonts:** header, body, weights and letter spacing. Never Inter. Update the `@import` line with the font names.
 
@@ -66,6 +66,8 @@ A section may hide when its data is missing. It never moves.
 **Image treatment:** crops, aspect ratios, borders, tints, shadows.
 
 **Small accent details:** dividers, eyebrow style, icon style, button arrow, star color, card shadows.
+
+**Section heading wording:** headings like the gallery's "Our Work" can be rewritten to fit the business. The sections themselves and their order stay locked.
 
 **Motion:** fades and rises only. Adjust timing and distance, or remove. Add nothing more complex.
 
