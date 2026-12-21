@@ -1,6 +1,6 @@
 # Prospect: Pretty Polished Paw
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/pretty-polished-paw/
 
@@ -149,57 +149,79 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: El Messiri 700 (H1, wordmark) / 600 (other headings), tracking -0.02em
+- Body font in use: Fira Sans 400, 500, 600
+- Colors in use: primary #262B54, accent #C23C1C, hero wall #A6D5CC (heading #262B54, text #383C59, tint #EAF5F2). Source: palette C1
+- Corner radius: 25px (half the height of a button, so buttons and photos end as round as the poster's clouds)
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg and fb-cover.jpg are reference only)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: El Messiri 700/600 | Flared strokes that swell at the ends, the closest match to the lettering on their own logo and lobby poster.   H2: Bagel Fat One 400 | Thick, soft letters with the same rounded ends as the clouds. The loudest and most playful of the three.   H3: Funnel Display 700/600 | Clean and modern with a slight curve in the strokes, for a sharper look that lets the color do the talking.
+- B1: Fira Sans 400/500/600 | Sturdy and open, made for small screens, and plain enough to sit under a decorative headline.   B2: Zen Maru Gothic 400/500/700 | Rounded corners on every letter, so the small print is as soft as the clouds.   B3: STIX Two Text 400/500/600 | A bookish serif that reads like the print on a poster and gives the page a calmer, more grown-up voice.
+- C1 Poster sky: primary #262B54, accent #C23C1C (text on it #FFFFFF), hero wall #A6D5CC (text on it #262B54), heading #262B54, text #383C59, muted #5C5F7A, page #FFFFFF, tint #EAF5F2, line #C9E0DA, loose clouds #F8B02A and #C23C1C, overlay rgb(38 43 84 / 0.06) | The sea-green sky at the top of their poster, the navy of its frame, and a button in the red of the paw print.
+- C2 Red paw: primary #C23C1C, accent #F9B93A (text on it #26233F), hero wall #C23C1C (text on it #FFFFFF), heading #33203A, text #47384A, muted #6E5A66, page #FFFFFF, tint #FDF2E3, line #EBD9C2, loose clouds #F9B93A and #8FCBC2, overlay rgb(194 60 28 / 0.06) | The red band across the middle of the poster, taken all the way across the page, with the gold of the stars on the button.
+- C3 Night half: primary #353F7C, accent #8FD3C6 (text on it #1D2347), hero wall #353F7C (text on it #FFFFFF), heading #232A5A, text #363B57, muted #5D6280, page #FFFFFF, tint #EEF0F9, line #D2D7EA, loose clouds #F9B93A and #E5674A, overlay rgb(53 63 124 / 0.08) | The deep blue lower half of the poster, with a sea-green button and one gold cloud.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md, and hero text sits on the solid hero wall color, never on the photo (8.4, 5.3 and 9.8).
+- The colors come from the salon's illustrated poster and logo. The art itself is not on the page.
+- Header options also set --h1-scale and --h-scale (slightly smaller sizes for the two wider fonts). Palettes also set --color-hero, --color-pill-1 and --color-pill-2.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Dog grooming in McKinney, done by us or by you
+- Subhead: Book a bath, a haircut or a full groom, or bring your dog in and use the self-serve wash.
+- Hero image: web/hero-yorkie-lemon-bandana.jpg (from fb-photos/fb-09.jpg, Facebook, 1440px, resized to 1200px). Composition: a solid color wall steps into the photo as flat clouds with round ends, the way the sky is drawn on the salon's own poster. From the side on desktop, down from the top on phones. Two loose clouds and a corner cloud in the next section's color finish it.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: McKinney, Farmersville (Yelp service area lists only these two; home city first)
+- Testimonials on page (1 to 2): "They were very friendly and knowledgeable! It was abundantly clear that they care about both the dogs and the human family members. Our dog has separation anxiety, so the employees allowed us to bring him back to the grooming tables ourselves to make it easier on them and on our dog. As an added bonus, they’ve been the only groomers that our dog will allow a blow dryer anywhere near him!" - Alex S. (Google); "I was impressed by how clean Pretty Polished Paw is. It smells cleaner and more sterile than a doctor’s office. My sweet 14-week-old teddy bear puppy had her first cut this past Saturday and was so well taken care by the team. She went from a shag rug on legs to this absolutely adorable little princess. She was so comfortable for her first time. We’re coming back every month! I also appreciate the scheduling app to keep me organized." - Marie P. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: Pretty Polished Paw (display name repeated; no legal name found)
+- License line: MISSING
+- Email: info@prettypolishedpaw.com (Facebook, confirmed match, same on their website; Google has none)
+- Thumbtack: none found
+- Trust stat 2: MISSING (no Yelp "Established in"; Yelp rating is 4.0, under the 4.5 cutoff)
+- Trust stat 3: MISSING
+- Hours on page: Mon 9 AM-6 PM, Tue closed, Wed-Sat 9 AM-6 PM, Sun closed (Google). The different Yelp hours are not used.
+- Social links: Facebook, Google and Yelp. The Yelp rating is not shown.
+- Left off the page: daycare and boarding (in the Google description only, unverified), self-serve hours (conflicting), all prices, staff names, owner.
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog Grooming in McKinney, TX | Pretty Polished Paw
+- Page description: Professional and self-serve pet grooming at 3625 E University Dr in McKinney, TX. Baths, haircuts and full grooms. Call (469) 796-9508.
+- Services heading: Baths, haircuts | and full grooms
+- Services on page: 1. Full grooming 2. Bath and groom only 3. Pet haircut (the whole Yelp Services Offered list, in the pack's order; three cards)
+- Service blurbs: 1. The full works, from bath to haircut, in one visit. (Google review 6, "the full works done") 2. A wash and a groom for the dog that doesn’t need everything. (plain reading of the Yelp service name; confirm what it includes) 3. Short for summer, long and fluffy, or even a mohawk. Tell us what you’d like. (Google reviews 2 and 9, photos)
+- About heading: Hand over the leash, or roll up your sleeves
+- About body: Pretty Polished Paw is a professional and self-serve pet grooming salon on East University Drive in McKinney. Leave your dog with a groomer, or take over the wash bay and do the bath yourself. Customers mention how clean the place is, and how patient the staff are with nervous dogs. (Facebook description; self serve bathing in the Google description; Google reviews 1, 5 and 7; Yelp review 1)
+- Footer tagline: Professional and self-serve pet grooming on East University Drive in McKinney, TX.
+- FAQ 1: Can I wash my dog myself? | Yes. The salon is self-serve as well as professional. Call (469) 796-9508 to check self-serve times before you come in. (Facebook description, Google description; times left out because sources conflict)
+- FAQ 2: What days are you open? | Monday and Wednesday through Saturday, 9 AM to 6 PM. We’re closed Tuesday and Sunday. (Google hours)
+- FAQ 3: Can I come in just for a nail trim? | Yes. Customers bring their dogs in for nails alone. Call ahead to find a time. (Google review 10, Yelp review 1)
+- FAQ 4: Where are you? | 3625 E University Dr, McKinney, TX 75069. (Google address)
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/g-bernedoodle-smiling.jpg (photos/google-02) | A fluffy black and white dog sitting with its mouth open, looking up 2. web/g-cattle-dog-wash-bay.jpg (photos/google-03) | A speckled gray dog standing in the tiled wash bay beside a coiled blue hose 3. web/g-silver-poodle.jpg (photos/google-04) | A silver poodle with long brushed-out ears sitting on a wooden step
+- About: web/g-shih-tzu-table.jpg (photos/google-01) | A long-haired Shih Tzu with a pink bow lying on a grooming table, a groomer standing behind
+- Gallery, up to 6: web/y-two-corgis.jpg (yelp-photos/yelp-05, cropped below the salon's framed poster), web/g-fluffy-puppy.jpg (photos/google-05), web/g-white-dog-sweater.jpg (photos/google-07), web/fb-great-dane-wash.jpg (fb-photos/fb-06), web/g-spotted-dog-sofa.jpg (photos/google-08), web/y-aussie-blue-eyes.jpg (yelp-photos/yelp-06) | Dogs groomed at Pretty Polished Paw in McKinney (each photo has its own alt text on the page)
+- Hero image description: A freshly trimmed Yorkie in a lemon-print bandana, sitting up on the grooming table
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: They have a site, but it has holes. Shop, FAQs, Vaccination Requirements, Terms and Privacy all open to blank pages. The contact page says to "tell us about your pet" and then has no form. The home page Facebook, Instagram, X and Threads icons don't reach their profiles. There isn't one photo of a real dog, although Google has 79 photos, and the 4.5 stars from 147 Google reviews never come up.
+- Hook to open with: "You showed up in 1,857 Yelp searches, and your website doesn't show a single dog you've groomed. This page opens with one." Backup: "Your contact page asks people to tell you about their pet, but there's no form on it."
+- Questions to ask in person:
+  - Which hours are right? Google says closed Tuesday and Sunday, and one page of your site agrees. Yelp says open all seven days. The mockup uses Google.
+  - Does the self-serve wash keep its own hours? Your site says 7 AM to 8 PM on weekdays and 8 AM to 5 PM on weekends, which doesn't match Google. The mockup says to call.
+  - Do you offer daycare or boarding? Your Google description says so, but your website doesn't. It's not on the mockup.
+  - What exactly comes with "Bath and groom only", and how is it different from full grooming? Google has no Services list for you, so the three cards come from Yelp. Should self-serve wash get its own card?
+  - Should prices go on the page? Your site lists full grooms from $75 and self-serve from $19.95, but no public listing does.
+  - Who owns the salon, and what year did it open? Would you like that in the About section? Reviews name Jose, Ben, Ali and Melissa. Are they all still there?
+  - Do you serve places besides McKinney and Farmersville? Those are the only two on Yelp.
+  - Facebook links to an old Gingr portal and your website books through groomer.io. Which one do you use now?
+  - Yelp is 4.0 from 11 reviews against 4.5 on Google. The mockup keeps the Yelp link but leaves out the rating. OK with that?
+  - Are the home photos (sofa, kitchen, staircase) and the customer in the Great Dane picture fine to use?
+  - Can we get the logo and poster art as vector files? The colors and the cloud shapes in the mockup come from them.
+- Know before you walk in (don't raise it): the newest Google review, from November 2026, is a one-star complaint about rough handling.
