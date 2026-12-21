@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | Fur Friends Pet Salon</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Oleo+Script:wght@400;700&family=Sour+Gummy:wght@600;700&family=Galindo&family=Quicksand:wght@500;600;700&family=Asap:wght@400;600;700&family=Laila:wght@400;600;700&display=swap");
+:root { --color-primary:#123F61;--color-on-primary:#FFFFFF;--color-accent:#D91473;--color-on-accent:#FFFFFF;--color-heading:#0E3352;--color-text:#2A3A47;--color-muted:#52626F;--color-page:#FFFFFF;--color-tint:#EEF3F7;--color-line:#CFDBE4;--color-on-hero:#FFFFFF;--hero-overlay:rgb(13 45 70 / 0.72); --radius:25px; --h-scale:1.14; --font-heading:"Oleo Script", "Brush Script MT", cursive; --font-body:"Quicksand", "Century Gothic", "Trebuchet MS", sans-serif; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-tint); color: var(--color-text); font: 500 1rem/1.5 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { color: var(--color-heading); font-family: var(--font-heading); font-weight: 700; line-height: 1.15; }
+h1 { font-size: 2.375rem; } h2 { font-size: 1.625rem; } h3 { font-size: 1.5rem; }
+.wrap { width: min(100% - 32px, 1040px); margin: 0 auto; padding: 40px 0 64px; display: grid; gap: 44px; }
+header, section { display: grid; gap: 14px; }
+header p { max-width: 68ch; }
+.opt { display: grid; gap: 12px; padding: 24px; border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-page); }
+.opt.default { border: 2px solid var(--color-accent); }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; color: var(--color-heading); }
+.tag { padding: 2px 10px; border-radius: 999px; background: var(--color-primary); color: var(--color-on-primary); font-size: 0.8125rem; font-weight: 600; }
+.why, .notes { color: var(--color-muted); max-width: 72ch; }
+.sample-h { color: var(--color-heading); font-size: calc(clamp(1.75rem, 6vw, 3rem) * var(--h-scale)); line-height: 1.1; }
+.sample-n { color: var(--color-heading); font-size: 1.5rem; font-weight: 700; }
+.sample-b { font-size: 1.0625rem; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 12px; }
+.sw { display: grid; gap: 2px; align-content: start; color: var(--color-muted); font-size: 0.8125rem; line-height: 1.3; }
+.sw i { height: 48px; margin-bottom: 4px; border: 1px solid rgb(0 0 0 / 0.1); border-radius: 12px; }
+.sw code { color: var(--color-heading); font: 600 0.8125rem/1.3 var(--font-body); }
+.demo { display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch; padding: 20px; border-radius: var(--radius); background: var(--color-tint); }
+.panel { flex: 1 1 300px; display: flex; flex-wrap: wrap; align-items: center; gap: 22px; padding: 24px; border-radius: var(--radius); background: var(--color-primary); color: var(--color-on-hero); }
+.panel > div { display: grid; gap: 14px; justify-items: start; }
+.panel img { width: 150px; aspect-ratio: 1; padding: 5px; border: 4px solid var(--color-accent); border-radius: 50%; object-fit: cover; }
+.btn-quote { display: inline-flex; align-items: center; gap: 26px; min-height: 50px; padding: 5px 5px 5px 20px; border-radius: var(--radius); background: var(--color-accent); color: var(--color-on-accent); font-size: 0.9375rem; font-weight: 600; }
+.btn-quote::after { content: ""; width: 39px; height: 39px; border-radius: 50%; background: #FFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b1b1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 18px no-repeat; }
+.card { width: min(100%, 290px); padding: 7px 7px 22px; border-radius: calc(var(--radius) * 1.5); background: var(--color-page); }
+.card img { display: block; width: 100%; aspect-ratio: 6 / 5; object-fit: cover; object-position: 50% 100%; border-radius: var(--radius); }
+.card div { padding: 14px 14px 0; }
+.card p { color: var(--color-muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>Fur Friends Pet Salon</h1>
+<p>Brand card for the home page mockup. Defaults are H1, B1 and C1 (outlined). Corner radius is 25px, which makes the buttons full pills. There is no logo file yet, so the name is set as a wordmark in the header font. The round hero photo with a thin ring repeats the shape of the logo on their Facebook page; the ring takes each palette's accent color.</p></header>
+<section><h2>Header fonts</h2>
+<div class="opt default"><div class="meta"><b>H1: Oleo Script</b><span class="tag">Default</span></div>
+<p class="sample-h" style="font-family:&quot;Oleo Script&quot;, &quot;Brush Script MT&quot;, cursive;font-weight:700;letter-spacing:0em;--h-scale:1.14">Fur Friends Pet Salon</p><p class="why">Bold brush script, the closest match to the pink lettering in their own logo, so the page already feels like Fur Friends.</p></div>
+<div class="opt"><div class="meta"><b>H2: Sour Gummy</b></div>
+<p class="sample-h" style="font-family:&quot;Sour Gummy&quot;, &quot;Arial Rounded MT Bold&quot;, &quot;Trebuchet MS&quot;, sans-serif;font-weight:700;letter-spacing:-0.01em;--h-scale:1.1">Fur Friends Pet Salon</p><p class="why">Soft, squishy rounded letters: playful and very easy to read at a glance.</p></div>
+<div class="opt"><div class="meta"><b>H3: Galindo</b></div>
+<p class="sample-h" style="font-family:&quot;Galindo&quot;, &quot;Arial Rounded MT Bold&quot;, &quot;Arial Black&quot;, sans-serif;font-weight:400;letter-spacing:-0.02em;--h-scale:0.88">Fur Friends Pet Salon</p><p class="why">Chunky, wide comic-book lettering, like a big painted sign over a strip-mall door. The loudest option.</p></div>
+</section>
+<section><h2>Body fonts</h2>
+<div class="opt default"><div class="meta"><b>B1: Quicksand</b><span class="tag">Default</span></div>
+<div style="font-family:&quot;Quicksand&quot;, &quot;Century Gothic&quot;, &quot;Trebuchet MS&quot;, sans-serif"><p class="sample-n">Fur Friends Pet Salon</p><p class="sample-b">A small salon on Eldorado Parkway where your dog is treated like one of our own. (469) 422-6062</p></div><p class="why">Round geometric letters like the plain &quot;Pet Salon&quot; line under the script in their logo; set at medium weight so it stays easy to read.</p></div>
+<div class="opt"><div class="meta"><b>B2: Asap</b></div>
+<div style="font-family:&quot;Asap&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif"><p class="sample-n">Fur Friends Pet Salon</p><p class="sample-b">A small salon on Eldorado Parkway where your dog is treated like one of our own. (469) 422-6062</p></div><p class="why">Straightforward sans with slightly softened corners; the most neutral and compact choice for small screens.</p></div>
+<div class="opt"><div class="meta"><b>B3: Laila</b></div>
+<div style="font-family:&quot;Laila&quot;, Georgia, serif"><p class="sample-n">Fur Friends Pet Salon</p><p class="sample-b">A small salon on Eldorado Parkway where your dog is treated like one of our own. (469) 422-6062</p></div><p class="why">Gentle low-contrast serif with rounded ends, for a warmer, more storybook feel.</p></div>
+</section>
+<section><h2>Color palettes</h2>
+<div class="opt default" style="--color-primary:#123F61;--color-on-primary:#FFFFFF;--color-accent:#D91473;--color-on-accent:#FFFFFF;--color-heading:#0E3352;--color-text:#2A3A47;--color-muted:#52626F;--color-page:#FFFFFF;--color-tint:#EEF3F7;--color-line:#CFDBE4;--color-on-hero:#FFFFFF;--hero-overlay:rgb(13 45 70 / 0.72);"><div class="meta"><b>C1: Pink ring and blue shades</b><span class="tag">Default</span></div>
+<div class="swatches"><div class="sw"><i style="background:#123F61"></i>primary<code>#123F61</code></div><div class="sw"><i style="background:#FFFFFF"></i>on primary<code>#FFFFFF</code></div><div class="sw"><i style="background:#D91473"></i>accent<code>#D91473</code></div><div class="sw"><i style="background:#FFFFFF"></i>on accent<code>#FFFFFF</code></div><div class="sw"><i style="background:#0E3352"></i>heading<code>#0E3352</code></div><div class="sw"><i style="background:#2A3A47"></i>text<code>#2A3A47</code></div><div class="sw"><i style="background:#52626F"></i>muted<code>#52626F</code></div><div class="sw"><i style="background:#FFFFFF"></i>page<code>#FFFFFF</code></div><div class="sw"><i style="background:#EEF3F7"></i>tint<code>#EEF3F7</code></div><div class="sw"><i style="background:#CFDBE4"></i>line<code>#CFDBE4</code></div><div class="sw"><i style="background:#FFFFFF"></i>on hero<code>#FFFFFF</code></div><div class="sw"><i style="background:rgb(13 45 70 / 0.72)"></i>hero overlay<code>rgb(13 45 70 / 0.72)</code></div></div>
+<div class="demo"><div class="panel"><img src="web/hero-golden-retriever.jpg" alt="A smiling golden retriever on the grooming table"><div><p>Hero panel and footer</p><span class="btn-quote">Get Free Quote</span></div></div>
+<div class="card"><img src="web/haircut-gray-dog.jpg" alt="A curly gray dog after a haircut"><div><h3>Haircuts</h3><p>Sample card at the 25px radius.</p></div></div></div>
+<p class="why">Color cues from the illustrated logo on their Facebook page: the hot pink ring and lettering, the dog&#x27;s blue sunglasses and its silver hair.</p></div>
+<div class="opt" style="--color-primary:#45247A;--color-on-primary:#FFFFFF;--color-accent:#C9E04B;--color-on-accent:#231340;--color-heading:#331A5C;--color-text:#383146;--color-muted:#5F5670;--color-page:#FFFFFF;--color-tint:#F5F1FB;--color-line:#DDD3EC;--color-on-hero:#FFFFFF;--hero-overlay:rgb(45 22 82 / 0.68);"><div class="meta"><b>C2: Purple table</b></div>
+<div class="swatches"><div class="sw"><i style="background:#45247A"></i>primary<code>#45247A</code></div><div class="sw"><i style="background:#FFFFFF"></i>on primary<code>#FFFFFF</code></div><div class="sw"><i style="background:#C9E04B"></i>accent<code>#C9E04B</code></div><div class="sw"><i style="background:#231340"></i>on accent<code>#231340</code></div><div class="sw"><i style="background:#331A5C"></i>heading<code>#331A5C</code></div><div class="sw"><i style="background:#383146"></i>text<code>#383146</code></div><div class="sw"><i style="background:#5F5670"></i>muted<code>#5F5670</code></div><div class="sw"><i style="background:#FFFFFF"></i>page<code>#FFFFFF</code></div><div class="sw"><i style="background:#F5F1FB"></i>tint<code>#F5F1FB</code></div><div class="sw"><i style="background:#DDD3EC"></i>line<code>#DDD3EC</code></div><div class="sw"><i style="background:#FFFFFF"></i>on hero<code>#FFFFFF</code></div><div class="sw"><i style="background:rgb(45 22 82 / 0.68)"></i>hero overlay<code>rgb(45 22 82 / 0.68)</code></div></div>
+<div class="demo"><div class="panel"><img src="web/hero-golden-retriever.jpg" alt="A smiling golden retriever on the grooming table"><div><p>Hero panel and footer</p><span class="btn-quote">Get Free Quote</span></div></div>
+<div class="card"><img src="web/haircut-gray-dog.jpg" alt="A curly gray dog after a haircut"><div><h3>Haircuts</h3><p>Sample card at the 25px radius.</p></div></div></div>
+<p class="why">The purple grooming table in their photos, with the lime green of the hose over the tub. Bright and a bit silly.</p></div>
+<div class="opt" style="--color-primary:#6A322E;--color-on-primary:#FFFFFF;--color-accent:#8AD6E0;--color-on-accent:#12333A;--color-heading:#4D221F;--color-text:#42312F;--color-muted:#6D5653;--color-page:#FFFFFF;--color-tint:#F8EFED;--color-line:#E8D3CF;--color-on-hero:#FFFFFF;--hero-overlay:rgb(70 30 27 / 0.72);"><div class="meta"><b>C3: Salon wall and turquoise</b></div>
+<div class="swatches"><div class="sw"><i style="background:#6A322E"></i>primary<code>#6A322E</code></div><div class="sw"><i style="background:#FFFFFF"></i>on primary<code>#FFFFFF</code></div><div class="sw"><i style="background:#8AD6E0"></i>accent<code>#8AD6E0</code></div><div class="sw"><i style="background:#12333A"></i>on accent<code>#12333A</code></div><div class="sw"><i style="background:#4D221F"></i>heading<code>#4D221F</code></div><div class="sw"><i style="background:#42312F"></i>text<code>#42312F</code></div><div class="sw"><i style="background:#6D5653"></i>muted<code>#6D5653</code></div><div class="sw"><i style="background:#FFFFFF"></i>page<code>#FFFFFF</code></div><div class="sw"><i style="background:#F8EFED"></i>tint<code>#F8EFED</code></div><div class="sw"><i style="background:#E8D3CF"></i>line<code>#E8D3CF</code></div><div class="sw"><i style="background:#FFFFFF"></i>on hero<code>#FFFFFF</code></div><div class="sw"><i style="background:rgb(70 30 27 / 0.72)"></i>hero overlay<code>rgb(70 30 27 / 0.72)</code></div></div>
+<div class="demo"><div class="panel"><img src="web/hero-golden-retriever.jpg" alt="A smiling golden retriever on the grooming table"><div><p>Hero panel and footer</p><span class="btn-quote">Get Free Quote</span></div></div>
+<div class="card"><img src="web/haircut-gray-dog.jpg" alt="A curly gray dog after a haircut"><div><h3>Haircuts</h3><p>Sample card at the 25px radius.</p></div></div></div>
+<p class="why">The dusty rose walls behind nearly every photo, deepened, with the turquoise of the brown Pomeranian&#x27;s collar. The warmest, calmest option.</p></div>
+<p class="notes">All three palettes pass 4.5:1 on every pair in DESIGN-RULES.md. Lowest ratios: C1 4.89, C2 6.18, C3 5.98. Hero text sits on the solid primary panel, not on the photo.</p></section>
+</div>
+</body>
+</html>

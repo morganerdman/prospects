@@ -1,6 +1,6 @@
 # Prospect: Fur Friends Pet Salon
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/fur-friends-pet-salon/
 
@@ -153,49 +153,77 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Colors:
-- Header font:
-- Body font:
-- Corner radius:
-- Logo:
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Oleo Script 700 (headline, headings, wordmark, stats)
+- Body font in use: Quicksand 500, 600, 700 (body text at 500)
+- Colors in use: primary #123F61, accent #D91473 (heading #0E3352, text #2A3A47, tint #EEF3F7). Source: palette C1
+- Corner radius: 25px (buttons become full pills)
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg and fb-cover.jpg were used only as color, type and shape cues, never on the page)
+
+## Style options (Morgan picks one of each on the review page)
+- H1: Oleo Script 700 | Bold brush script, the closest match to the pink lettering in their own logo.   H2: Sour Gummy 700/600 | Soft, squishy rounded letters: playful and very easy to read at a glance.   H3: Galindo 400 | Chunky, wide comic-book lettering, like a big painted sign. The loudest option.
+- B1: Quicksand 500/600/700 | Round geometric letters like the plain "Pet Salon" line under the script in their logo.   B2: Asap 400/600/700 | Straightforward sans with slightly softened corners; the most neutral and compact.   B3: Laila 400/600/700 | Gentle low-contrast serif with rounded ends, for a warmer, storybook feel.
+- C1 Pink ring and blue shades: primary #123F61, accent #D91473 (text on it #FFFFFF), heading #0E3352, text #2A3A47, muted #52626F, page #FFFFFF, tint #EEF3F7, line #CFDBE4, on-hero #FFFFFF, overlay rgb(13 45 70 / 0.72) | Color cues from the illustrated logo on their Facebook page: hot pink ring and lettering, blue sunglasses, silver hair.
+- C2 Purple table: primary #45247A, accent #C9E04B (text on it #231340), heading #331A5C, text #383146, muted #5F5670, page #FFFFFF, tint #F5F1FB, line #DDD3EC, on-hero #FFFFFF, overlay rgb(45 22 82 / 0.68) | The purple grooming table in their photos with the lime green of the hose over the tub.
+- C3 Salon wall and turquoise: primary #6A322E, accent #8AD6E0 (text on it #12333A), heading #4D221F, text #42312F, muted #6D5653, page #FFFFFF, tint #F8EFED, line #E8D3CF, on-hero #FFFFFF, overlay rgb(70 30 27 / 0.72) | The dusty rose salon walls, deepened, with the turquoise of the brown Pomeranian's collar.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (lowest: C1 4.89, C2 6.18, C3 5.98). Hero copy sits on the solid primary panel; the overlay alone also passes over pure white.
+- Header options also set --h-scale so the three fonts look the same size.
 
 ## Hero
-- Headline:
-- Subhead:
-- Hero image:
+- Headline: One-on-one dog grooming in McKinney, TX
+- Subhead: A small salon on Eldorado Parkway where your dog is treated like one of our own.
+- Hero image: web/hero-golden-retriever.jpg (square crop of photos/03-golden-retriever-on-grooming-table.jpg, 1200px). Composition: copy on the solid primary panel, photo beside it (above it on phones) as a round badge with a thin accent-color ring, the same shape as the logo on their Facebook page.
 
 ## Page content
-- Service areas:
-- Testimonials on page (1 to 2):
+- Service areas: McKinney (Yelp service area lists only McKinney)
+- Testimonials on page (1 to 2): "I took our 2 dogs here on Thursday for the very first time, on a recommendation from one of my neighbors.  We could not be more pleased!  Brittany did a phenomenal job.  You can immediately feel how much this place cares about animals." - Jason S. (Google); "Love love love Fur Friends. Very kind and gentle with my dogs." - Nick F. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name:
-- License line:
-- Email:
-- Thumbtack:
-- Trust stat 2:
-- Trust stat 3:
+- Legal name: MISSING
+- License line: MISSING
+- Email: MISSING (furfriends630@gmail.com appears only on furfriends.net, not on Google, Facebook or Yelp; confirm before using)
+- Thumbtack: none found
+- Trust stat 1: 4.5 | from 85 Google reviews
+- Trust stat 2: Since 2011 | serving McKinney (Yelp "Established in"; Facebook says opened Oct 2011)
+- Trust stat 3: MISSING (Yelp is 3.8, below 4.5)
 
 Written by designer:
-- Page title:
-- Page description:
-- Services heading:
-- Service blurbs:
-- About heading:
-- About body:
-- Footer tagline:
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities):
+- Page title: Dog Grooming in McKinney, TX | Fur Friends Pet Salon
+- Page description: One-on-one dog grooming and haircuts at a small salon on Eldorado Parkway in McKinney, TX. Call (469) 422-6062.
+- Services heading: Haircuts that go | at your dog’s pace (Yelp specialties: "we go by what the pup wants us to do ... Some might take a bit longer")
+- Service blurbs: 1. Haircuts: The goal for every dog is a pretty haircut and a positive experience. (Yelp specialties.) Only one service in the pack's list, so on tablet and desktop the heading and button sit left and the single card right.
+- About heading: Everyone here loves what they do
+- About body: Fur Friends is a small business on Eldorado Parkway, open since 2011. Every dog is different and needs different attention, so we go by what yours wants us to do. If they really dislike something, we work with them, even when it takes a bit longer. We try to go by appointment times, so your dog doesn’t have to be here all day. (Yelp specialties; Google address. No owner named: ownership changed recently.)
+- Footer tagline: One-on-one dog grooming on Eldorado Parkway in McKinney, TX. ("1 on 1 grooming" is from the Facebook description)
+- FAQ 1: When are you open? | Tuesday through Saturday, 8 AM to 4 PM. We’re closed Sunday and Monday. (Google hours)
+- FAQ 2: Do I need an appointment? | It’s best to book ahead by phone. We try to go by appointment times so your dog doesn’t have to be here all day long. (Google review, Aspen C.; Yelp specialties)
+- FAQ 3: What if my dog hates part of grooming? | We’ll work with them. Some dogs take a bit longer. The goal is a pretty haircut and a positive experience. (Yelp specialties)
+- FAQ 4: Are there any steps to get in? | No. The main entrance is ADA-compliant with no steps or stairs, and there’s accessible parking near it. (Yelp amenities)
+- Links on page: Google profile (footer icon and "Leave Us A Review") and Facebook. Yelp left off because its rating is 3.8.
+- Hours on page: Sun and Mon closed, Tue-Sat 8 AM–4 PM (Google; the Saturday conflict is in the pitch notes)
 
 Photo picks (path + short description; a photo can be reused):
-- Services:
-- About:
-- Gallery, up to 6:
-- Hero image description:
+- Services: 1. web/haircut-gray-dog.jpg (fb-photos/03) | A curly gray dog with a fresh, even haircut standing on a purple grooming table by the window
+- About: web/about-gray-poodle.jpg (photos/05) | A gray standard poodle with its tongue out on the grooming table, with shampoos and tools on the salon shelves behind it
+- Gallery, up to 6 (each has its own alt text): web/g-white-dog-smiling.jpg (photos/02), web/g-groomer-with-fluffy-dog.jpg (fb-photos/01), web/g-white-shih-tzu.jpg (photos/01), web/g-basset-bandana.jpg (yelp-photos/09, filename says beagle but it is a basset hound), web/g-brown-pomeranian.jpg (photos/06), web/g-poodle-and-shaggy-dog.jpg (yelp-photos/10)
+- Hero image description: A golden retriever with its mouth open in a smile, standing on the grooming table at the salon
+- web/ total: 1.4 MB, 9 images
 
 ## Pitch notes (not on the page)
-- What their web presence is missing:
-- Hook to open with:
+- What their web presence is missing: The website button on their Google profile goes to furfriendspetsalon.com, which shows a Wix error page. Facebook and Yelp point to a different site, furfriends.net, which has no working HTTPS (some browsers may warn people away), no online booking, and old pages still live with an old email and old hours. Google has no Services list, so nobody can tell from the profile that they do more than haircuts. Yelp likely still shows the previous owner (confirm in person).
+- Hook to open with: "When someone taps Website on your Google listing right now, they get an error page. Here's what they could see instead."
+- Backup line: "You came up in 2,075 Yelp searches, and Yelp still lists Donna as the owner. Is that up to date?"
 - Questions to ask in person:
+  - Are Adam and Nicole the new owners, and since when? (From 2026 Google reviews and an owner reply. The page names no owner until confirmed. Yelp still shows Donna W. and "women-owned".)
+  - What time do you close on Saturday? Google says 4 PM (used on the page); Yelp and furfriends.net say 1 PM. furfriends.net also says 5 PM on Thursday and Friday.
+  - Who has the logins for furfriendspetsalon.com and furfriends.net, and which name do you want to keep?
+  - Which services should we list? furfriends.net shows Full Groom, Bath & Brush, Puppy Intro Groom, Deshedding, Face, Feet & Sani, and Nails & Extras. The mockup shows only Haircuts because that's all Google confirms.
+  - Does the "one-on-one", "at your dog's pace" and by-appointment approach still describe how you work? Those lines come from Facebook and Yelp text that may predate you.
+  - Is the groomer in black scrubs in the gallery still with you, and is Brittany (named in Jason S.'s review)? Easy to swap either.
+  - A review says the salon got a facelift. Do you have new photos of the inside? The current ones may show the old look.
+  - Can we get the original file of the logo with the dog in blue sunglasses? The mockup already borrows its pink and blue.
+  - Is furfriends630@gmail.com the right email for quote requests?
+  - Do you still run the BFF loyalty program and the military discount (listed on furfriends.net and Yelp)? Do you groom cats?
