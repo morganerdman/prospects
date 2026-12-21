@@ -1,6 +1,6 @@
 # Prospect: Dog Den
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/dog-den/
 
@@ -126,61 +126,77 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand:
-- Header font in use:
-- Body font in use:
-- Colors in use:
-- Corner radius:
-- Logo:
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Righteous 400 (its only weight; headline, headings and wordmark, tracking -0.005em)
+- Body font in use: Rubik 400, 500, 600
+- Colors in use: primary #1C4A97, accent #F7A83B (heading #17315F, text #2C3648, tint #EDF2FB). Stripes #F7A83B, #DB4432, #3FA070. Source: palette C1
+- Corner radius: 12px
+- Logo: none, use wordmark (manual/ is empty and Facebook has no profile picture). The shop window has cut-out letters starting "THE DOG" next to a dog's head; that was used as the color reference only.
 
 ## Style options (Morgan picks one of each on the review page)
-- H1:
-- H2:
-- H3:
-- B1:
-- B2:
-- B3:
-- C1:
-- C2:
-- C3:
+- H1: Righteous 400 | Round, chunky sign letters that look like they went up with the shop in 1985. Friendly and easy to read.   H2: Besley 800/700 | A sturdy old-style slab, like lettering painted on a shop door. Leans on the years rather than the fun.   H3: Passion One 700/400 | Heavy cut-out letters, close to the ones stuck in the front window. The loudest option.
+- B1: Rubik 400/500/600 | Slightly rounded corners that match the header letters. Very clear on a phone.   B2: Commissioner 400/500/600 | Plainer and a little drier, for a no-frills feel next to a loud header.   B3: Merriweather 400/700 | A sturdy reading serif, like a local newspaper. Warmest with the slab header.
+- C1 Window letters: primary #1C4A97, accent #F7A83B (text on it #1A1C26), heading #17315F, text #2C3648, muted #566075, page #FFFFFF, tint #EDF2FB, line #D2DCEE, overlay rgb(16 34 72 / 0.72), stripes #F7A83B #DB4432 #3FA070 | The blue, orange, red and green letters stuck in the shop's front window.
+- C2 Terrier coat: primary #4A2719, accent #9CD2EE (text on it #1D140F), heading #3A2017, text #3B322E, muted #6A5D56, page #FFFFFF, tint #F4F1EF, line #DED5D0, overlay rgb(38 20 13 / 0.72), stripes #EFA84F #C65F30 #9CD2EE | Chocolate and rust from the terrier in the hero photo, with a powder-blue button.
+- C3 Pink leash: primary #8A1C4C, accent #A6E3D0 (text on it #12302A), heading #5E1536, text #3F2F37, muted #6F5A64, page #FFFFFF, tint #FBF0F4, line #EDD3DE, overlay rgb(66 13 36 / 0.72), stripes #F6A9C5 #F3C94E #A6E3D0 | Raspberry from the red puppy's pink collar and leash, with a mint button.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (lowest pair: C1 5.62, C2 5.64, C3 5.68). Hero text sits on the solid primary color, never on the photo (C1 8.48, C2 13.16, C3 8.93). The overlay color tints the page behind the quote pop-up.
+- Each palette also sets --stripe-1 to --stripe-3, and each header option sets --h1-scale. If a logo changes the colors later, set the stripes too.
 
 ## Hero
-- Headline:
-- Subhead:
-- Hero image:
+- Headline: Dog grooming in McKinney since 1985
+- Subhead: Full grooms, trims and nail clipping on South McDonald Street, Tuesday through Saturday.
+- Hero image: web/hero-terrier-on-rug.jpg (from photos/07-small-terrier-on-rug.jpg, 2000px, resized to 1920). Composition: copy on solid blue at the left, photo running off the top right, with three 1985-style stripes following its edge around one big rounded corner. On phones the photo sits on top with the same stripes. The stripes return once, on the footer.
 
 ## Page content
-- Service areas:
-- Testimonials on page (1 to 2):
+- Service areas: McKinney, Fairview, Allen, Princeton (no Yelp service area; cities around the 75069 address)
+- Testimonials on page (1 to 2): "My two dogs always look great when we pick them up. You can tell the staff love them while they are there. Best place" - Diane R. (Google); "The dog den is the only place we take all 4 of our pups. I have been coming here for years and I am always happy afterwards and so are our babies. You can tell the staff actually cares about your animals and pays attention to everything they do. 10/10 would recommend to anyone needing a groomer!" - Hunter B. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name:
-- License line:
-- Email:
-- Thumbtack:
-- Trust stat 2:
-- Trust stat 3:
+- Legal name: MISSING
+- License line: MISSING
+- Email: MISSING
+- Thumbtack: none found
+- Facebook link: left off. The page is an auto-generated "Unofficial Page" with 0 followers, not one the shop runs.
+- Yelp link: used (4.4 rating, confirmed match)
+- Trust stat 2: MISSING (Yelp's "Established in: 1985" is used in the headline instead, so the same line isn't repeated a few inches below it)
+- Trust stat 3: MISSING (Yelp rating is 4.4, under the 4.5 cutoff)
 
 Written by designer:
-- Page title:
-- Page description:
-- Services heading:
-- Service blurbs:
-- About heading:
-- About body:
-- Footer tagline:
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities):
+- Page title: Dog Grooming in McKinney, TX | Dog Den
+- Page description: Full grooms, trims and nail clipping in McKinney, TX since 1985. Open Tuesday through Saturday, 7:30 AM to 5 PM. Call (972) 548-9272.
+- Services heading: Bath, haircut, | or just the nails
+- Service blurbs: 1. Full Groom: A bath and a haircut. We call you when your dog is ready. 2. Nail Clipping: There are drop-in times for nails. Call to ask when. 3. Trim: A shorter coat, like a summer cut. (Sources: Google reviews by Patty M. "drop in times" and "baths, cuts" and Bethany T. "promised to call when he was ready"; Yelp review by Don G. "summer cut")
+- About heading: Some customers have been coming for decades
+- About body: Dog Den was established in 1985. One customer has used the shop since 1995. Another first brought her animals here as a child, and now brings her own papillon. You’ll find us at 1515 S McDonald St in McKinney. (Sources: Yelp "Established in"; Yelp reviews by Virginia F. and Krista E.; Google address)
+- Footer tagline: Dog grooming in McKinney, TX since 1985.
+- FAQ 1: When are you open? | Tuesday through Saturday, 7:30 AM to 5 PM. We’re closed Sunday and Monday. (Google hours)
+- FAQ 2: How will I know when my dog is ready? | We give you an estimated pick-up time at drop-off, then call when your dog is ready. (Google review, Bethany T.; the counter sticker in photos/01 reads "I will call you when your dog is ready")
+- FAQ 3: Can I come in just for a nail clipping? | Yes. There are drop-in times for nails. Call (972) 548-9272 to ask when. (Google review, Patty M.)
+- FAQ 4: Where are you? | 1515 S McDonald St, Suite 107, McKinney, TX 75069. (Google address)
 
 Photo picks (path + short description; a photo can be reused):
-- Services:
-- About:
-- Gallery, up to 6:
-- Hero image description:
+- Services: 1. web/white-fluffy-dog.jpg (photos/02) | A white dog with a fluffy head and long, brushed-out ears 2. web/small-dog-paws.jpg (photos/05) | A small black and white dog in a pink and white shirt, held up with its front paws showing 3. web/small-dog-white-sweater.jpg (photos/03) | A small brown and gray dog in a white knit sweater
+- About: web/puppy-inside-shop.jpg (photos/01, cropped to leave out the damaged wall and ceiling) | A smiling woman holding a curly red puppy inside the shop, with boards of dog photos on the wall behind them
+- Gallery, up to 6: web/black-white-curly-dog.jpg (photos/04), web/white-dog-party-hat.jpg (yelp-photos/02), web/golden-retriever.jpg (photos/08), web/papillon.jpg (yelp-photos/01), web/white-dog-on-couch.jpg (yelp-photos/03) | Customer photo of a dog, posted to Dog Den’s Google or Yelp listing. Laid out as a board of prints, like the snapshot boards on the shop wall in photos/01.
+- Hero image description: A small black and tan terrier with a short coat lying on a white rug and looking up
+- Not used: photos/06 (dog in a car, face turned away).
 
 ## Pitch notes (not on the page)
-- What their web presence is missing:
-- Hook to open with:
+- What their web presence is missing: No website on Google or Yelp. Yellow Pages, MapQuest, Yahoo Local and the hub.biz page all list petco.com as their website, so those listings send people to Petco. The Yelp page is unclaimed, and the only Facebook page is an auto-generated one with 0 followers. Google has no Services list. Yahoo Local also shows a 3:30 PM closing time, while Google and Yelp say 5 PM.
+- Hook to open with: "You've been grooming McKinney's dogs since 1985, and if someone looks you up on Yellow Pages and clicks the website, they land on Petco. You also showed up in 1,975 Yelp searches with no website to send people to. Here's what yours could look like."
 - Questions to ask in person:
+  - Is it "Dog Den" (Google, Yelp) or "The Dog Den" (Facebook, Yellow Pages, and the letters in your window)?
+  - Was it really 1985? Yelp says so, but one customer's Facebook check-in says 1988. It's the headline, so it needs to be right.
+  - Has it always been in McKinney, and at this address?
+  - Who owns the shop now, and can we tell that story? Reviewers mention Clarissa ("Miss C"), Sharon, Sunshine and Regina.
+  - When are the drop-in times for nails? The page says they exist, based on a customer review.
+  - Do you still give a pick-up estimate and call when the dog is ready? The page says you do.
+  - Do you groom cats? Yelp hints at it, but it's off the page because nothing confirms it.
+  - What payment do you take? An old review says cash or check only, Google lists debit cards. It's off the page for now.
+  - hub.biz says "no sedatives" and "women owned". Both are off the page. Are they true, and do you want them on there?
+  - Who is the woman holding the red puppy in the Google photo, and is it OK to use? The other photos are customer snapshots too, so we'd want permission or, better, your own pictures of fresh grooms.
+  - Is the construction nearby still making it hard to get in? A line on where to park could help.
+  - Do you want help claiming the Yelp page and fixing the petco.com listings?
