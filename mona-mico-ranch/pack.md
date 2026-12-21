@@ -1,6 +1,6 @@
 # Prospect: Mona Mico Ranch
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/mona-mico-ranch/
 
