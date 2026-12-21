@@ -1,6 +1,6 @@
 # Prospect: Castle Creek Pet Resort & Spa
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/castle-creek-pet-resort-spa/
 
