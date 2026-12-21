@@ -1,6 +1,6 @@
 # Prospect: FUR SPAWS GROOMING
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/fur-spaws-grooming/
 
@@ -148,49 +148,80 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Colors:
-- Header font:
-- Body font:
-- Corner radius:
-- Logo:
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Chelsea Market 400 (H1, wordmark and headings), tracking -0.01em
+- Body font in use: Be Vietnam Pro 400, 500, 600
+- Colors in use: primary #B5151C, accent #1D1B1F (heading #1D1B1F, text #3A363D, tint #EAF0FB). Source: palette C1
+- Corner radius: 14px
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is a 500px bone with a sleeping dog, reference only)
+
+## Style options (Morgan picks one of each on the review page)
+- H1: Chelsea Market 400 | Uneven brush letters, close to the hand-painted name on their Facebook cover and the spots on the shopfront.   H2: Syne 800/700 | Extra-wide heavy letters like the ones under the bone in their logo. The most modern of the three.   H3: Concert One 400 | Thick strokes with rounded ends, the same line as the bone outline in the logo. Friendly and very easy to read.
+- B1: Be Vietnam Pro 400/500/600 | Clean, even and open, so it stays calm next to a hand-painted headline.   B2: Signika 400/500/600 | Soft corners and a little more weight, warmer and easy to read at small sizes on a phone.   B3: Open Sans 400/500/600 | Close to the small plain line under the name in their logo, so it would sit well beside the logo later.
+- C1 Red bone and black spots: primary #B5151C, accent #1D1B1F (text on it #FFFFFF), heading #1D1B1F, text #3A363D, muted #5B5661, page #FFFFFF, tint #EAF0FB, line #CFD9EC, hero wall #FFFFFF, spots #1D1B1F, photo frame #B5151C | The logo's red bone and black paws on the white of the shopfront, with the pale blue of the front desk behind every other section.
+- C2 Front desk blue: primary #2C3F86, accent #F6CF36 (text on it #1E1A07), heading #1B2750, text #323B58, muted #53597A, page #FFFFFF, tint #EDF1FC, line #CBD5F0, hero wall #CFDBF8, spots #1B2750, photo frame #FFFFFF | The periwinkle blue painted on their reception counters, with a button in the yellow of the dryers on the salon floor.
+- C3 Green bandana: primary #24421E, accent #6CC93B (text on it #13240C), heading #1B3016, text #36432F, muted #54614C, page #FFFFFF, tint #F0F7E9, line #D2E2C5, hero wall #E3F3D5, spots #24421E, photo frame #6CC93B | The bright green bandana on the Pomeranian in their Google photos, over a dark leaf green. The boldest and least expected of the three.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md. Hero text sits on the solid hero wall color, never on the photo, so --hero-overlay is transparent in all three. The spots stop before they reach the copy.
+- Palettes also set --color-hero, --color-spot, --color-frame and --color-star. Header options also set --h1-scale and --h-scale. In the footer the quote button flips to on-primary/primary so it stands out.
 
 ## Hero
-- Headline:
-- Subhead:
-- Hero image:
+- Headline: Dog grooming in McKinney, cut the way you asked
+- Subhead: Baths, haircuts and full grooms on N McDonald Street, seven days a week.
+- Hero image: web/hero-cavalier-red-bandana.jpg (from photos/04-cavalier-king-charles-spaniel-with-red-bandana.jpg, Google, 2000px, resized to 1200). Composition: their real shopfront is painted white with black Dalmatian spots (fb-cover.jpg), so the hero wall is too. The spots are drawn in SVG, crowd around the photo and thin out before the words. The photo hangs on the wall in a thick frame the red of the logo bone, beside the copy on wide screens and above it on phones.
 
 ## Page content
-- Service areas:
-- Testimonials on page (1 to 2):
+- Service areas: McKinney, Melissa, Allen, Princeton (Yelp only says "Serving McKinney Area", so these are the nearest cities around the N McDonald Street address, home city first)
+- Testimonials on page (1 to 2): "They have consistently done an excellent job on my pups. Groomers are kind and friendly. Place is clean. My pups love going there. They deserve more than 5 stars." - Bernice G. (Google); "Called to schedule an appointment and she was so kind and answered all of my questions! When I dropped my dog off she made sure to understand what style I was wanting. My dog is pretty anxious, so I was nervous, but he was so happy when I picked him up (which has never happened at other groomers). The haircut overall exceeded my expectations too! Definitely my new go-to!" - Daniela T. (Yelp, chosen because it backs up the headline)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name:
-- License line:
-- Email:
-- Thumbtack:
-- Trust stat 2:
-- Trust stat 3:
+- Legal name: Fur Spaws Grooming (display name in title case; no legal name found)
+- License line: MISSING
+- Email: MISSING (none on Google, Facebook or Yelp)
+- Thumbtack: none found
+- Trust stat 2: 5.0 | from 9 Yelp reviews
+- Trust stat 3: MISSING (no Yelp "Established in")
+- Hours on page: Mon-Sat 9 AM-5 PM, Sun 9 AM-1 PM (Google, matches Yelp)
+- Social links: Facebook, Google and Yelp
+- Left off: the "Top Grooming Business, Texas 2025" badge and the Daily Groomer certificate (unverified), and website-only prices and add-ons
 
 Written by designer:
-- Page title:
-- Page description:
-- Services heading:
-- Service blurbs:
-- About heading:
-- About body:
-- Footer tagline:
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities):
+- Page title: Dog Grooming in McKinney, TX | Fur Spaws Grooming
+- Page description: Baths, haircuts and full grooming for dogs at 3101 N McDonald St, Suite 600, McKinney, TX. Open seven days a week. Call (430) 355-1524.
+- Headline source: Google review 3 ("made sure she understood exactly what we wanted"), Yelp reviews 3, 4 and 9
+- Services heading: Pick the bath, the cut | or the whole groom
+- Services on page: 1. Bath and groom (Yelp "Bath and groom only") 2. Full grooming 3. Pet haircut (the whole pack list, in order)
+- Service blurbs: 1. A bath and a groom for dogs of any breed or size. (Yelp specialties) 2. The full groom, matched to your dog’s breed and coat. (Yelp specialties, Google review 8) 3. Tell us the style you want and we’ll go over it with you at drop-off. (Google review 3, Yelp review 3)
+- About heading: It’s all about the dogs (their own line on the Facebook cover)
+- About body: Fur Spaws Grooming is Brenda’s shop on N McDonald Street, where dogs of every breed and size come for a bath, a trim or a full groom. Many regulars ask for May by name. First-time puppies and nervous dogs are welcome, and we’ll ask what you want before we start. (Owner and May from the Yelp section, Research notes and reviews; puppies and nervous dogs from Yelp reviews 2, 3 and 4)
+- Footer tagline: Dog grooming at 3101 N McDonald Street in McKinney, TX.
+- FAQ 1: When are you open? | Monday to Saturday from 9 AM to 5 PM, and Sunday from 9 AM to 1 PM. (Google hours)
+- FAQ 2: How do I find the shop? | We’re in Suite 600 at 3101 N McDonald Street. Look for the white front with black Dalmatian spots. There’s accessible parking near the entrance and no steps. (Google address, storefront photo on the Facebook cover, Yelp amenities)
+- FAQ 3: Do you groom dogs with thick double coats? | Yes. Reviews from our customers mention a Shiba Inu, a Pomsky and an Australian Shepherd. (Google reviews 5, 8 and 9)
+- FAQ 4: How can I pay? | We take Zelle, Venmo, PayPal and Cash App. (Yelp amenities)
 
 Photo picks (path + short description; a photo can be reused):
-- Services:
-- About:
-- Gallery, up to 6:
-- Hero image description:
+- Services: 1. web/fb-white-dog-salon-floor.jpg (fb-photos/02) | A white dog with a rounded haircut and fluffy ears lying on the salon floor 2. web/g-brown-poodle-table.jpg (photos/05) | A brown standard poodle with a fresh trim sitting on a grooming table in the salon 3. web/fb-doodle-plaid-bow.jpg (fb-photos/04) | A cream doodle with a short, even haircut and a navy plaid bow
+- About: web/fb-golden-on-bench.jpg (fb-photos/01) | A groomed golden retriever in a black and white bandana lying on a bench inside the salon
+- Gallery, up to 6: web/g-black-tan-dog.jpg (photos/03), web/fb-golden-sitting.jpg (fb-photos/14), web/g-pomeranian-green-bandana.jpg (photos/01), web/y-yorkie-table.jpg (yelp-photos/05), web/fb-cream-dog-pink-bows.jpg (fb-photos/06), web/fb-pomeranian-smiling.jpg (fb-photos/07) | Freshly groomed dogs at Fur Spaws Grooming in McKinney (each photo has its own alt text on the page)
+- Hero image description: A freshly groomed white and chestnut Cavalier spaniel in a red bandana, lying down and looking up with its tongue out
 
 ## Pitch notes (not on the page)
-- What their web presence is missing:
-- Hook to open with:
+- What their web presence is missing: They have a live Wix site, and it's decent, but it lists no hours, has no online booking calendar, and never mentions Brenda or May, the two people customers ask for by name. The Services page has typos ("Price is subjet to increase", "Dema tting", "aviable", "Ear pucking", "Alaska Malutte"), the address says "SUIT 600", and the footer still says 2025. None of the 89 Google reviews has an owner reply. The Facebook cover has a typo too ("It's all abou THE DOGS").
+- Hook to open with: "All 89 of your Google reviews are five stars, and your front door is painted like a Dalmatian. This page opens with both, and it tells people when you're open, which your website doesn't."
 - Questions to ask in person:
+  - Is Brenda still the owner, and is May still on the team? Both are named on the page from reviews. Are you happy to be named, and how does May spell it (May or Mae)?
+  - Is the shopfront still painted white with black spots? The page uses it as the look and tells people to watch for it.
+  - Google shows your name in all caps as FUR SPAWS GROOMING, and Facebook just says Fur Spaws. Is "Fur Spaws Grooming" how you want it written?
+  - We saw a "Top Grooming Business, Texas 2025" badge and a Daily Groomer certificate in your photos. Who gave them, and when? They're off the page until you confirm.
+  - Is "Bath and groom only" the same thing as the "Tidy-Up" on your website? Google has no services list for you, so these three come from Yelp.
+  - Do you want prices on the page? Your website has a price list by size.
+  - A couple of older reviews say the shop is hard to find and parking is tricky. What should people be told? The FAQ says there's accessible parking near the entrance and no steps, from Yelp.
+  - Do you take cards and cash? Yelp only lists Zelle, Venmo, PayPal and Cash App.
+  - Do you groom cats? The page only talks about dogs.
+  - Which cities do your customers drive in from? The page lists McKinney, Melissa, Allen and Princeton.
+  - Which email should quote requests go to?
+  - Your contact page says people can book on WhatsApp. Is that still running, and which number?
+  - Can we get the bone logo as a vector or large PNG? The only copy we found is 500px.

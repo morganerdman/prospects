@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Dog Grooming in McKinney, TX | Fur Spaws Grooming</title>
+<meta name="description" content="Baths, haircuts and full grooming for dogs at 3101 N McDonald St, Suite 600, McKinney, TX. Open seven days a week. Call (430) 355-1524.">
+
+<!-- ============================================================
+     BRAND BLOCK: the only part you edit to restyle a business.
+     If you change a font name, change it in the @import line too.
+     ============================================================ -->
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Chelsea+Market&family=Be+Vietnam+Pro:wght@400;500;600&display=swap");
+
+:root {
+  /* Colors */
+  --color-primary: #B5151C;  /* nav button, footer, call bar */
+  --color-on-primary: #FFFFFF;  /* text on primary */
+  --color-accent: #1D1B1F;  /* main quote button */
+  --color-on-accent: #FFFFFF;  /* text on accent */
+  --color-heading: #1D1B1F;
+  --color-text: #3A363D;
+  --color-muted: #5B5661;
+  --color-page: #FFFFFF;  /* page background */
+  --color-tint: #EAF0FB;  /* alternating sections */
+  --color-line: #CFD9EC;  /* borders and image placeholders */
+  --color-on-hero: #1D1B1F;  /* hero text, sits on --color-hero */
+  --hero-overlay: rgb(0 0 0 / 0);  /* unused: no text sits on the photo */
+  --color-hero: #FFFFFF;  /* the shopfront wall behind the hero */
+  --color-spot: #1D1B1F;  /* the painted spots */
+  --color-frame: #B5151C;  /* border around the hero photo */
+  --color-star: #B5151C;  /* rating stars */
+
+  /* Type */
+  --font-heading: "Chelsea Market", "Trebuchet MS", sans-serif;
+  --font-body: "Be Vietnam Pro", "Helvetica Neue", Arial, sans-serif;
+  --weight-h1: 400;
+  --weight-heading: 400;
+  --tracking-heading: -0.01em;
+  --h1-scale: 1.06;
+  --h-scale: 1;
+
+  /* Radius: cards and small tiles scale from this one value */
+  --radius: 14px;
+
+  /* Spacing scale */
+  --space-1: 7px;
+  --space-2: 10px;
+  --space-3: 15px;
+  --space-4: 20px;
+  --space-5: 30px;
+  --space-6: 40px;
+  --space-7: 60px;
+  --space-8: 100px;
+}
+</style>
+<!-- ==================== END BRAND BLOCK ==================== -->
+
+<style>
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--color-page);
+  color: var(--color-text);
+  font: 400 1rem/1.5 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  font-synthesis: none;
+}
+h1, h2, h3, p, ul, blockquote, figure { margin: 0; }
+ul { padding: 0; list-style: none; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; background: var(--color-line); }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3 {
+  color: var(--color-heading);
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading);
+  letter-spacing: var(--tracking-heading);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+h1 { font-size: calc(2.125rem * var(--h1-scale)); font-weight: var(--weight-h1); line-height: 1.1; }
+h2 { font-size: calc(1.875rem * var(--h-scale)); line-height: 1.16; }
+h3 { font-size: calc(1.375rem * var(--h-scale)); line-height: 1.2; }
+p { overflow-wrap: anywhere; }
+:focus-visible { outline: 3px solid var(--color-heading); outline-offset: 3px; }
+.footer :focus-visible { outline-color: var(--color-on-primary); }
+
+/* ---------- Empty states ----------
+   data-if holds a token. If the token is filled with nothing (or the
+   word MISSING), the element disappears along with its label. */
+[data-if=""], [data-if="MISSING"] { display: none !important; }
+h1:empty, h2:empty, h3:empty, p:empty, cite:empty, .stat span:empty,
+h2:has(.part):not(:has(.part:not(:empty))) { display: none; }
+.legal-name:not(:empty) + .legal-fallback { display: none; } /* no legal name: use the display name */
+.stats:not(:has(.stat:not([data-if=""], [data-if="MISSING"]))),
+.hours:not(:has(li:not([data-if=""], [data-if="MISSING"]))),
+.socials:not(:has(a:not([data-if=""], [data-if="MISSING"]))),
+.review:has(blockquote p:empty),
+.reviews:not(:has(blockquote p:not(:empty))),
+.faq-item:has(p:empty), .faq-item:has(summary:empty),
+.faq:not(:has(summary:not(:empty) + p:not(:empty))),
+.about:has(.about-body:empty) { display: none; }
+
+/* ---------- Layout ---------- */
+.wrap { width: min(100% - 2 * var(--space-4), 1360px); margin-inline: auto; }
+.section { padding-block: var(--space-7); }
+.tint { background: var(--color-tint); }
+.section-head { display: grid; gap: var(--space-1); margin-bottom: var(--space-6); }
+.section-head.center { justify-items: center; text-align: center; }
+.eyebrow { color: var(--color-heading); font-size: 0.875rem; font-weight: 500; line-height: 1.2; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  min-height: 50px; padding: 12px 22px;
+  border: 1.5px solid transparent; border-radius: var(--radius);
+  font: 600 0.9375rem/1.2 var(--font-body);
+  cursor: pointer; transition: filter 0.2s, background-color 0.2s;
+}
+.btn:hover { filter: brightness(1.1); }
+.btn-dark { background: var(--color-primary); color: var(--color-on-primary); }
+.btn-outline { border-color: currentColor; }
+.btn-quote { min-height: 54px; padding-inline: 28px; background: var(--color-accent); color: var(--color-on-accent); font-size: 1rem; }
+.icon { flex: none; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- Nav ---------- */
+.nav { position: sticky; top: 0; z-index: 10; background: var(--color-page); border-bottom: 1px solid var(--color-line); }
+.nav-row { display: flex; align-items: center; justify-content: space-between; min-height: 76px; }
+.logo { display: flex; align-items: center; min-width: 0; }
+.logo img { width: auto; min-width: 60px; max-width: 170px; height: 56px; object-fit: contain; background: none; }
+.logo img.no-photo { width: 96px; background: var(--color-line); }
+/* Wordmark shows only when there is no logo file */
+.logo img:not([data-if=""], [data-if="MISSING"]) + .wordmark { display: none; }
+.wordmark { color: var(--color-heading); font: var(--weight-heading) calc(1.4375rem * var(--h-scale))/1.1 var(--font-heading); letter-spacing: var(--tracking-heading); }
+.menu-btn { width: 46px; height: 46px; padding: 11px; border: 0; background: none; color: var(--color-heading); cursor: pointer; }
+.menu-btn .icon { width: 24px; height: 24px; }
+.menu {
+  position: absolute; inset: 100% 0 auto; display: none;
+  padding: var(--space-3) var(--space-4) var(--space-5);
+  background: var(--color-page); border-top: 1px solid var(--color-line);
+  box-shadow: 0 20px 30px rgb(0 0 0 / 0.12);
+}
+.menu.open { display: block; animation: fade 0.2s both; }
+.menu li > a { display: block; padding: 11px 0; color: var(--color-heading); font-weight: 500; }
+.menu .dropdown { display: none; }
+.menu-cta { display: grid; gap: var(--space-2); margin-top: var(--space-3); color: var(--color-heading); }
+
+/* ---------- Hero ---------- */
+/* The wall is painted like their shopfront: black Dalmatian spots that thin out
+   before they reach the words. The photo hangs on it; no text sits on the photo. */
+.hero { position: relative; isolation: isolate; overflow: hidden; background: var(--color-hero); color: var(--color-on-hero); }
+.spots { position: absolute; z-index: -1; fill: var(--color-spot); }
+.spots-wide { display: none; }
+.hero-photo { position: relative; display: grid; justify-items: center; margin-inline: calc(var(--space-4) * -1); padding-block: 16px; overflow: hidden; }
+.spots-phone { inset: 0; width: 100%; height: 100%; }
+.frame { width: 226px; height: 208px; border: 7px solid var(--color-frame); border-radius: calc(var(--radius) + 7px); overflow: hidden; background: var(--color-frame); }
+.frame img { border-radius: var(--radius); object-position: 50% 8%; }
+.hero-copy { display: grid; gap: var(--space-3); max-width: 640px; padding-block: 12px var(--space-6); }
+.hero h1 { color: inherit; }
+.license { display: flex; align-items: center; gap: var(--space-2); font-size: 0.875rem; font-weight: 500; }
+.license::before { content: ""; width: 24px; height: 1px; background: currentColor; opacity: 0.6; }
+.hero-sub { max-width: 34em; text-wrap: balance; }
+.hero .btn { min-height: 52px; padding-inline: 15px; font-size: 0.9375rem; white-space: nowrap; }
+.hero .actions { gap: var(--space-2); }
+.star { color: var(--color-star); font-style: normal; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin-top: var(--space-2); padding-top: var(--space-4); border-top: 2px solid var(--color-on-hero); }
+.stats .stat span { font-size: 0.875rem; }
+.stat b { display: block; font: var(--weight-heading) calc(1.625rem * var(--h-scale))/1.25 var(--font-heading); letter-spacing: 0; overflow-wrap: anywhere; }
+.stat span { display: block; font-size: 0.9375rem; line-height: 1.4; overflow-wrap: anywhere; }
+
+/* ---------- Services ---------- */
+/* No boxes: the photo is the card, the words sit straight on the section. */
+.cards { display: grid; gap: var(--space-6); margin-bottom: var(--space-6); }
+.card img { height: auto; aspect-ratio: 1 / 1; border-radius: var(--radius); }
+.card-text { display: grid; gap: 6px; padding-top: var(--space-3); }
+.card-text p, .footer-brand p { text-wrap: balance; }
+.card-text p { color: var(--color-muted); }
+
+/* ---------- About ---------- */
+.about-row { display: grid; gap: var(--space-5); }
+.about-photo { aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; }
+.about-text { display: grid; justify-items: start; gap: var(--space-4); }
+.about-text .eyebrow { margin-bottom: calc(var(--space-1) - var(--space-4)); }
+.about-text .btn { margin-top: var(--space-3); }
+
+/* ---------- Gallery: last row always fills, whatever the photo count ---------- */
+.photos { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.photos figure { flex: 1 1 40%; aspect-ratio: 4 / 5; border-radius: var(--radius); overflow: hidden; }
+
+/* ---------- FAQ ---------- */
+.faq-list { display: grid; gap: var(--space-2); max-width: 816px; margin-inline: auto; }
+.faq-item { border-radius: var(--radius); background: var(--color-tint); }
+.faq-item summary {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-4);
+  padding: 20px 18px; cursor: pointer; list-style: none;
+  color: var(--color-heading); font: 600 1.0625rem/1.35 var(--font-body);
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; flex: none; font-size: 1.5rem; font-weight: 400; line-height: 0.8; }
+.faq-item[open] summary::after { content: "\2212"; }
+.faq-item p { padding: 0 18px 22px; color: var(--color-muted); }
+.faq-item[open] p { animation: fade 0.3s both; }
+
+/* ---------- Reviews ---------- */
+.review-row { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-4); margin-bottom: var(--space-5); }
+.review { flex: 1 1 300px; max-width: 670px; padding: var(--space-5) var(--space-4); border-radius: var(--radius); background: var(--color-page); }
+.review blockquote { display: grid; gap: var(--space-3); height: 100%; grid-template-rows: auto 1fr auto; }
+.review blockquote p { color: var(--color-heading); font-size: 1.0625rem; }
+.stars { color: var(--color-star); font-size: 1.25rem; letter-spacing: 0.12em; line-height: 1; }
+.review cite { font-size: 0.9375rem; font-style: normal; font-weight: 600; }
+.center-row { display: flex; justify-content: center; }
+
+/* ---------- Service areas ---------- */
+.areas .section-head { margin-bottom: var(--space-5); }
+.area-list { display: grid; }
+.area-list li { display: flex; align-items: center; gap: var(--space-3); padding: 16px 0; border-top: 1px solid var(--color-line); color: var(--color-heading); font: var(--weight-heading) calc(1.25rem * var(--h-scale))/1.2 var(--font-heading); overflow-wrap: anywhere; }
+.area-list .icon { color: var(--color-muted); }
+
+/* ---------- Quote form ---------- */
+.areas:not([data-if=""], [data-if="MISSING"]) + .quote { padding-top: 0; }
+.quote-row { display: grid; gap: var(--space-6); }
+.contact { display: grid; align-content: start; gap: var(--space-3); }
+.contact a, .contact address { font-size: 1.0625rem; font-style: normal; font-weight: 500; }
+.contact a { justify-self: start; padding-block: 4px; }
+.contact a:hover { text-decoration: underline; }
+.map { width: 100%; height: 280px; margin-top: var(--space-2); border: 0; border-radius: var(--radius); background: var(--color-line); }
+.form { display: grid; gap: var(--space-3); padding: var(--space-5) var(--space-4); border-radius: var(--radius); background: var(--color-tint); }
+.form label { display: grid; gap: 6px; color: var(--color-heading); font-size: 0.9375rem; font-weight: 500; }
+.form input, .form textarea { width: 100%; padding: 13px 14px; border: 1px solid #8A959E; border-radius: var(--radius); background: #FFF; color: #1B1B1F; font: 400 1rem/1.4 var(--font-body); }
+.form textarea { min-height: 130px; resize: vertical; }
+.form-note { color: var(--color-heading); font-weight: 500; }
+
+.modal { width: min(100% - 2 * var(--space-4), 620px); max-height: 88dvh; padding: 0; border: 0; border-radius: calc(var(--radius) * 1.5); background: var(--color-tint); }
+.modal[open] { animation: fade 0.2s both; }
+.modal::backdrop { background: rgb(0 0 0 / 0.7); }
+.modal-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); padding: var(--space-4) var(--space-4) 0; }
+.modal-close { flex: none; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--color-page); color: var(--color-heading); font-size: 1.5rem; line-height: 1; cursor: pointer; }
+
+/* ---------- Footer ---------- */
+.footer { padding-block: var(--space-7) calc(100px + env(safe-area-inset-bottom)); /* room for the call bar */ background: var(--color-primary); color: var(--color-on-primary); }
+.footer-row { display: grid; gap: var(--space-7); }
+.footer-brand { display: grid; justify-items: start; gap: var(--space-4); max-width: 430px; }
+.footer .wordmark { color: inherit; }
+/* The quote button flips to white here so it stands out on the primary color */
+.footer .btn-quote { background: var(--color-on-primary); color: var(--color-primary); }
+.footer .logo img { padding: 6px 10px; border-radius: var(--radius); background: #FFF; }
+.socials { display: flex; gap: var(--space-2); margin-left: -10px; }
+.socials a { display: grid; place-items: center; width: 44px; height: 44px; }
+.socials svg { width: 24px; height: 24px; fill: currentColor; }
+.footer-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-4); font-size: 0.9375rem; }
+.footer-cols b { display: block; margin-bottom: var(--space-2); font-weight: 600; }
+.footer-cols li { overflow-wrap: anywhere; }
+.footer-cols li, .footer-cols li a { padding-block: 5px; }
+.footer-cols li:has(a) { padding-block: 0; }
+.footer-cols li a { display: inline-block; }
+.footer a:hover { text-decoration: underline; }
+.footer .btn:hover { text-decoration: none; }
+.legal { margin-top: var(--space-7); padding-top: var(--space-4); border-top: 1px solid rgb(255 255 255 / 0.25); font-size: 0.875rem; }
+
+/* ---------- Mobile call bar ---------- */
+.call-bar {
+  position: fixed; z-index: 9; inset: auto 0 0;
+  padding: 12px var(--space-4) calc(12px + env(safe-area-inset-bottom));
+  background: var(--color-page); box-shadow: 0 -4px 20px rgb(0 0 0 / 0.12);
+}
+.call-bar .btn { display: flex; min-height: 56px; font-size: 1.0625rem; }
+
+/* ---------- Motion: fades and rises only ---------- */
+@keyframes fade { from { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(32px); } }
+.hero-copy { animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.js .reveal { opacity: 0; }
+.js .reveal.seen { opacity: 1; animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.cards > :nth-child(2) { animation-delay: 0.1s !important; }
+.cards > :nth-child(3) { animation-delay: 0.2s !important; }
+.cards > :nth-child(4) { animation-delay: 0.3s !important; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; }
+}
+
+/* ---------- Tablet, 810px and up ---------- */
+@media (min-width: 810px) {
+  .call-bar { display: none; }
+  .footer { padding-bottom: var(--space-5); }
+
+  .wrap { width: min(100% - 2 * var(--space-5), 1360px); }
+  .section { padding-block: var(--space-8); }
+  .section-head { margin-bottom: var(--space-7); }
+  h1 { font-size: calc(2.75rem * var(--h1-scale)); }
+  h2 { font-size: calc(2.375rem * var(--h-scale)); }
+  h3 { font-size: calc(1.5rem * var(--h-scale)); }
+  .spots-wide { display: block; inset: 0 0 0 auto; width: 49%; height: 100%; }
+  .spots-phone { display: none; }
+  .hero-row { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); align-items: center; gap: var(--space-6); }
+  .hero-photo { order: 2; justify-items: center; margin: 0; padding-block: 60px; overflow: visible; }
+  .frame { width: min(100%, 330px); height: auto; aspect-ratio: 3 / 4; border-width: 9px; border-radius: calc(var(--radius) + 9px); }
+  .frame img { object-position: 50% 50%; }
+  .hero-copy { gap: var(--space-5); padding-block: 60px; }
+  .hero .btn { min-height: 54px; padding-inline: 18px; }
+  .stats { max-width: 520px; column-gap: var(--space-5); }
+  .hero-sub, .about-body { font-size: 1.0625rem; }
+  .stats { grid-template-columns: repeat(3, auto); justify-content: start; gap: var(--space-6); }
+  .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-5); }
+  .card img { aspect-ratio: 4 / 5; }
+  .about-row:has(.about-photo:not([data-if=""], [data-if="MISSING"])) { grid-template-columns: 1fr 1fr; align-items: center; gap: var(--space-6); }
+  .about-photo { order: 2; }
+  .about-text { max-width: 600px; }
+  .photos { gap: var(--space-3); }
+  .photos figure { flex-basis: 30%; }
+  /* Exactly four photos: two by two */
+  .photos:has(:nth-child(4):not([data-if=""], [data-if="MISSING"])):not(:has(:nth-child(5):not([data-if=""], [data-if="MISSING"]))) figure { flex-basis: 45%; height: 360px; }
+  .review { padding: var(--space-6); }
+  .area-list { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0 var(--space-5); }
+  .area-list li { padding-block: 24px; font-size: 1.25rem; }
+  .quote-row { grid-template-columns: 1fr 1fr; }
+  .form { padding: var(--space-6); }
+  .footer-cols { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* ---------- Desktop, 1200px and up ---------- */
+@media (min-width: 1200px) {
+  .wrap { width: min(100% - 2 * var(--space-6), 1360px); }
+  h1 { font-size: calc(3.75rem * var(--h1-scale)); }
+  h2 { font-size: calc(2.875rem * var(--h-scale)); }
+  .hero-sub, .about-body { font-size: 1.125rem; }
+  .hero-row { min-height: 700px; }
+  .spots-wide { width: min(52%, 100% - 620px); }
+  .stats .stat span { font-size: 1rem; }
+  .hero .btn { padding-inline: 24px; }
+  .hero .btn-quote { padding-inline: 32px; font-size: 1rem; }
+  .hero .actions { gap: var(--space-3); }
+  .frame { width: 432px; border-width: 11px; border-radius: calc(var(--radius) + 11px); }
+  .stat b { font-size: calc(1.875rem * var(--h-scale)); }
+  .stat span { font-size: 1rem; }
+
+  .about-row { gap: var(--space-7) !important; }
+
+
+  html { scroll-padding-top: 90px; }
+  .nav-row { min-height: 90px; }
+  .logo img { height: 70px; max-width: 220px; }
+  .logo img.no-photo { width: 112px; }
+  .menu-btn { display: none; }
+  .menu { position: static; display: flex; align-items: center; gap: var(--space-5); padding: 0; border: 0; box-shadow: none; }
+  .menu > ul { display: flex; gap: var(--space-4); }
+  .menu li { position: relative; }
+  .menu li > a { padding: 12px 0; font-size: 0.875rem; }
+  .menu li > a:hover { text-decoration: underline; text-underline-offset: 5px; }
+  .menu li:is(:hover, :focus-within) > .dropdown { display: block; animation: fade 0.2s both; }
+  .menu .dropdown { position: absolute; top: 100%; left: -16px; min-width: 210px; padding: 8px 16px; border-radius: var(--radius); background: var(--color-page); box-shadow: 0 10px 30px rgb(0 0 0 / 0.14); }
+  .menu-cta { display: flex; align-items: center; margin: 0; }
+  .menu-cta .btn-outline { border-color: transparent; padding-inline: 12px; }
+  .footer-row { grid-template-columns: 430px minmax(0, 700px); justify-content: space-between; }
+  .legal { margin-top: var(--space-8); }
+}
+</style>
+
+<script>
+document.documentElement.classList.add("js");
+// A photo that fails to load becomes a plain tinted box, never a broken-image icon.
+document.addEventListener("error", function (e) {
+  var img = e.target;
+  if (img.tagName !== "IMG" || img.classList.contains("no-photo")) return;
+  img.classList.add("no-photo");
+  img.src = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==";
+}, true);
+</script>
+</head>
+
+<body>
+
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+</svg>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="logo" href="#home">
+      <img src="" data-if="" alt="Fur Spaws Grooming logo">
+      <span class="wordmark">Fur Spaws Grooming</span>
+    </a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg class="icon"><use href="#i-menu"/></svg></button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li data-if="web/g-black-tan-dog.jpg"><a href="#gallery">Gallery</a></li>
+        <li data-if="Bath and groom"><a href="#services">Services</a>
+          <ul class="dropdown">
+            <li data-if="Bath and groom"><a href="#services">Bath and groom</a></li>
+            <li data-if="Full grooming"><a href="#services">Full grooming</a></li>
+            <li data-if="Pet haircut"><a href="#services">Pet haircut</a></li>
+            <li data-if=""><a href="#services"></a></li>
+          </ul>
+        </li>
+        <li data-if="McKinney"><a href="#areas">Service Areas</a>
+          <ul class="dropdown">
+            <li data-if="McKinney"><a href="#areas">McKinney</a></li>
+            <li data-if="Melissa"><a href="#areas">Melissa</a></li>
+            <li data-if="Allen"><a href="#areas">Allen</a></li>
+            <li data-if="Princeton"><a href="#areas">Princeton</a></li>
+          </ul>
+        </li>
+        <li><a href="#quote">Contact</a></li>
+      </ul>
+      <div class="menu-cta">
+        <a class="btn btn-outline" href="tel:+14303551524" data-if="(430) 355-1524"><svg class="icon"><use href="#i-phone"/></svg>(430) 355-1524</a>
+        <a class="btn btn-dark" href="#quote" data-quote>Get Free Quote</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- 1. HERO + TRUST -->
+  <section class="hero">
+    <svg class="spots spots-wide" viewBox="0 0 900 760" preserveAspectRatio="xMinYMid slice" aria-hidden="true"><path d="M380 428C379 422 384 414 389 409C393 405 399 402 405 401C410 401 419 401 423 405C427 408 429 417 430 423C430 430 430 438 427 443C424 447 415 451 410 451C404 451 398 447 393 443C388 439 381 433 380 428ZM574 584C579 586 584 590 586 595C588 600 588 607 587 612C585 616 580 620 576 623C571 625 563 627 559 625C554 623 551 615 550 609C548 604 547 599 548 594C549 589 553 582 557 580C561 578 569 581 574 584ZM596 480C594 481 590 481 587 481C584 480 580 478 578 476C577 473 577 467 577 464C578 461 580 458 582 457C584 455 587 452 590 453C592 454 595 458 597 461C599 464 601 469 600 472C600 475 598 478 596 480ZM465 61C463 58 461 52 461 47C461 42 464 37 466 33C469 29 472 24 476 23C479 23 484 26 486 29C488 32 489 38 489 43C489 48 488 55 486 59C484 62 479 66 475 66C472 66 467 65 465 61ZM779 387C780 392 777 401 774 407C771 412 766 418 762 420C757 421 750 420 747 417C744 414 742 407 741 401C740 395 738 386 741 381C743 376 750 371 755 369C759 368 764 372 768 375C772 377 778 382 779 387ZM583 313C591 309 604 308 612 311C619 315 624 327 627 335C630 344 633 355 630 363C627 371 618 381 610 384C602 386 590 384 582 380C574 376 565 369 562 362C559 354 561 342 564 333C568 325 575 316 583 313ZM916 640C915 645 909 652 905 655C901 657 895 657 891 657C886 657 881 656 878 653C876 649 876 642 877 637C879 632 883 626 887 623C891 620 898 617 902 618C906 618 910 622 912 626C914 630 917 635 916 640ZM388 631C392 638 393 650 391 657C389 664 384 670 378 673C372 676 362 679 355 675C348 672 341 662 336 654C332 646 328 636 328 629C329 622 335 613 341 611C347 609 357 613 365 616C373 619 383 624 388 631ZM786 -24C790 -16 792 -3 791 7C790 17 787 32 782 37C777 41 766 37 759 35C752 33 745 31 740 24C735 17 728 1 730 -7C731 -16 741 -23 747 -29C753 -34 760 -40 766 -39C773 -39 782 -31 786 -24ZM424 728C427 728 432 732 434 735C436 738 438 743 438 747C438 751 436 756 433 759C430 761 426 762 422 761C419 761 414 759 411 756C409 753 408 747 409 743C409 739 411 735 414 732C416 730 421 727 424 728ZM97 190C97 188 97 185 98 183C100 181 102 179 105 178C107 178 110 177 112 178C114 179 115 182 115 184C115 187 115 189 114 192C112 194 110 196 108 197C106 198 103 197 101 196C99 195 98 192 97 190ZM698 122C702 116 709 112 715 110C722 108 730 108 735 111C740 114 745 122 745 128C745 134 739 142 735 147C731 153 725 159 719 161C713 163 704 163 699 160C695 157 692 148 691 142C691 136 694 127 698 122ZM159 540C163 536 168 532 173 532C178 533 184 538 187 543C190 547 192 554 192 559C192 564 190 572 186 575C183 578 176 577 170 577C165 576 159 574 156 570C152 566 149 558 150 553C150 548 155 543 159 540ZM271 649C275 649 280 651 283 654C287 657 292 663 292 668C293 673 289 680 286 685C283 689 280 693 276 695C272 696 265 697 262 694C260 691 259 682 258 676C258 670 257 663 260 658C262 654 267 650 271 649ZM804 501C803 509 796 518 789 521C783 524 773 521 764 518C756 516 743 511 738 504C733 497 734 483 736 475C738 467 743 461 750 456C756 452 767 448 775 451C782 454 789 466 794 474C799 483 805 493 804 501ZM504 189C502 183 504 175 507 170C509 166 515 161 519 160C524 159 531 161 535 164C539 168 541 175 543 181C544 187 546 196 544 200C542 205 534 209 530 209C525 210 519 206 515 203C510 200 505 194 504 189ZM840 189C832 190 822 186 818 180C814 175 815 164 817 154C818 145 819 131 825 124C831 117 844 114 852 113C860 112 869 114 873 119C878 125 883 135 881 144C880 152 871 163 864 171C857 178 848 187 840 189ZM653 28C659 27 665 30 668 34C670 38 671 45 670 51C669 57 666 65 662 70C657 74 649 76 643 76C638 76 633 73 630 70C627 66 623 60 624 54C625 48 631 41 636 36C641 32 648 28 653 28ZM190 -4C193 -2 196 4 197 9C198 13 197 17 196 21C195 24 193 30 190 31C187 32 181 31 178 28C174 26 171 21 170 17C168 13 168 7 170 4C171 0 174 -3 177 -4C181 -6 187 -6 190 -4ZM900 479C904 483 908 494 907 501C906 508 899 515 894 519C890 524 885 528 880 528C875 529 867 526 864 521C861 515 860 505 861 498C861 490 864 480 868 476C872 472 879 472 885 473C890 473 896 474 900 479ZM651 749C647 754 641 761 635 761C629 762 621 756 616 752C611 747 607 741 605 735C604 728 603 716 606 711C610 707 621 708 628 707C634 707 641 707 647 710C652 714 658 722 659 728C660 735 655 743 651 749ZM462 587C456 593 445 595 437 595C428 594 417 591 410 584C403 577 397 562 396 552C396 542 402 532 408 525C414 518 423 512 431 512C439 513 450 520 457 528C463 536 470 548 470 558C471 568 467 581 462 587ZM825 225C833 225 844 229 849 236C855 243 857 256 857 266C856 276 852 289 846 296C840 304 830 311 822 311C814 311 805 304 800 297C794 289 790 278 790 268C790 259 794 245 800 238C806 230 817 226 825 225ZM529 455C534 461 539 471 539 478C540 485 536 494 533 498C530 502 524 504 518 503C513 503 505 502 501 496C496 491 493 479 493 472C492 465 495 457 498 452C502 448 507 444 513 444C518 445 525 450 529 455ZM535 345C534 347 529 349 526 349C523 349 519 348 516 346C513 344 509 340 509 336C508 333 510 329 512 326C513 323 516 320 519 320C522 319 527 321 530 323C533 326 534 330 535 333C536 337 537 342 535 345ZM548 709C545 707 541 705 540 702C539 699 540 694 542 692C544 690 547 688 549 688C552 687 557 686 559 688C562 690 564 694 565 698C566 701 566 705 564 707C563 710 560 712 557 713C554 713 551 711 548 709ZM703 699C702 693 704 686 707 682C711 677 717 672 722 671C727 671 733 675 737 678C742 682 748 685 749 690C751 696 749 705 745 709C742 713 734 714 728 715C722 716 716 717 711 714C707 712 704 704 703 699ZM253 146C249 147 243 146 240 144C237 142 235 135 234 131C234 127 234 122 235 118C237 115 242 111 245 110C249 110 254 112 257 115C261 117 265 122 266 126C266 130 264 135 262 138C260 142 256 145 253 146ZM412 264C408 255 406 240 408 230C410 220 417 208 425 203C432 198 442 199 451 200C461 202 475 205 479 213C484 222 483 240 481 249C478 259 470 266 462 272C455 278 445 287 436 286C428 284 417 273 412 264ZM270 613C267 611 264 607 264 603C264 600 266 595 268 592C270 590 273 587 276 587C280 587 283 588 286 590C289 593 291 596 292 600C292 603 291 609 289 611C287 614 283 615 280 615C276 615 272 615 270 613ZM410 -1C414 -1 417 4 420 7C422 10 425 14 425 18C426 23 424 30 422 33C419 36 413 36 409 36C405 36 400 35 398 32C395 29 393 24 393 19C393 15 395 9 398 6C401 2 406 -2 410 -1ZM628 114C632 112 639 113 644 116C649 118 656 122 659 127C663 132 666 140 666 145C666 150 661 154 657 156C652 158 647 159 641 157C636 155 629 151 626 146C623 141 621 133 621 128C621 122 624 116 628 114ZM911 759C908 766 900 774 893 776C886 777 875 773 869 769C862 765 855 758 852 751C850 744 850 733 853 726C857 720 866 716 873 714C881 712 891 711 897 714C904 718 910 727 912 735C914 742 914 752 911 759ZM316 86C311 87 304 89 300 86C296 83 295 74 295 68C294 62 295 55 298 50C301 45 306 38 311 37C315 36 321 40 325 44C329 47 333 52 334 58C335 63 333 72 330 76C327 81 321 84 316 86ZM839 367C841 364 845 362 848 361C852 360 855 360 858 361C860 362 864 366 865 369C866 372 864 378 862 381C860 384 857 387 854 388C851 389 847 389 845 388C842 386 839 383 838 380C838 376 838 370 839 367ZM387 710C390 713 391 721 391 726C391 731 390 737 387 741C384 745 378 749 374 749C369 749 364 745 360 742C356 738 351 733 350 729C350 724 355 718 358 714C362 711 366 709 371 708C376 707 384 707 387 710ZM410 70C417 66 424 62 432 64C440 65 452 71 456 78C459 85 457 97 455 106C453 114 451 124 445 128C439 132 427 131 420 128C412 126 404 120 399 112C395 105 389 93 391 86C392 78 403 73 410 70ZM606 272C600 269 593 263 591 256C589 250 592 240 596 233C599 226 605 219 611 216C617 213 627 212 632 215C637 219 640 228 642 235C644 242 647 252 644 258C641 265 632 271 626 274C620 276 612 275 606 272ZM689 399C686 401 681 403 678 402C675 401 672 395 670 390C669 386 666 380 667 376C668 372 672 366 675 364C678 362 683 364 686 366C690 367 694 369 696 373C698 376 698 383 696 388C695 392 692 396 689 399ZM51 90C50 87 51 81 52 77C53 73 55 69 58 66C60 64 65 62 67 63C70 65 72 69 74 73C75 76 77 81 76 85C75 89 72 94 70 96C67 97 63 97 60 96C57 95 53 93 51 90ZM452 322C453 319 456 316 458 315C461 314 464 313 467 314C470 315 474 318 475 320C476 323 475 328 474 331C473 334 472 337 469 339C467 341 463 342 460 340C458 339 455 336 454 333C452 330 451 325 452 322ZM653 653C651 659 647 667 641 669C636 671 628 667 622 664C616 660 610 655 608 649C605 644 604 634 606 629C609 623 616 620 622 618C628 617 636 614 641 617C646 620 653 628 654 634C656 640 655 647 653 653ZM676 291C678 293 679 300 679 304C679 308 679 313 678 316C676 320 672 324 668 325C665 326 660 324 657 322C654 320 649 316 649 313C648 309 652 304 654 300C657 297 659 294 663 292C666 291 673 289 676 291ZM653 194C653 190 655 185 657 183C659 180 662 180 665 180C668 181 672 182 674 184C676 187 678 193 677 196C677 200 674 204 672 206C670 209 667 210 665 210C662 210 658 209 656 206C654 203 653 198 653 194ZM187 295C186 298 183 299 180 300C178 300 173 299 171 297C168 294 166 289 165 286C164 282 163 278 164 275C165 273 169 271 171 271C174 271 178 273 181 275C184 278 187 282 188 285C189 289 188 293 187 295ZM500 784C494 781 486 773 483 766C481 758 483 748 485 741C488 734 493 726 499 724C505 722 515 726 521 730C528 734 534 740 538 747C541 755 544 767 541 774C539 780 528 782 521 784C515 786 507 787 500 784ZM273 22C271 24 267 24 264 23C261 23 257 22 255 20C254 17 252 12 253 9C254 5 258 2 260 0C263 -2 266 -4 269 -3C272 -3 275 -1 277 2C278 5 280 9 279 13C279 16 276 21 273 22ZM827 43C830 38 837 33 843 32C849 31 855 33 861 36C866 39 873 44 875 49C876 54 874 63 871 68C868 72 862 76 857 78C851 80 843 80 838 78C833 75 830 68 828 62C826 56 825 48 827 43ZM840 669C839 672 836 677 833 680C830 682 825 684 821 684C818 684 814 682 812 679C810 676 810 671 810 667C811 663 812 658 815 655C818 653 823 651 827 652C830 652 834 655 836 657C838 660 840 665 840 669ZM97 420C96 421 92 421 90 421C88 420 85 419 84 417C82 415 83 411 83 409C84 407 86 406 88 404C90 403 93 401 95 401C97 402 99 405 100 407C101 409 101 412 100 414C100 416 99 419 97 420ZM330 161C325 154 320 144 320 137C319 130 322 120 327 117C331 114 341 118 348 120C355 123 365 128 370 134C374 140 377 152 377 159C377 166 373 172 369 176C364 180 356 183 350 181C343 178 335 168 330 161ZM471 650C470 647 471 641 472 636C474 632 475 626 478 623C481 620 487 617 491 617C495 617 499 620 501 623C503 626 504 631 503 635C502 639 498 644 494 647C491 650 486 654 482 655C478 655 473 653 471 650ZM678 476C681 477 685 481 686 486C687 490 686 497 684 501C683 506 678 510 675 511C672 513 668 512 665 510C662 508 658 505 656 501C655 497 656 489 657 485C659 481 664 478 668 476C671 474 675 474 678 476ZM324 728C326 733 323 739 322 745C320 750 318 757 314 758C310 760 303 758 298 756C293 753 288 748 285 743C283 738 282 730 283 726C285 721 291 719 295 717C300 715 306 713 310 714C315 716 322 723 324 728ZM744 617C745 612 748 605 751 603C755 600 763 601 767 603C771 606 774 611 777 616C780 622 784 629 783 634C781 639 775 643 771 645C766 647 761 647 756 645C752 644 745 639 743 635C741 630 743 622 744 617ZM195 455C198 458 200 462 200 466C201 470 202 475 200 478C198 481 192 483 189 483C185 484 180 483 177 481C174 479 171 475 170 471C169 467 171 462 173 459C176 456 180 452 183 452C187 451 192 453 195 455ZM547 74C545 79 542 85 539 87C535 89 529 88 526 86C523 84 520 81 518 77C517 73 516 66 518 62C520 58 525 54 529 52C533 50 539 48 542 49C545 50 548 56 549 60C550 64 549 70 547 74ZM732 270C736 267 744 266 747 268C751 271 754 280 755 286C757 292 759 300 757 305C756 310 750 316 746 318C742 319 736 318 732 315C727 312 721 307 719 302C718 297 721 288 723 283C725 278 728 272 732 270ZM125 757C121 760 115 760 109 760C104 760 97 759 94 755C90 752 89 744 89 738C90 733 93 726 97 722C101 719 109 718 114 719C119 719 124 722 128 726C131 730 137 736 136 741C136 747 130 754 125 757ZM163 357C163 352 166 346 169 343C173 340 179 338 183 338C187 338 191 340 193 343C195 346 196 351 195 355C195 359 193 365 190 368C187 372 180 374 176 374C173 374 169 370 167 367C165 364 162 361 163 357ZM649 554C651 545 656 536 663 532C670 528 681 528 689 532C697 536 706 547 711 557C716 567 721 581 719 590C718 599 709 607 702 610C694 613 684 613 675 609C667 605 654 597 650 588C645 578 647 564 649 554ZM449 395C450 388 457 380 463 376C469 373 477 374 483 376C489 378 497 381 500 387C503 393 503 404 501 411C499 418 493 426 488 430C482 433 473 436 467 434C462 432 457 424 454 417C451 411 447 402 449 395ZM908 89C908 92 906 96 904 100C902 103 898 108 895 109C892 109 888 106 885 103C883 101 880 98 880 94C880 91 881 85 884 82C886 79 890 78 894 77C897 76 902 75 905 77C907 79 908 85 908 89ZM623 437C619 437 616 432 613 429C610 425 608 421 608 417C608 412 609 404 612 401C616 397 622 397 626 396C630 396 635 396 638 399C640 402 641 408 641 413C640 418 639 424 636 428C633 432 627 437 623 437ZM487 140C488 144 487 148 485 152C484 155 481 159 478 160C476 161 471 159 469 157C466 155 463 151 462 148C461 144 462 139 464 136C466 133 469 131 472 130C475 129 480 127 482 129C485 131 487 137 487 140ZM583 561C578 561 572 560 569 556C566 552 564 541 564 535C564 528 567 522 570 517C574 512 579 506 583 506C587 507 592 514 595 520C598 525 601 532 602 538C602 545 600 554 597 558C594 562 588 562 583 561ZM193 692C192 697 190 703 187 707C183 710 177 713 173 713C169 714 164 712 162 709C159 706 156 701 157 696C159 692 165 686 169 683C173 679 177 674 181 673C186 672 192 673 194 676C196 680 194 687 193 692ZM726 182C727 178 731 176 735 175C738 174 742 173 746 175C749 177 752 183 754 188C756 192 756 197 755 201C754 205 752 211 749 211C746 212 741 209 738 206C734 204 730 200 728 196C726 192 725 185 726 182ZM551 140C549 134 551 125 554 119C556 113 559 105 564 103C569 100 578 100 584 102C590 105 597 110 600 116C604 122 604 132 602 138C600 143 592 146 587 149C581 152 574 157 568 156C562 154 554 147 551 140ZM766 728C770 727 777 726 780 730C784 733 786 741 788 747C789 753 790 760 788 765C786 769 781 774 777 774C773 775 768 771 764 768C760 764 754 759 752 753C751 748 753 740 755 735C758 731 762 729 766 728ZM103 476C105 476 108 479 109 482C110 485 110 488 109 491C109 494 109 498 108 500C106 501 103 500 101 499C98 498 96 495 95 492C94 490 92 486 92 483C92 481 95 479 97 478C98 476 101 475 103 476ZM407 670C409 666 415 664 419 664C424 664 428 665 432 668C436 671 440 677 441 682C442 687 439 693 437 697C435 701 431 706 427 706C423 707 417 704 414 701C411 698 408 692 407 687C406 681 405 674 407 670ZM393 350C396 344 402 338 407 334C412 330 420 327 424 329C428 330 431 336 432 342C433 347 432 355 429 361C427 367 420 375 415 378C410 381 404 381 400 380C395 378 389 376 388 371C387 366 390 356 393 350ZM539 283C534 279 530 274 528 269C527 264 526 257 528 252C529 248 534 244 538 243C543 242 549 244 554 247C558 250 561 257 562 263C564 268 565 274 563 279C562 283 558 289 554 290C549 290 543 286 539 283ZM742 52C745 52 749 52 751 55C754 57 756 63 755 67C755 71 753 76 750 79C748 82 744 85 741 85C738 86 734 84 732 81C730 79 729 74 729 69C729 65 730 60 732 57C734 54 739 52 742 52ZM94 659C91 665 87 673 83 676C79 679 73 678 70 676C66 674 65 668 64 663C63 658 63 651 65 646C67 641 73 634 77 631C81 629 87 628 90 630C94 632 96 637 97 641C98 646 96 653 94 659ZM554 389C556 392 558 397 558 400C558 404 555 408 553 410C550 413 546 414 543 414C540 414 536 411 533 409C531 406 528 401 528 398C528 394 531 390 533 387C536 385 540 385 544 385C547 386 552 387 554 389ZM340 3C339 -0 341 -4 343 -7C345 -10 348 -13 352 -13C355 -13 359 -11 362 -9C364 -7 367 -3 367 -0C368 3 366 8 364 10C362 12 358 14 355 14C351 15 347 14 344 12C342 10 340 6 340 3ZM801 603C801 599 802 595 804 592C806 589 811 586 814 585C818 585 823 587 825 589C828 591 830 596 830 600C830 603 828 607 825 610C823 613 819 616 816 617C812 617 806 617 804 615C801 613 801 607 801 603ZM722 420C723 423 725 431 724 434C723 438 719 440 716 442C713 444 710 446 707 445C704 444 701 440 699 437C697 433 697 428 697 423C698 419 700 414 703 412C705 411 710 413 713 415C716 416 720 417 722 420ZM204 746C205 743 207 740 209 739C211 737 214 736 216 737C218 738 220 741 221 744C222 747 223 751 222 754C221 757 218 759 215 760C213 761 211 762 209 761C207 761 203 759 202 757C201 754 203 749 204 746ZM532 565C532 570 529 576 526 579C523 583 518 586 514 586C511 585 506 580 503 576C501 572 500 565 500 560C501 554 503 548 506 545C509 542 514 540 518 541C522 541 527 544 530 548C532 552 533 560 532 565ZM573 25C573 21 573 13 575 10C578 7 584 5 588 4C592 4 596 6 598 9C601 12 604 16 604 20C604 24 602 31 599 34C597 38 591 42 588 43C584 43 580 39 577 37C575 34 574 29 573 25ZM36 174C34 174 31 175 29 174C27 172 27 168 26 165C26 162 27 159 28 156C29 154 32 151 34 151C36 151 38 153 40 154C42 156 45 158 45 160C46 163 44 168 42 170C41 172 38 173 36 174ZM900 438C896 440 891 442 887 441C882 440 877 436 875 432C873 427 873 419 875 414C876 409 882 404 886 402C890 399 895 399 900 400C904 401 910 403 912 408C914 412 913 421 911 426C909 431 904 435 900 438ZM714 224C716 226 716 231 715 235C714 238 711 241 708 242C705 244 700 245 698 244C695 243 694 238 692 235C691 232 689 229 690 225C691 222 693 217 696 215C699 214 703 217 706 219C709 220 713 221 714 224ZM168 140C167 137 168 133 168 131C169 128 170 125 171 124C173 122 176 122 179 122C181 123 184 126 185 129C187 131 189 135 188 137C188 140 185 141 183 143C181 144 179 145 176 145C174 144 170 142 168 140ZM879 -13C882 -18 890 -22 895 -22C901 -22 908 -18 912 -14C917 -9 921 -1 922 5C922 12 919 20 915 25C912 30 905 34 900 35C894 35 886 32 882 27C878 23 876 14 876 7C875 0 876 -8 879 -13ZM864 325C864 322 866 317 868 314C869 311 872 308 874 307C877 306 881 304 883 306C885 308 886 314 887 317C888 321 888 326 887 329C885 332 882 335 880 336C877 337 874 335 871 334C869 332 865 328 864 325ZM806 107C803 109 798 111 795 110C792 109 788 104 786 100C785 97 784 92 785 88C786 84 789 80 792 79C795 77 800 77 804 79C807 80 813 82 814 86C816 89 815 95 814 99C813 102 810 106 806 107ZM907 589C903 591 898 591 895 589C892 587 888 582 886 578C885 574 885 568 886 563C887 558 888 550 891 548C895 546 901 548 904 551C908 553 910 558 912 563C914 567 917 574 916 579C916 583 910 588 907 589ZM51 246C51 249 48 253 46 255C43 257 41 259 38 259C36 260 32 260 31 259C30 257 30 252 31 249C31 246 33 243 34 241C36 238 40 236 42 236C44 235 47 237 48 239C50 241 51 244 51 246ZM117 321C117 325 114 329 112 331C109 333 105 332 102 331C99 330 94 328 93 325C92 322 93 316 94 312C95 308 97 305 99 303C101 301 106 298 108 299C111 300 114 305 115 309C117 313 118 317 117 321ZM426 475C429 478 431 483 431 487C431 490 428 495 425 497C422 500 417 504 413 503C410 503 405 499 403 496C401 493 400 488 400 484C400 480 400 474 402 472C405 469 411 469 415 470C419 470 423 473 426 475ZM872 234C873 229 877 224 881 221C885 218 891 214 895 215C899 216 904 223 907 228C909 233 911 237 911 243C911 248 910 257 907 260C903 262 895 260 890 258C886 257 881 254 878 250C875 246 872 238 872 234ZM541 669C538 671 533 672 529 671C526 670 522 666 521 663C520 659 520 655 521 651C522 648 525 643 528 642C531 640 536 641 539 642C543 643 548 646 549 649C551 652 550 658 549 661C548 664 544 667 541 669ZM82 -7C85 -6 89 -4 90 -1C92 2 91 6 90 9C89 13 87 17 85 19C82 20 77 20 74 18C71 17 69 14 67 11C65 8 62 3 63 1C64 -2 69 -5 72 -6C75 -7 79 -8 82 -7ZM833 439C832 444 829 449 826 451C823 453 818 452 815 450C812 449 809 445 807 441C806 437 806 431 807 426C808 422 812 418 815 416C819 414 823 413 826 415C829 416 832 420 833 425C835 429 835 435 833 439ZM423 644C420 643 417 639 416 636C415 633 415 627 417 624C419 620 423 618 426 616C430 615 434 614 437 615C440 616 444 620 445 623C446 627 444 632 442 635C440 639 437 642 434 644C431 645 426 646 423 644ZM179 186C181 188 182 192 182 196C182 199 182 204 180 207C178 210 173 212 170 212C167 213 163 211 161 209C158 207 155 204 155 200C155 197 157 192 159 189C162 187 165 184 169 183C172 182 176 184 179 186ZM835 560C832 562 826 560 823 558C821 556 819 552 819 548C818 544 818 538 821 535C823 532 829 529 833 528C837 527 841 527 844 528C847 530 851 534 851 538C851 542 848 547 845 551C843 554 839 559 835 560ZM541 6C541 10 538 17 534 19C531 22 525 22 521 21C517 21 512 18 510 15C508 11 508 6 509 1C510 -3 513 -9 516 -12C520 -15 526 -18 530 -17C533 -16 536 -10 538 -6C540 -3 542 2 541 6ZM810 352C807 355 801 354 798 354C794 353 788 352 786 350C784 347 783 341 784 337C785 333 787 329 789 326C792 323 797 319 801 320C804 320 808 326 810 329C812 332 814 336 814 340C814 344 812 350 810 352ZM141 626C141 623 143 621 144 618C146 616 148 612 150 612C153 612 157 615 159 617C161 619 164 623 164 626C165 629 164 633 162 635C161 637 157 637 155 637C152 637 147 638 145 636C143 634 141 629 141 626Z"/></svg>
+    <div class="wrap hero-row">
+      <div class="hero-photo" data-if="web/hero-cavalier-red-bandana.jpg">
+        <svg class="spots spots-phone" viewBox="0 0 430 290" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M263 199C267 197 273 196 276 198C279 200 281 206 282 210C283 215 283 220 282 224C280 228 276 232 272 233C269 234 264 232 261 230C257 228 253 224 252 220C251 217 253 211 255 207C257 203 260 200 263 199ZM417 205C420 208 422 215 421 219C421 223 417 227 414 230C411 232 407 234 403 233C400 232 395 229 393 225C390 222 390 215 391 211C391 206 393 201 396 198C399 196 404 195 407 196C411 197 415 201 417 205ZM22 150C19 152 12 154 9 153C5 152 3 147 1 144C-1 140 -5 137 -5 133C-4 129 -0 124 3 121C7 119 12 118 16 119C20 119 25 121 27 124C29 127 28 133 27 137C26 141 25 147 22 150ZM279 269C277 269 275 269 274 268C273 266 272 265 272 263C272 261 273 258 274 257C275 255 278 255 279 254C281 254 283 254 284 255C285 256 287 258 287 260C286 261 285 264 283 265C282 267 280 268 279 269ZM239 -1C240 -3 241 -6 242 -6C244 -7 247 -6 249 -5C251 -4 253 -1 254 2C255 4 256 7 255 9C255 11 253 13 251 13C249 14 247 14 245 13C243 11 241 8 240 6C239 4 239 1 239 -1ZM120 281C117 282 113 284 111 282C109 279 107 273 107 269C107 265 110 260 112 256C114 252 117 247 120 246C123 245 127 249 129 251C131 254 132 259 132 263C133 267 132 274 130 277C128 280 123 281 120 281ZM72 222C73 222 76 224 76 226C77 227 77 231 76 233C75 235 73 237 71 238C70 240 67 242 65 241C64 241 62 239 61 237C61 235 61 232 62 230C63 228 64 225 66 223C67 222 70 222 72 222ZM266 30C268 30 270 29 271 30C272 31 271 34 271 35C271 37 270 39 269 41C268 42 266 44 265 44C263 44 262 43 261 42C260 41 259 40 259 38C260 37 261 34 262 33C263 32 265 31 266 30ZM379 68C378 69 376 70 374 69C372 69 370 67 369 65C368 63 367 60 367 58C367 57 369 55 370 54C371 53 374 52 375 53C377 53 380 54 381 56C382 58 382 61 382 63C382 65 381 67 379 68ZM417 261C415 260 413 258 413 255C412 253 413 249 414 247C416 245 419 244 421 244C424 243 427 243 429 244C431 245 432 248 432 251C432 253 431 256 430 258C428 261 426 263 424 264C421 264 419 263 417 261ZM404 169C402 167 402 162 402 159C402 156 403 152 405 149C406 146 410 142 413 141C416 140 420 143 422 145C424 147 426 150 426 153C426 157 424 161 422 164C420 167 417 170 414 171C411 171 406 171 404 169ZM36 79C37 81 39 86 39 89C39 92 37 95 35 97C34 99 30 102 28 101C26 101 22 98 21 96C19 93 18 89 18 86C17 83 18 79 20 77C22 75 25 74 28 75C31 75 34 77 36 79ZM-7 191C-6 188 -4 186 -2 185C-0 184 2 184 4 185C6 186 8 189 9 192C10 194 9 199 9 201C8 204 7 207 5 209C4 210 1 210 -1 209C-3 207 -4 204 -5 201C-6 198 -7 194 -7 191ZM122 142C121 139 123 135 125 132C126 129 130 125 133 125C136 124 141 125 144 127C146 129 147 134 148 137C149 140 150 145 148 148C147 151 142 154 139 154C135 155 131 153 128 151C125 149 123 146 122 142ZM19 286C18 284 17 282 17 280C18 279 20 277 21 277C23 276 25 276 27 276C28 277 31 278 32 279C32 281 31 283 31 285C30 287 29 288 28 289C26 290 24 290 22 290C21 289 19 287 19 286ZM330 241C330 243 329 246 329 248C328 250 327 252 325 252C324 253 321 253 320 253C318 252 316 251 315 249C315 247 315 244 316 242C317 240 319 239 320 239C322 238 324 237 325 237C327 237 329 239 330 241ZM353 101C354 104 353 109 351 112C349 115 344 118 341 119C338 120 334 120 331 119C329 117 327 114 326 111C325 108 325 103 327 100C328 97 333 93 336 92C339 92 343 93 346 95C348 96 352 98 353 101ZM-0 21C-2 21 -3 18 -3 16C-3 14 -3 12 -2 10C-1 8 1 6 2 5C4 5 6 5 8 6C9 7 11 9 11 11C11 13 11 15 10 17C9 19 7 20 5 21C4 22 1 22 -0 21ZM408 74C405 73 403 69 401 66C399 63 396 58 396 54C397 50 401 46 404 43C406 41 410 39 413 40C416 40 420 43 422 47C423 50 423 55 422 60C422 64 421 71 419 73C417 75 411 75 408 74ZM389 277C388 274 390 270 391 267C392 265 394 262 396 261C398 260 402 260 405 261C407 263 408 267 409 270C410 273 410 277 409 279C408 282 406 284 403 285C401 286 398 285 395 284C393 282 390 279 389 277ZM360 -2C363 -4 367 -7 370 -7C374 -6 378 -3 380 0C382 3 385 8 385 12C384 16 382 22 380 24C377 26 373 26 369 26C366 26 361 25 358 22C356 19 355 13 355 9C355 5 358 1 360 -2ZM390 119C386 119 382 115 380 112C379 108 381 103 382 98C383 93 384 87 387 84C390 81 396 80 399 80C403 81 406 83 408 86C410 90 412 95 411 99C410 104 405 108 402 111C398 114 393 119 390 119ZM76 14C78 13 80 14 81 15C82 17 84 19 84 21C84 23 83 26 82 28C81 30 79 32 77 32C75 33 73 32 71 30C70 29 70 26 70 24C69 22 69 19 70 17C71 15 74 14 76 14ZM292 294C291 292 289 289 289 287C289 285 291 282 292 281C293 280 295 281 297 281C299 282 301 282 302 283C303 285 303 289 303 291C303 293 302 295 300 297C299 298 297 299 296 299C294 298 293 296 292 294ZM210 252C208 252 207 249 207 247C206 246 205 243 205 241C206 238 208 236 210 235C211 234 213 235 214 235C216 236 218 236 219 238C219 240 219 243 219 245C218 248 216 250 215 251C213 252 211 253 210 252ZM209 288C209 292 207 298 206 302C204 305 201 307 197 308C194 309 190 309 187 306C185 303 183 296 183 291C182 287 182 281 184 277C185 274 189 270 192 270C195 270 199 273 201 276C204 279 208 284 209 288ZM305 145C305 143 304 140 305 137C306 135 309 132 311 131C313 129 315 129 317 129C319 130 323 130 323 132C324 134 323 138 321 140C320 143 318 145 316 147C314 148 311 150 309 150C308 150 306 147 305 145ZM165 215C168 217 170 222 170 226C171 229 169 234 167 237C164 240 160 243 157 244C154 244 149 242 146 239C144 237 141 234 141 230C140 226 141 221 143 218C145 216 150 215 154 214C158 214 162 213 165 215ZM100 186C102 184 106 182 108 182C111 181 115 182 117 184C119 186 121 191 120 194C120 197 117 201 115 203C113 205 110 207 107 208C104 208 100 208 98 206C96 204 96 199 96 196C96 192 98 188 100 186ZM359 203C356 205 351 204 347 203C344 202 338 199 336 196C335 192 335 186 336 183C337 179 340 175 343 173C346 171 352 170 355 171C359 172 363 177 365 180C367 184 367 189 367 193C366 197 363 201 359 203ZM196 188C198 186 202 183 205 184C208 184 211 188 214 192C216 195 218 199 218 203C219 207 217 212 215 214C213 216 209 216 206 215C203 215 198 213 196 210C194 208 192 202 192 198C192 194 194 190 196 188ZM327 45C327 49 325 54 323 57C321 60 318 63 315 64C312 65 308 65 306 63C304 61 302 57 302 54C302 50 303 45 304 42C306 39 310 36 313 35C316 34 319 36 322 37C324 39 327 42 327 45ZM317 11C317 13 316 15 314 16C313 17 310 18 308 17C306 16 304 13 303 11C302 9 301 6 301 5C302 3 304 1 305 0C307 -1 310 -1 312 0C314 1 316 2 317 4C318 6 318 9 317 11ZM300 180C301 181 301 184 301 185C301 187 300 190 299 190C298 191 296 191 294 190C293 189 291 188 290 187C289 185 288 182 289 180C289 179 290 177 291 176C293 175 294 174 296 175C297 176 299 178 300 180ZM52 185C50 183 48 178 49 175C49 171 52 167 54 164C56 162 59 158 62 158C64 157 68 158 70 161C72 163 73 168 73 171C73 175 71 180 69 182C67 185 63 186 61 186C58 187 54 187 52 185ZM130 60C128 64 122 65 117 65C113 65 109 63 105 59C102 56 97 51 96 46C96 41 98 34 101 30C103 27 109 25 113 25C117 25 122 27 125 30C129 33 132 39 133 44C134 49 133 57 130 60ZM326 174C325 175 324 178 322 178C321 179 319 178 317 178C316 177 314 176 313 175C313 173 313 170 314 169C315 167 317 167 319 166C320 165 322 163 324 164C325 164 327 166 327 168C327 170 327 172 326 174ZM382 150C383 150 386 152 387 153C388 155 389 158 389 159C389 161 388 164 387 165C386 166 384 166 382 166C380 165 378 164 377 163C376 161 374 158 374 157C374 155 376 153 377 152C378 151 380 150 382 150ZM359 220C362 222 365 225 366 228C367 231 366 236 364 239C362 241 357 241 354 241C351 242 347 242 345 240C342 239 339 235 339 231C338 228 340 224 342 221C344 219 347 216 350 216C353 216 357 218 359 220ZM169 18C169 20 169 22 168 24C167 26 165 28 164 29C162 30 161 29 159 28C158 27 156 26 156 24C156 23 157 20 158 18C159 16 161 15 163 14C164 13 167 12 168 12C169 13 169 16 169 18ZM63 133C61 135 58 136 55 136C53 136 49 135 48 133C47 131 47 127 47 124C48 122 50 118 52 116C54 115 58 115 60 115C62 115 65 116 67 118C68 120 70 124 70 126C69 129 65 131 63 133ZM101 128C99 127 95 122 93 118C91 114 90 109 90 105C89 101 90 95 91 92C93 90 97 91 100 92C103 92 107 94 110 97C112 100 113 107 113 110C113 114 110 117 109 120C107 123 104 128 101 128ZM44 194C44 196 43 199 42 200C41 201 38 201 36 201C35 201 33 200 31 199C30 197 28 195 28 193C28 191 30 189 32 188C33 187 35 186 37 186C39 186 41 187 43 188C44 190 44 192 44 194ZM27 27C31 29 35 32 37 35C39 39 39 44 38 48C38 52 35 57 32 59C29 62 22 63 19 62C15 60 12 55 10 51C8 48 7 43 7 39C8 35 11 30 14 28C17 26 23 26 27 27ZM318 217C316 218 314 219 312 218C310 217 309 214 308 212C307 210 307 207 307 204C308 202 310 199 311 199C313 198 316 198 318 199C320 200 322 202 323 204C324 206 323 210 322 212C322 214 320 216 318 217ZM225 262C225 258 227 253 229 250C231 247 236 244 239 244C242 243 247 244 250 247C252 249 253 254 253 258C252 262 251 267 249 270C247 273 242 276 239 277C236 277 232 275 229 272C227 270 225 265 225 262ZM289 75C290 75 293 74 295 75C296 76 297 79 297 81C298 83 298 85 297 87C296 89 295 91 293 92C291 92 289 90 287 89C286 88 284 87 283 85C283 83 283 80 284 79C285 77 287 76 289 75ZM427 24C424 25 420 23 417 22C414 20 412 17 410 13C408 10 406 5 407 2C408 -1 412 -2 415 -3C418 -4 422 -4 424 -3C427 -2 431 2 432 5C434 8 433 13 432 16C431 19 429 23 427 24ZM351 147C350 145 350 143 351 141C351 139 353 137 355 135C356 134 359 132 361 133C362 133 364 136 364 137C365 139 364 142 364 144C363 146 362 148 361 150C359 151 357 151 355 151C353 151 351 149 351 147ZM354 288C351 286 348 284 348 282C347 279 349 275 351 273C352 270 354 267 356 266C359 265 363 265 365 266C367 268 367 271 368 274C368 277 370 281 369 283C368 286 364 288 361 289C359 290 356 289 354 288ZM206 19C208 19 210 22 212 24C213 25 214 28 214 30C214 32 212 35 211 36C209 37 207 38 204 38C202 38 199 37 198 36C196 34 196 31 196 29C197 27 198 25 200 23C201 22 204 19 206 19ZM-3 253C-5 250 -7 244 -6 240C-5 235 -2 230 1 227C4 224 8 221 11 221C14 220 18 223 20 227C21 230 20 236 20 241C19 245 18 252 15 255C13 258 8 260 5 259C2 259 -1 256 -3 253ZM69 274C71 277 71 280 71 283C70 285 69 288 67 290C65 291 62 291 60 291C58 291 55 289 54 287C53 285 52 281 53 279C53 276 55 273 57 272C59 270 62 269 64 269C66 270 68 272 69 274ZM61 40C63 41 64 43 65 45C65 47 64 50 63 52C62 54 61 57 59 57C58 58 55 58 54 57C52 56 51 54 50 52C50 50 50 46 51 45C52 43 54 41 56 41C57 40 60 39 61 40ZM78 206C77 207 75 208 73 209C71 210 69 211 67 211C65 210 63 208 63 206C62 204 62 202 63 200C63 198 65 196 67 195C68 194 71 195 73 195C75 196 77 197 78 199C79 201 79 204 78 206ZM115 18C112 18 108 15 106 12C104 9 104 4 104 1C105 -3 107 -8 109 -10C112 -12 117 -11 120 -10C124 -10 128 -9 130 -6C132 -4 133 2 132 5C132 8 128 11 125 14C122 16 118 19 115 18ZM67 85C66 87 65 89 63 89C62 90 60 90 59 89C58 89 56 88 56 87C56 85 56 83 57 82C58 80 59 79 60 78C62 77 64 77 65 77C66 78 67 79 67 81C68 82 68 84 67 85ZM141 89C140 92 138 95 136 96C133 96 130 94 128 92C126 90 126 85 126 82C126 78 126 75 127 72C128 69 131 66 133 66C135 66 138 68 140 70C142 73 143 77 143 80C144 83 143 87 141 89ZM106 151C106 153 105 156 103 158C102 160 99 161 96 161C94 161 92 158 91 156C89 154 87 151 87 149C87 146 89 143 90 141C92 139 95 139 97 139C99 140 102 141 104 142C105 144 106 148 106 151ZM300 115C300 117 299 119 298 120C297 121 295 120 293 119C292 118 290 117 289 115C288 114 287 111 287 109C287 108 288 106 289 105C290 104 292 104 294 104C295 105 297 107 298 109C299 111 300 113 300 115ZM115 236C114 238 113 242 111 243C109 243 106 242 104 241C102 239 100 237 99 234C98 232 97 228 98 225C99 223 102 222 104 221C106 220 109 220 111 221C113 222 115 226 115 228C116 231 115 234 115 236ZM51 12C49 14 46 16 44 16C41 16 39 13 37 11C36 9 34 7 35 4C35 2 36 -2 38 -3C40 -4 43 -4 46 -4C48 -4 52 -3 53 -2C55 -0 56 4 55 6C55 9 53 11 51 12ZM347 36C348 35 350 35 352 36C354 36 356 39 358 41C359 43 360 46 360 49C360 51 359 54 358 54C357 55 354 54 352 53C350 52 348 50 346 48C345 46 343 42 343 40C343 38 345 36 347 36ZM335 278C337 279 339 280 339 282C339 284 338 288 337 290C336 292 334 295 333 297C331 298 328 298 327 297C325 296 325 294 325 291C324 289 323 286 324 284C325 282 328 279 330 278C331 277 333 278 335 278ZM156 270C156 268 157 264 159 263C160 261 162 259 164 258C166 257 169 257 170 257C171 258 172 262 172 264C172 266 171 269 170 271C169 273 167 275 165 276C164 277 161 276 160 274C158 273 156 272 156 270ZM424 189C423 188 422 185 423 183C423 181 424 178 425 177C427 177 430 177 431 178C433 178 434 180 436 181C437 183 439 186 438 188C438 189 436 191 434 192C432 193 430 193 429 192C427 192 425 191 424 189ZM49 254C49 256 47 259 46 260C45 261 42 261 41 261C39 260 38 258 37 257C36 255 36 252 36 250C37 248 38 246 39 245C40 243 43 243 44 243C46 244 47 246 48 248C48 249 49 252 49 254ZM349 66C350 66 353 68 353 70C354 72 354 74 354 76C354 78 353 81 351 82C350 83 348 83 346 83C344 83 341 83 340 81C339 80 339 77 340 75C340 73 342 72 344 70C345 69 347 66 349 66ZM438 89C438 91 437 94 436 95C435 96 433 98 431 98C429 98 427 97 425 96C424 95 423 93 423 91C422 89 422 86 423 84C424 83 426 82 428 82C430 82 432 83 434 85C435 86 438 88 438 89ZM397 175C398 176 399 178 399 180C398 182 396 184 394 186C393 187 390 189 389 190C387 190 386 189 385 188C384 187 384 185 384 183C384 181 386 178 387 177C388 176 391 175 392 175C394 175 396 174 397 175ZM182 259C180 258 180 255 180 253C179 252 179 249 180 248C181 246 183 245 185 244C186 244 189 245 190 246C191 247 193 249 193 250C193 252 192 254 192 256C191 257 189 259 187 259C185 260 183 260 182 259ZM286 8C284 10 281 12 279 12C277 13 274 11 272 9C271 8 271 4 271 2C271 -1 271 -4 273 -6C275 -7 278 -8 280 -8C283 -8 285 -7 287 -5C288 -4 290 -1 290 2C290 4 287 7 286 8ZM179 8C179 6 181 4 183 2C184 1 186 -2 187 -2C189 -2 192 -2 193 -0C195 1 195 4 195 6C195 8 195 11 193 13C192 14 189 15 188 16C186 16 184 15 182 13C181 12 179 10 179 8ZM145 182C148 183 150 187 152 190C153 192 154 197 153 199C152 202 149 203 147 205C145 206 141 208 139 207C136 206 133 202 132 199C131 196 132 193 133 190C134 187 134 183 136 181C138 180 143 181 145 182ZM376 242C376 240 377 237 379 236C380 235 384 234 386 235C387 235 389 237 390 239C391 241 392 244 391 246C391 248 389 250 387 251C385 252 382 252 380 252C378 252 375 250 375 249C374 247 375 244 376 242ZM232 191C233 190 236 189 238 189C239 188 241 188 243 189C245 190 247 192 247 193C248 195 247 197 246 199C245 200 243 202 242 203C240 203 238 203 236 202C235 201 234 199 233 197C232 196 232 193 232 191ZM242 24C243 25 243 27 243 29C244 31 243 33 242 34C241 36 239 37 238 37C236 37 234 37 233 36C232 35 231 33 231 31C231 30 232 27 233 26C234 24 236 23 237 22C239 22 241 23 242 24ZM148 281C150 280 151 280 153 281C154 282 154 284 155 285C155 287 154 289 154 290C153 292 151 293 150 294C148 294 147 294 145 293C144 292 143 291 143 290C143 288 144 286 144 285C145 283 147 282 148 281ZM79 73C78 72 76 69 76 67C76 64 78 61 79 59C81 58 83 58 85 57C87 57 90 57 92 58C93 60 93 64 93 66C93 68 92 71 90 73C89 75 86 77 85 77C83 77 81 75 79 73ZM276 285C276 287 275 290 274 293C273 295 272 299 270 300C269 301 265 301 263 300C261 299 260 296 259 294C258 291 257 288 257 286C258 283 261 281 263 280C265 279 267 280 270 280C272 281 275 283 276 285ZM19 181C17 180 16 178 15 177C14 175 13 172 14 171C14 169 16 167 18 166C20 166 22 167 23 167C25 168 27 169 28 171C29 172 29 175 28 177C28 178 26 180 24 181C23 182 20 182 19 181ZM51 224C50 225 48 225 47 225C46 224 44 223 44 222C43 220 42 218 42 216C42 215 43 212 44 212C45 211 47 210 48 211C50 211 51 213 52 214C53 215 54 218 54 219C53 221 52 223 51 224ZM103 285C103 288 103 291 103 293C102 295 99 298 97 299C95 300 93 299 91 298C89 297 86 297 85 294C85 292 86 288 87 286C88 284 90 282 93 281C95 280 98 278 99 279C101 280 102 283 103 285ZM420 133C418 133 415 132 414 130C413 128 414 124 415 122C416 119 417 116 419 114C421 112 424 112 426 112C429 112 431 113 432 115C433 117 434 121 433 123C432 126 429 128 427 130C425 132 422 133 420 133ZM234 218C235 220 235 223 235 225C235 227 234 228 233 229C231 230 230 232 228 231C227 230 226 228 225 226C224 224 223 222 223 220C223 218 224 215 225 214C226 213 228 214 230 215C231 216 233 217 234 218Z"/></svg>
+        <div class="frame"><img src="web/hero-cavalier-red-bandana.jpg" alt="A freshly groomed white and chestnut Cavalier spaniel in a red bandana, lying down and looking up with its tongue out" fetchpriority="high"></div>
+      </div>
+      <div class="hero-copy">
+        <p class="license" data-if=""></p>
+        <h1>Dog grooming in McKinney, cut the way you asked</h1>
+        <p class="hero-sub">Baths, haircuts and full grooms on N McDonald Street, seven days a week.</p>
+        <div class="actions">
+          <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+          <a class="btn btn-outline" href="tel:+14303551524" data-if="(430) 355-1524"><svg class="icon"><use href="#i-phone"/></svg>(430) 355-1524</a>
+        </div>
+        <div class="stats">
+          <div class="stat" data-if="5.0"><b><i class="star" aria-hidden="true">&#9733;</i> 5.0</b><span>from 89 Google reviews</span></div>
+          <div class="stat" data-if="5.0"><b><i class="star" aria-hidden="true">&#9733;</i> 5.0</b><span>from 9 Yelp reviews</span></div>
+          <div class="stat" data-if=""><b></b><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SERVICES -->
+  <section class="section tint" id="services" data-if="Bath and groom">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Our Services</p>
+        <h2><span class="part">Pick the bath, the cut</span> <span class="part">or the whole groom</span></h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal" data-if="Bath and groom">
+          <img src="web/fb-white-dog-salon-floor.jpg" data-if="web/fb-white-dog-salon-floor.jpg" alt="A white dog with a rounded haircut and fluffy ears lying on the salon floor" loading="lazy">
+          <div class="card-text"><h3>Bath and groom</h3><p>A bath and a groom for dogs of any breed or size.</p></div>
+        </article>
+        <article class="card reveal" data-if="Full grooming">
+          <img src="web/g-brown-poodle-table.jpg" data-if="web/g-brown-poodle-table.jpg" alt="A brown standard poodle with a fresh trim sitting on a grooming table in the salon" loading="lazy">
+          <div class="card-text"><h3>Full grooming</h3><p>The full groom, matched to your dog’s breed and coat.</p></div>
+        </article>
+        <article class="card reveal" data-if="Pet haircut">
+          <img src="web/fb-doodle-plaid-bow.jpg" data-if="web/fb-doodle-plaid-bow.jpg" alt="A cream doodle with a short, even haircut and a navy plaid bow" loading="lazy">
+          <div class="card-text"><h3>Pet haircut</h3><p>Tell us the style you want and we’ll go over it with you at drop-off.</p></div>
+        </article>
+        <article class="card reveal" data-if="">
+          <img src="" data-if="" alt="" loading="lazy">
+          <div class="card-text"><h3></h3><p></p></div>
+        </article>
+      </div>
+      <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+    </div>
+  </section>
+
+  <!-- 3. ABOUT -->
+  <section class="section about" id="about">
+    <div class="wrap about-row">
+      <div class="about-photo" data-if="web/fb-golden-on-bench.jpg"><img src="web/fb-golden-on-bench.jpg" alt="A groomed golden retriever in a black and white bandana lying on a bench inside the salon" loading="lazy"></div>
+      <div class="about-text reveal">
+        <p class="eyebrow">About Us</p>
+        <h2>It’s all about the dogs</h2>
+        <p class="about-body">Fur Spaws Grooming is Brenda’s shop on N McDonald Street, where dogs of every breed and size come for a bath, a trim or a full groom. Many regulars ask for May by name. First-time puppies and nervous dogs are welcome, and we’ll ask what you want before we start.</p>
+        <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GALLERY -->
+  <section class="section" id="gallery" data-if="web/g-black-tan-dog.jpg">
+    <div class="wrap">
+      <div class="section-head reveal"><h2>Our Work</h2></div>
+      <div class="photos">
+        <figure data-if="web/g-black-tan-dog.jpg"><img src="web/g-black-tan-dog.jpg" alt="A black and tan dog smiling on a grooming table" loading="lazy"></figure>
+        <figure data-if="web/fb-golden-sitting.jpg"><img src="web/fb-golden-sitting.jpg" alt="A fluffy golden retriever sitting on the salon floor" loading="lazy"></figure>
+        <figure data-if="web/g-pomeranian-green-bandana.jpg"><img src="web/g-pomeranian-green-bandana.jpg" alt="A cream Pomeranian with a rounded trim and a green Halloween bandana" loading="lazy"></figure>
+        <figure data-if="web/y-yorkie-table.jpg"><img src="web/y-yorkie-table.jpg" alt="A Yorkie with a fresh haircut sitting on a grooming table" loading="lazy"></figure>
+        <figure data-if="web/fb-cream-dog-pink-bows.jpg"><img src="web/fb-cream-dog-pink-bows.jpg" alt="A cream and white dog with pink bows and long brushed ears" loading="lazy"></figure>
+        <figure data-if="web/fb-pomeranian-smiling.jpg"><img src="web/fb-pomeranian-smiling.jpg" alt="A white Pomeranian with a fluffy round cut, smiling at the camera" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FAQ -->
+  <section class="section faq" id="faq">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item"><summary>When are you open?</summary><p>Monday to Saturday from 9 AM to 5 PM, and Sunday from 9 AM to 1 PM.</p></details>
+        <details class="faq-item"><summary>How do I find the shop?</summary><p>We’re in Suite 600 at 3101 N McDonald Street. Look for the white front with black Dalmatian spots. There’s accessible parking near the entrance and no steps.</p></details>
+        <details class="faq-item"><summary>Do you groom dogs with thick double coats?</summary><p>Yes. Reviews from our customers mention a Shiba Inu, a Pomsky and an Australian Shepherd.</p></details>
+        <details class="faq-item"><summary>How can I pay?</summary><p>We take Zelle, Venmo, PayPal and Cash App.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. REVIEWS -->
+  <section class="section tint reviews" id="reviews">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">Testimonials</p>
+        <h2>Hear From Our Happy Customers</h2>
+      </div>
+      <div class="review-row">
+        <div class="review reveal"><blockquote><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>They have consistently done an excellent job on my pups. Groomers are kind and friendly. Place is clean. My pups love going there. They deserve more than 5 stars.</p><cite>Bernice G.</cite></blockquote></div>
+        <div class="review reveal"><blockquote><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Called to schedule an appointment and she was so kind and answered all of my questions! When I dropped my dog off she made sure to understand what style I was wanting. My dog is pretty anxious, so I was nervous, but he was so happy when I picked him up (which has never happened at other groomers). The haircut overall exceeded my expectations too! Definitely my new go-to!</p><cite>Daniela T.</cite></blockquote></div>
+      </div>
+      <div class="center-row" data-if="https://www.google.com/maps/search/?api=1&amp;query=FUR%20SPAWS%20GROOMING&amp;query_place_id=ChIJkYzD67ETTIYROFSdrZM4D4U"><a class="btn btn-quote" href="https://www.google.com/maps/search/?api=1&amp;query=FUR%20SPAWS%20GROOMING&amp;query_place_id=ChIJkYzD67ETTIYROFSdrZM4D4U" target="_blank" rel="noopener">Leave Us A Review</a></div>
+    </div>
+  </section>
+
+  <!-- 7. SERVICE AREAS -->
+  <section class="section areas" id="areas" data-if="McKinney">
+    <div class="wrap">
+      <div class="section-head reveal"><h2>Areas We Serve</h2></div>
+      <ul class="area-list">
+        <li data-if="McKinney"><svg class="icon"><use href="#i-pin"/></svg>McKinney</li>
+        <li data-if="Melissa"><svg class="icon"><use href="#i-pin"/></svg>Melissa</li>
+        <li data-if="Allen"><svg class="icon"><use href="#i-pin"/></svg>Allen</li>
+        <li data-if="Princeton"><svg class="icon"><use href="#i-pin"/></svg>Princeton</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 8. QUOTE FORM -->
+  <section class="section quote" id="quote">
+    <div class="wrap quote-row">
+      <div class="contact">
+        <h2>Request A Free Quote</h2>
+        <a href="tel:+14303551524" data-if="(430) 355-1524">(430) 355-1524</a>
+        <a href="mailto:" data-if=""></a>
+        <address data-if="3101 N McDonald St, Suite 600, McKinney, TX 75071">3101 N McDonald St, Suite 600, McKinney, TX 75071</address>
+        <iframe class="map" data-if="3101%20N%20McDonald%20St%20Suite%20600%2C%20McKinney%2C%20TX%2075071" src="https://www.google.com/maps?q=3101%20N%20McDonald%20St%20Suite%20600%2C%20McKinney%2C%20TX%2075071&amp;output=embed" title="Map" loading="lazy"></iframe>
+      </div>
+      <form class="form" id="quote-form">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email"></label>
+        <label>What do you need done?<textarea name="details"></textarea></label>
+        <button class="btn btn-dark" type="submit">Get Free Quote</button>
+        <p class="form-note" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <a class="logo" href="#home">
+          <img src="" data-if="" alt="Fur Spaws Grooming logo">
+          <span class="wordmark">Fur Spaws Grooming</span>
+        </a>
+        <p>Dog grooming at 3101 N McDonald Street in McKinney, TX.</p>
+        <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+        <div class="socials">
+          <a href="https://www.facebook.com/profile.php?id=61569681020916" data-if="https://www.facebook.com/profile.php?id=61569681020916" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 1 0-13.900 11.900v-8.400H7.100V12h3V9.400c0-3 1.800-4.700 4.500-4.700 1.300 0 2.700.2 2.700.2v3h-1.500c-1.500 0-2 .9-2 1.900V12h3.400l-.5 3.500h-2.800v8.400A12 12 0 0 0 24 12Z"/></svg></a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=FUR%20SPAWS%20GROOMING&amp;query_place_id=ChIJkYzD67ETTIYROFSdrZM4D4U" data-if="https://www.google.com/maps/search/?api=1&amp;query=FUR%20SPAWS%20GROOMING&amp;query_place_id=ChIJkYzD67ETTIYROFSdrZM4D4U" aria-label="Google" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12.200 10.300v3.700h5.200c-.2 1.300-1.600 3.900-5.200 3.900a5.900 5.900 0 0 1 0-11.800c1.800 0 3 .8 3.700 1.400l2.500-2.400A9 9 0 0 0 12.200 2.600a9.400 9.400 0 1 0 0 18.800c5.400 0 9-3.800 9-9.200 0-.7 0-1.300-.2-1.900h-8.800Z"/></svg></a>
+          <a href="https://www.yelp.com/biz/fur-spaws-grooming-mckinney" data-if="https://www.yelp.com/biz/fur-spaws-grooming-mckinney" aria-label="Yelp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M11.500 2.300c-1.700 0-4 .6-5.300 1.300-.5.300-.6.800-.3 1.300l4.200 6.700c.6.900 1.800.5 1.800-.6l.5-7.700c0-.6-.3-1-.9-1ZM4.700 10c-.4 1-.6 2.700-.5 3.800.1.500.5.800 1 .7l4.600-1c.9-.2 1-1.300.2-1.700L5.900 9.600c-.5-.2-1-.1-1.200.4Zm5.700 5-3.200 3.500c-.3.400-.3.900.1 1.200.8.700 2.300 1.300 3.400 1.400.5.100.9-.3.900-.8l.2-4.700c0-.9-.9-1.300-1.400-.6Zm3.100-.3 2.500 4c.3.400.8.500 1.200.2 1-.7 1.900-2 2.300-3 .2-.5 0-.9-.5-1.100l-4.500-1.400c-.9-.3-1.500.6-1 1.300Zm.4-2.400 4.600-1.200c.5-.1.700-.6.500-1-.4-1-1.500-2.300-2.400-2.900-.4-.3-.9-.2-1.200.2l-2.600 3.800c-.5.700.2 1.400 1.100 1.100Z"/></svg></a>
+          <a href="" data-if="" aria-label="Thumbtack" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24ZM6.500 7h11v2.300h-11V7Zm7 9.200c0 1-.4 2-1.500 3.600-1.100-1.600-1.500-2.600-1.500-3.600v-5.300c.9-.5 1.900-.8 3-.8v6.100Z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-cols">
+        <div><b>Menu</b><ul>
+          <li><a href="#home">Home</a></li>
+          <li data-if="web/g-black-tan-dog.jpg"><a href="#gallery">Gallery</a></li>
+          <li><a href="#quote">Contact</a></li>
+        </ul></div>
+        <div data-if="Bath and groom"><b>Services</b><ul>
+          <li data-if="Bath and groom"><a href="#services">Bath and groom</a></li>
+          <li data-if="Full grooming"><a href="#services">Full grooming</a></li>
+          <li data-if="Pet haircut"><a href="#services">Pet haircut</a></li>
+          <li data-if=""><a href="#services"></a></li>
+        </ul></div>
+        <div data-if="McKinney"><b>Service Areas</b><ul>
+          <li data-if="McKinney"><a href="#areas">McKinney</a></li>
+          <li data-if="Melissa"><a href="#areas">Melissa</a></li>
+          <li data-if="Allen"><a href="#areas">Allen</a></li>
+          <li data-if="Princeton"><a href="#areas">Princeton</a></li>
+        </ul></div>
+        <div class="hours"><b>Operating Hours</b><ul>
+          <li data-if="9 AM–1 PM">Sun: 9 AM–1 PM</li>
+          <li data-if="9 AM–5 PM">Mon: 9 AM–5 PM</li>
+          <li data-if="9 AM–5 PM">Tue: 9 AM–5 PM</li>
+          <li data-if="9 AM–5 PM">Wed: 9 AM–5 PM</li>
+          <li data-if="9 AM–5 PM">Thu: 9 AM–5 PM</li>
+          <li data-if="9 AM–5 PM">Fri: 9 AM–5 PM</li>
+          <li data-if="9 AM–5 PM">Sat: 9 AM–5 PM</li>
+        </ul></div>
+      </div>
+    </div>
+    <p class="legal">&copy; <span class="part">2026</span> <span class="legal-name">Fur Spaws Grooming</span><span class="legal-fallback">Fur Spaws Grooming</span>. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- MOBILE CALL BAR -->
+<div class="call-bar" data-if="(430) 355-1524">
+  <a class="btn btn-dark" href="tel:+14303551524"><svg class="icon"><use href="#i-phone"/></svg>Call (430) 355-1524</a>
+</div>
+
+<!-- QUOTE POP-UP: the form is copied in from the section above -->
+<dialog class="modal" aria-labelledby="modal-title">
+  <div class="modal-head"><h2 id="modal-title">Get A Free Quote</h2><button class="modal-close" type="button" aria-label="Close">&times;</button></div>
+</dialog>
+
+<script>
+(function () {
+  // Text filled with nothing, or with the word MISSING, becomes truly empty so the CSS above hides it
+  document.querySelectorAll("h1, h2, h3, p, cite, summary, .stat span, .part, .legal-name").forEach(function (el) {
+    if (!el.children.length && /^(MISSING|\s)*$/.test(el.textContent)) el.textContent = "";
+  });
+
+  // Mobile menu
+  var menu = document.getElementById("menu"), menuBtn = document.querySelector(".menu-btn");
+  function setMenu(open) { menu.classList.toggle("open", open); menuBtn.setAttribute("aria-expanded", open); }
+  menuBtn.addEventListener("click", function () { setMenu(!menu.classList.contains("open")); });
+  menu.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+
+  // Quote pop-up. Without it, quote buttons simply jump to the form section.
+  var modal = document.querySelector(".modal"), copy = document.getElementById("quote-form").cloneNode(true);
+  copy.removeAttribute("id");
+  modal.append(copy);
+  if (modal.showModal) document.querySelectorAll("[data-quote]").forEach(function (a) {
+    a.addEventListener("click", function (e) { e.preventDefault(); modal.showModal(); });
+  });
+  modal.addEventListener("click", function (e) { if (e.target === modal || e.target.closest(".modal-close")) modal.close(); });
+
+  // Mockup only: the form is not connected to anything, and says so.
+  document.querySelectorAll(".form").forEach(function (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      form.querySelector(".form-note").textContent = "This is a preview, so nothing was sent.";
+    });
+  });
+
+  // Fade and rise on scroll
+  var items = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window)) return items.forEach(function (el) { el.classList.add("seen"); });
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("seen"); io.unobserve(x.target); } });
+  });
+  items.forEach(function (el) { io.observe(el); });
+})();
+</script>
+
+<!-- STYLE OPTIONS: the 9 choices on the review page. H1 + B1 + C1 is the default built into the page. -->
+<script type="application/json" id="style-options">
+{"h":[
+ {"id":"H1","family":"Chelsea Market","gf":"Chelsea+Market","css":"\"Chelsea Market\", \"Trebuchet MS\", sans-serif","vars":{"--weight-h1":"400","--weight-heading":"400","--tracking-heading":"-0.01em","--h1-scale":"1.06","--h-scale":"1"},"why":"Uneven brush letters, close to the hand-painted name on their Facebook cover and the spots on the shopfront."},
+ {"id":"H2","family":"Syne","gf":"Syne:wght@700;800","css":"\"Syne\", \"Arial Black\", Arial, sans-serif","vars":{"--weight-h1":"800","--weight-heading":"700","--tracking-heading":"-0.03em","--h1-scale":"0.84","--h-scale":"0.88"},"why":"Extra-wide heavy letters like the ones under the bone in their logo. The most modern of the three."},
+ {"id":"H3","family":"Concert One","gf":"Concert+One","css":"\"Concert One\", \"Arial Rounded MT Bold\", Arial, sans-serif","vars":{"--weight-h1":"400","--weight-heading":"400","--tracking-heading":"-0.01em","--h1-scale":"1.12","--h-scale":"1.06"},"why":"Thick strokes with rounded ends, the same line as the bone outline in the logo. Friendly and very easy to read."}
+],
+"b":[
+ {"id":"B1","family":"Be Vietnam Pro","gf":"Be+Vietnam+Pro:wght@400;500;600","css":"\"Be Vietnam Pro\", \"Helvetica Neue\", Arial, sans-serif","why":"Clean, even and open, so it stays calm next to a hand-painted headline."},
+ {"id":"B2","family":"Signika","gf":"Signika:wght@400;500;600","css":"\"Signika\", \"Trebuchet MS\", Arial, sans-serif","why":"Soft corners and a little more weight, warmer and easy to read at small sizes on a phone."},
+ {"id":"B3","family":"Open Sans","gf":"Open+Sans:wght@400;500;600","css":"\"Open Sans\", \"Helvetica Neue\", Arial, sans-serif","why":"Close to the small plain line under the name in their logo, so it would sit well beside the logo later."}
+],
+"c":[
+ {"id":"C1","name":"Red bone and black spots","vars":{"--color-primary":"#B5151C","--color-on-primary":"#FFFFFF","--color-accent":"#1D1B1F","--color-on-accent":"#FFFFFF","--color-heading":"#1D1B1F","--color-text":"#3A363D","--color-muted":"#5B5661","--color-page":"#FFFFFF","--color-tint":"#EAF0FB","--color-line":"#CFD9EC","--color-on-hero":"#1D1B1F","--hero-overlay":"rgb(0 0 0 / 0)","--color-hero":"#FFFFFF","--color-spot":"#1D1B1F","--color-frame":"#B5151C","--color-star":"#B5151C"},"why":"The logo’s red bone and black paws on the white of the shopfront, with the pale blue of the front desk behind every other section."},
+ {"id":"C2","name":"Front desk blue","vars":{"--color-primary":"#2C3F86","--color-on-primary":"#FFFFFF","--color-accent":"#F6CF36","--color-on-accent":"#1E1A07","--color-heading":"#1B2750","--color-text":"#323B58","--color-muted":"#53597A","--color-page":"#FFFFFF","--color-tint":"#EDF1FC","--color-line":"#CBD5F0","--color-on-hero":"#1B2750","--hero-overlay":"rgb(0 0 0 / 0)","--color-hero":"#CFDBF8","--color-spot":"#1B2750","--color-frame":"#FFFFFF","--color-star":"#2C3F86"},"why":"The periwinkle blue painted on their reception counters, with a button in the yellow of the dryers on the salon floor."},
+ {"id":"C3","name":"Green bandana","vars":{"--color-primary":"#24421E","--color-on-primary":"#FFFFFF","--color-accent":"#6CC93B","--color-on-accent":"#13240C","--color-heading":"#1B3016","--color-text":"#36432F","--color-muted":"#54614C","--color-page":"#FFFFFF","--color-tint":"#F0F7E9","--color-line":"#D2E2C5","--color-on-hero":"#1B3016","--hero-overlay":"rgb(0 0 0 / 0)","--color-hero":"#E3F3D5","--color-spot":"#24421E","--color-frame":"#6CC93B","--color-star":"#3F7A22"},"why":"The bright green bandana on the Pomeranian in their Google photos, over a dark leaf green. The boldest and least expected of the three."}
+]}
+</script>
+<script>
+// Review-page style switcher. Does nothing unless the URL has ?h=, &b= or &c= (values 1-3).
+(function () {
+  var q = new URLSearchParams(location.search);
+  if (!q.has("h") && !q.has("b") && !q.has("c")) return;
+  var opts = JSON.parse(document.getElementById("style-options").textContent);
+  function pick(list, key) { var n = parseInt(q.get(key), 10); return list[(n >= 1 && n <= list.length) ? n - 1 : 0]; }
+  var h = pick(opts.h, "h"), b = pick(opts.b, "b"), c = pick(opts.c, "c");
+  var link = document.createElement("link");
+  link.rel = "stylesheet";
+  link.href = "https://fonts.googleapis.com/css2?family=" + h.gf + "&family=" + b.gf + "&display=swap";
+  document.head.appendChild(link);
+  var root = document.documentElement.style, vars = Object.assign({}, h.vars || {}, c.vars);
+  Object.keys(vars).forEach(function (k) { root.setProperty(k, vars[k]); });
+  root.setProperty("--font-heading", h.css);
+  root.setProperty("--font-body", b.css);
+})();
+</script>
+</body>
+</html>
