@@ -1,6 +1,6 @@
 # Prospect: UltiMutts
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/ultimutts/
 
@@ -145,57 +145,75 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Kanit 700 (H1, wordmark) / 600 (other headings), tracking -0.02em
+- Body font in use: Encode Sans 400, 500, 600
+- Colors in use: primary #123F9B, accent #FFD21F (heading #0D2357, text #2C3850, tint #ECF4FC). Source: palette C1
+- Corner radius: 6px
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is a 200px running-dog mark, reference only)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Kanit 700/600 | Squared, sporty letters like the name on a team jersey, sturdy enough to hold up against a bright photo.   H2: Big Shoulders Display 800/700 | Tall, narrow stadium-sign letters, the loudest and most athletic of the three.   H3: Archivo Black 400 | One heavy, plain weight for a cleaner, more architectural look that suits the modern building.
+- B1: Encode Sans 400/500/600 | Wide, open letters with squared curves that echo Kanit and stay easy to read on a phone.   B2: Urbanist 400/500/600 | Round and light on its feet, a friendlier contrast to a tall or heavy headline.   B3: Archivo 400/500/600 | The everyday partner of Archivo Black: compact, plain and businesslike.
+- C1 Sky and lobby yellow: primary #123F9B, accent #FFD21F (text on it #1A1B10), heading #0D2357, text #2C3850, muted #53617C, page #FFFFFF, tint #ECF4FC, line #CFDDEE, overlay rgb(18 63 155 / 0.74) | The deep blue sky over the yard, with a button in the yellow of the lobby sign and the playroom wall.
+- C2 Building and pool: primary #262C34, accent #62C4F3 (text on it #0B212E), heading #1C2128, text #363E48, muted #5A6470, page #FFFFFF, tint #EEF3F6, line #D3DCE3, overlay rgb(38 44 52 / 0.7) | Charcoal from the front of the building, with a button in the painted blue of the bone pool.
+- C3 Canopy and play ramp: primary #0B4C5A, accent #CF2027 (text on it #FFFFFF), heading #083945, text #28434A, muted #4C666D, page #FFFFFF, tint #E9F4F4, line #C8DEDF, overlay rgb(11 76 90 / 0.75) | Teal from the shade canopy with the red of the play ramps and the yard's fire hydrant.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md. Hero text was also measured on a pure white stand-in photo with the overlay at 320 to 1920px in all three combos (4.7 or better).
+- Header options also set --case-h1, --h1-scale and --h-scale (uppercase headline and larger sizes for Big Shoulders Display, slightly smaller sizes for Archivo Black).
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Dog daycare, boarding and a bone-shaped pool in McKinney
+- Subhead: A shaded turf yard, indoor play space and live video of your dog, on Alma Road.
+- Hero image: web/hero-bone-pool-yard.jpg (from photos/01-bone-pool-outdoor-yard.jpg, Google, 1620px, kept at source size). Composition: full-width photo. The sky fades up into the primary color behind the nav and copy, the overlay ends above the pool so the bone shape stays clear, and the Google rating stands on the bottom edge as a solid tab. On phones the photo sits under the copy.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: McKinney, Allen, Frisco, Plano (Yelp service area; 75002 is Allen, duplicates removed, home city first)
+- Testimonials on page (1 to 2): "My dog Brodie loves going here. He is always super excited every time we pull into the parking lot. The staff is sweet, Darian is wonderful, and Brodie comes home super tired from a great day of playing with his friends!" - Kirby O. (Google); "UltiMutts has been our go to dog care for our pup Kittu. Kittu loves being here, and the staff is very caring. Live video makes it very easy to know what the pup is doing, and the staff ensures every pup is attended to. 5 stars to this place." - Lakshmikishore N. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: UltiMutts (display name repeated; no legal name found)
+- License line: MISSING
+- Email: info@ultimuttsmckinney.com (Facebook, confirmed match; Google has none)
+- Thumbtack: none found
+- Trust stat 2: MISSING (no Yelp "Established in"; Yelp rating is 3.8, under the 4.5 cutoff)
+- Trust stat 3: MISSING
+- Hours on page: Mon-Thu 7 AM-7 PM, Sat-Sun 9 AM-5 PM (Google). Friday is left blank on purpose: Google's "Closed" looks like a Christmas Day override, so the page says nothing about Friday.
+- Social links: Facebook and Google. The Yelp icon is left off because the Yelp rating is 3.8.
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog Daycare & Boarding in McKinney, TX | UltiMutts
+- Page description: Dog daycare, boarding and grooming at 4601 Alma Rd in McKinney, TX, with a turf yard and a bone-shaped dog pool. Call (469) 631-0291.
+- Services heading: A place to play | while you’re out
+- Services on page: 1. Day boarding 2. Playcare 3. Playdates 4. Dog matching (first four of the pack list, in order)
+- Service blurbs: 1. Leave your dog for the day and check in on the cameras. (Google reviews 2 and 7) 2. Group play on the turf yard, with ramps to climb and shade to rest in. (Google and Facebook photos) 3. Time to run around with other dogs in the yard. (Facebook photos) 4. Help finding your dog the right playmates. (plain reading of the Google tag "Dog matching"; confirm with the owner)
+- About heading: 14,000 square feet, purpose-built for play
+- About body: UltiMutts is a dog daycare, boarding and grooming center in McKinney. Inside, the building has hospital-grade fresh air exchange, seamless nonabsorbent floors, insulated ceilings and walls, and 24/7 video monitoring. Outside, there’s a walled turf yard with a shade canopy, play ramps and a pool shaped like a bone. (Google owner description in Research notes; Google photos of the yard)
+- Footer tagline: Dog daycare, boarding and grooming on Alma Road in McKinney, TX.
+- FAQ 1: Can I check on my dog while I’m away? | Yes. There’s live video, so you can look in on your dog while you’re out. (Google reviews 2 and 7)
+- FAQ 2: Do you groom dogs too? | Yes. UltiMutts does grooming as well as daycare and boarding. (Google owner description, Facebook)
+- FAQ 3: Is there a pool for the dogs? | Yes. The outdoor yard has a dog pool in the shape of a bone. (Google tag and photo)
+- FAQ 4: Are you open on weekends? | Yes. Saturday and Sunday hours are 9 AM to 5 PM. (Google hours)
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/g-boarding-suites.jpg (photos/02) | A row of dog suites with glass doors inside UltiMutts 2. web/fb-four-dogs-playcare.jpg (fb-photos/06) | Four dogs together on the turf in front of a red play ramp 3. web/fb-dogs-playing-turf.jpg (fb-photos/04) | A tan dog and a curly white dog walking side by side on the turf 4. web/y-two-dogs-turf.jpg (yelp-photos/01) | A white dog and a black, tan and white dog on the turf, both looking up
+- About: web/g-building-twilight.jpg (photos/05) | The front of the UltiMutts building at dusk, with the lit running-dog sign above the entrance
+- Gallery, up to 6: web/y-staff-dog-pack-ramps.jpg (yelp-photos/11), web/g-groomed-aussie.jpg (photos/07), web/fb-spaniel-turf.jpg (fb-photos/14), web/g-lobby.jpg (photos/04), web/fb-golden-smiling.jpg (fb-photos/13), web/y-staff-four-dogs.jpg (yelp-photos/14) | Dogs and staff at UltiMutts in McKinney (each photo has its own alt text on the page)
+- Hero image description: The UltiMutts outdoor yard: a blue bone-shaped pool set in green turf, with a shade canopy and play ramps behind it
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: They have a website, but it's a dated template. The homepage shows the same four testimonials twice in a row, the Facebook link goes to an old address that hits a login wall, the WhatsApp link uses a different number ((972) 984-0134) than the business phone, booking sends people off to a separate Gingr portal, the gallery is sparse with no captions, there are no prices on the homepage, and Google still links to the insecure http:// version. The best thing they have, the bone-shaped pool, deserves to be the first thing people see.
+- Hook to open with: "You've got a bone-shaped pool and 4.8 stars from 194 Google reviews. This page puts both on the first screen, and your current homepage shows the same four testimonials twice." Backup: "You showed up in 1,204 Yelp searches. Here's what those people could land on."
+- Questions to ask in person:
+  - Google shows you as closed on Fridays. Is that just Christmas Day? Yelp and your website say 7 AM to 7 PM, and the mockup leaves Friday blank until you confirm.
+  - Is Carol still the owner? (A Yelp reply from August 2023 is signed "Carol, Owner.") Would you like the owner on the About section?
+  - Is 2nd Family Dogs also yours? The Yelp replies come from an account named "2nd F." Should the two sites link to each other or stay separate?
+  - The Yelp rating is 3.8 from 17 reviews against 4.8 on Google, so the mockup leaves Yelp off. OK with that?
+  - What do "Playcare", "Playdates" and "Dog matching" mean to you, and which services should lead? They're tags on Google, which has no Services list for you. Overnight boarding and grooming would make strong cards.
+  - Do you still offer dog behavior training? It's a Google tag, but it's not on the mockup.
+  - The sign says "Canine Social & Wellness Centre." Should the site use that line?
+  - Is the live video open to every customer, and is it in the app?
+  - Is (972) 984-0134 on WhatsApp still yours?
+  - Can we get the running-dog logo as a vector or large PNG? The only copy we found is 200px.
