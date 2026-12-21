@@ -1,6 +1,6 @@
 # Prospect: The Purrrfect Lounge
 
-Status: BUILT
+Status: QA IN PROGRESS
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/the-purrrfect-lounge/
 

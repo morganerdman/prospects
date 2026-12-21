@@ -1,6 +1,6 @@
 # Prospect: Fur Friends Pet Salon
 
-Status: BUILT
+Status: QA IN PROGRESS
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/fur-friends-pet-salon/
 

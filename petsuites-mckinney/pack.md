@@ -1,6 +1,6 @@
 # Prospect: PetSuites McKinney
 
-Status: BUILT
+Status: QA IN PROGRESS
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/petsuites-mckinney/
 
