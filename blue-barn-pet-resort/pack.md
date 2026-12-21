@@ -1,6 +1,6 @@
 # Prospect: Blue Barn Pet Resort
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/blue-barn-pet-resort/
 
@@ -145,57 +145,78 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Gilda Display 400, tracking -0.012em
+- Body font in use: Manrope 400, 500, 600
+- Colors in use: primary #234A70, accent #F5BE86, barn wall #2C5882 (heading #16314D, text #2F3D4B, tint #EDF3F8). Source: palette C1
+- Corner radius: 3px
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is a 993px B/B monogram, reference only)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Gilda Display 400 | An elegant serif with the same fine strokes as the B/B monogram in their logo, so the name reads as a resort.   H2: Fjalla One 400 | Sturdy, narrow letters like a painted sign on the side of a barn.   H3: Montserrat 700/600 | Wide, plain letters close to the BLUE BARN line in their logo, for a clean and modern look.
+- B1: Manrope 400/500/600 | Clean and open, easy to read on a phone and a calm partner to a fine serif.   B2: Inria Serif 400/700 | A crisp book serif that gives the page a slower, more personal voice.   B3: Raleway 400/500/600 | Light and stylish with wide round letters, the dressiest of the three.
+- C1 Barn siding and apricot: primary #234A70, accent #F5BE86 (text on it #2B1A0A), heading #16314D, text #2F3D4B, muted #55636F, page #FFFFFF, tint #EDF3F8, line #CEDAE5, barn wall #2C5882 (text on it #FFFFFF), roof trim #1B2126, sky #DCEAF6, overlay rgb(9 28 48 / 0.34) | The painted blue of the barn itself, with a button in the apricot of the doodles and the gravel path.
+- C2 White door and pink ball: primary #24292E, accent #C22A60 (text on it #FFFFFF), heading #1D2226, text #3A4248, muted #5B656C, page #FFFFFF, tint #F1F4F6, line #D5DCE1, barn wall #DFE8EF (text on it #1D2226), roof trim #24292E, sky #FFFFFF, overlay rgb(36 60 82 / 0.17) | A lighter, quieter barn: the soft black and white of their logo and front door, with a button the pink of the ball in the yard.
+- C3 Summer yard and tennis ball: primary #1E4A32, accent #DDEB5C (text on it #1B2A0E), heading #163A27, text #2E4237, muted #51645A, page #FFFFFF, tint #EFF6EA, line #D0DFCE, barn wall #9CC8E6 (text on it #10301F), roof trim #163A27, sky #EAF5D8, overlay rgb(14 58 84 / 0.22) | The barn on a bright day, with green from the lawn and a tennis-ball yellow button.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md. The barn in the hero stays some shade of blue in all three palettes, because of the name. Each palette also sets --wall, --rib, --eave and --sky for the hero, and --hero-overlay is the shadow line under each row of siding (hero text passes 4.5:1 on the wall and on the full-strength shadow line).
+- Header options also set --h1-scale and --h-scale so all three fonts land at a similar size.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Dog and cat boarding at the blue barn in Princeton
+- Subhead: A fenced yard to play in, and photos of your pet sent to you while you’re away.
+- Hero image: web/hero-doodle-barn.jpg (from photos/google-08.jpg, Google, cropped to leave out the photographer's shadow, 1240px). Composition: the whole hero is the front of the barn, with a low roof line and dark trim across the top, blue metal siding behind the copy, and the yard photo standing in a white-trimmed barn door at the right. On phones the door stands under the copy.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Princeton, McKinney, Farmersville, Lowry Crossing (no published service area, so these are the home city and nearby cities; confirm with the owner)
+- Testimonials on page (1 to 2): "Finding Blue Barn Pet Resort so close to home in Princeton was truly a blessing. I cannot express how grateful we are for Joelle and her outstanding attention and love she showed our Caesar, an 11 year old Lab. From the daily photos to the frequent updates kept our hearts at ease on vacation. Joelle, took on his interesting feeding schedule and habits to make Caesar feel so welcome, comfortable and loved. We Highly recommend this wonderful facility to look after your furry loved ones anytime!!" - Andrew B. (Google); "We boarded our cats, and they were well taken care of. I received pictures several times a day showing how they were doing. Joelle played with them and made them feel very comfortable. Joelle made everything so easy for us and for our fur-babies. Would definitely choose to board here again." - Gossamer K. (Google)
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: Blue Barn Pet Resort (display name repeated; no legal name found)
+- License line: MISSING
+- Email: bluebarnpetresort@yahoo.com (Facebook, confirmed match, and their website; Google has none)
+- Thumbtack: none found
+- Trust stat 2: MISSING (no Yelp listing)
+- Trust stat 3: MISSING
+- Address on page: 4033 FM 546 (Google and website). Facebook says 4043, but the number plate on the barn in google-08.jpg reads 4033.
+- Hours on page: Mon-Fri 7 AM-6:30 PM, Sat 9 AM-6:30 PM (Google and website agree). Sunday is left blank on purpose because Google and the website disagree, and the FAQ asks people to call for Sunday times.
+- Social links: Facebook (the profile.php page, not the unrelated California page) and Google. No Yelp listing, so no Yelp icon.
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog & Cat Boarding in Princeton, TX | Blue Barn Pet Resort
+- Page description: Dog and cat boarding at 4033 FM 546 in Princeton, TX, with a fenced play yard and photo updates while you’re away. Call (214) 843-7992.
+- Services heading: Good company | while you’re away
+- Services on page: 1. Dog care 2. Pet boarding (the whole pack list, in order; two cards)
+- Service blurbs: 1. Playtime in the fenced yard, with grass to run on, slides to climb and toys to chase. (Google review 7, Google and Facebook photos) 2. Overnight stays for dogs and cats. We’ll send photos and updates so you know how they’re doing. (Google reviews 3, 5, 6, 7, 8, 10)
+- About heading: Yes, the barn really is blue
+- About body: Blue Barn Pet Resort boards dogs and cats on FM 546 in Princeton, and does doggie daycare too. Outside there’s a fenced grass yard with slides, a playhouse and tennis balls to chase. Our reviewers often mention the daily photos and updates, and several of them thank Joelle by name. (Facebook description, Google reviews 3, 5 and 8, Google review tags, photos)
+- Footer tagline: Dog and cat boarding on FM 546 in Princeton, TX.
+- FAQ 1: Will I hear how my pet is doing? | Yes. We’ll send you photos and updates during the stay. It’s one of the things our Google reviewers mention most. (Google reviews and tags)
+- FAQ 2: Do you board cats? | Yes. Cats are welcome to stay as well as dogs. (Google review 8)
+- FAQ 3: Can my dog come for a visit first? | Yes. If your dog gets nervous away from home, a short visit is a good way to see how they do. Call (214) 843-7992 to set one up. (Google review 10)
+- FAQ 4: What time can I drop off or pick up? | We’re open Monday to Friday from 7 AM to 6:30 PM, and Saturday from 9 AM to 6:30 PM. Please call for Sunday times. (Google hours)
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/fb-two-dogs-playhouse.jpg (fb-photos/fb-07) | A tall black dog and a brown and white pointer beside a play slide in the fenced yard 2. web/g-welcome-cleo.jpg (photos/google-06) | A curly tan dog sitting next to a chalkboard that reads Welcome to Blue Barn Pet Resort, Cleo
+- About: web/fb-hound-blue-barn.jpg (fb-photos/fb-20) | A tan and white dog standing in the yard in front of the blue barn and its white door
+- Gallery, up to 6: web/g-doodle-leaping.jpg (photos/google-07), web/g-tan-dog-smiling.jpg (photos/google-02), web/g-doodle-bandana.jpg (photos/google-01), web/fb-aussie.jpg (fb-photos/fb-14), web/fb-merle-walking.jpg (fb-photos/fb-17), web/fb-pointer.jpg (fb-photos/fb-02) | Dogs in the yard at Blue Barn Pet Resort (each photo has its own alt text on the page)
+- Hero image description: A white doodle on its hind legs in the grass, watching a tennis ball in the air in front of the blue barn
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: They have a website, but the hero photo is broken, so visitors see a broken-image icon at the top. The home page still features a February 2024 construction update, which reads as if they haven't opened yet. It tells people to download the app but never links to it, and the phone number and email can't be tapped. The Instagram icon goes to Instagram's own front page, and one Facebook link goes to a different Blue Barn Pet Resort in California. The customer quotes don't mention the 5.0 Google rating, and the address and hours are only on the contact page. There's no Yelp listing.
+- Hook to open with: "You have a perfect 5.0 on Google, and your barn really is blue. This page puts both on the first screen. Your current home page has a broken photo there, and a post about the building going up in 2024."
+- Questions to ask in person:
+  - What are your Sunday hours? Google says 12 to 4 PM and your website says 10 to 12 and 2 to 4. The mockup leaves Sunday blank until you confirm.
+  - Is 4033 FM 546 right? Facebook says 4043, but the plate on your barn looks like 4033, so the mockup uses that.
+  - Did you know a Facebook link on your home page goes to a pet sitter in Apple Valley, California? A December 2024 Facebook post also has your phone number as 224 instead of 214.
+  - Joelle, are you the owner, and did you teach in Princeton ISD? Reviewers mention both, along with living on the property. Would you like that in the About section? The mockup only uses your first name, from the reviews.
+  - Have you claimed your Google listing? It looks unclaimed. It has no services list, and none of the 22 reviews has a reply.
+  - Which services should lead? Google only has the tags "dog care" and "pet resort", so the mockup has two cards. Your website lists doggie day care and three suites (Standard, Deluxe, Executive), which would make strong cards, and do you want prices shown?
+  - Do you do a meet and greet before every first stay? Your website says it's required, so we could add it to the FAQ.
+  - Can you send the App Store and Google Play links, so the page can point people to the app?
+  - Which cities do your customers come from? The mockup lists Princeton, McKinney, Farmersville and Lowry Crossing.
+  - Is anyone still posting on Facebook? The newest post we found is from December 2024. Do you have an Instagram?
+  - Do you have photos of the suites or of cats staying with you? Every photo we found is of a dog, mostly in the yard.
+  - Can we get the B/B logo as a vector or large PNG?

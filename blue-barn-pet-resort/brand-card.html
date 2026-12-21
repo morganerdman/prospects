@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | Blue Barn Pet Resort</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Gilda+Display&family=Fjalla+One&family=Montserrat:wght@600;700&family=Manrope:wght@400;500;600&family=Inria+Serif:wght@400;700&family=Raleway:wght@400;500;600&display=swap");
+:root {
+  --color-primary: #234A70;
+  --color-on-primary: #FFFFFF;
+  --color-accent: #F5BE86;
+  --color-on-accent: #2B1A0A;
+  --color-heading: #16314D;
+  --color-text: #2F3D4B;
+  --color-muted: #55636F;
+  --color-page: #FFFFFF;
+  --color-tint: #EDF3F8;
+  --color-line: #CEDAE5;
+  --color-on-hero: #FFFFFF;
+  --hero-overlay: rgb(9 28 48 / 0.34);
+  --wall: #2C5882;
+  --rib: rgb(255 255 255 / 0.07);
+  --eave: #1B2126;
+  --sky: #DCEAF6;
+  --radius: 3px;
+  --font-heading: "Gilda Display", Georgia, serif;
+  --font-body: "Manrope", "Helvetica Neue", Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-page); color: var(--color-text); font: 400 1rem/1.5 var(--font-body); -webkit-font-smoothing: antialiased; font-synthesis-weight: none; font-variant-numeric: lining-nums; }
+h1, h2, h3, p { margin: 0; }
+.wrap { width: min(100% - 40px, 1040px); margin-inline: auto; }
+header { padding-block: 48px; background: var(--color-primary); color: var(--color-on-primary); }
+header h1 { font: 400 3.25rem/1.05 var(--font-heading); letter-spacing: -0.012em; }
+header p { max-width: 66ch; margin-top: 12px; }
+main { display: grid; gap: 48px; padding-block: 48px 72px; }
+section { display: grid; gap: 16px; }
+h2 { color: var(--color-heading); font: 400 2.125rem/1.15 var(--font-heading); letter-spacing: -0.02em; }
+.opt { display: grid; gap: 10px; padding: 20px 0; border-top: 1px solid var(--color-line); }
+.opt.default { border-top: 4px solid var(--color-accent); }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.meta b { color: var(--color-heading); font-weight: 600; }
+.tag { padding: 3px 9px; border-radius: 2px; background: var(--color-accent); color: var(--color-on-accent); font-size: 0.8125rem; font-weight: 600; }
+.why { max-width: 70ch; color: var(--color-muted); font-size: 0.9375rem; }
+.sample-h { color: var(--color-heading); line-height: 1.05; }
+.name-b { color: var(--color-heading); font-size: 1.5rem; font-weight: 600; line-height: 1.2; }
+.sample-b { max-width: 64ch; font-size: 1.0625rem; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px; }
+.sw { display: grid; gap: 3px; color: var(--color-muted); font-size: 0.8125rem; }
+.sw i { display: block; height: 52px; border: 1px solid rgb(0 0 0 / 0.1); border-radius: var(--radius); }
+.sw code { color: var(--color-heading); font: 500 0.8125rem/1.2 var(--font-body); }
+.strip { padding: 18px; border-radius: var(--radius); }
+.btn { display: inline-flex; align-items: center; min-height: 50px; padding: 12px 22px; border-radius: var(--radius); font-weight: 600; font-size: 0.9375rem; }
+.demo { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(260px, 300px)); align-items: start; padding: 24px; border-radius: var(--radius); background: var(--color-tint); }
+.demo .btn { justify-self: start; background: var(--color-accent); color: var(--color-on-accent); }
+.card img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 58%; border-radius: var(--radius); }
+.card h3 { margin: 15px 0 6px; color: var(--color-heading); font: 400 1.75rem/1.2 var(--font-heading); }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Blue Barn Pet Resort</h1>
+  <p>Brand card for the home page mockup. The defaults are H1 + B1 + C1. Radius is 3px, nearly square like the trim on the barn. There is no logo file yet, so the name is set as a wordmark in the header font. The signature is the hero: the whole panel is the front of the barn, with a low roof line, blue siding, and the yard photo standing in a white-trimmed barn door.</p>
+</div></header>
+<main class="wrap">
+  <section>
+    <h2>Header fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>H1 Gilda Display 400</b><span class="tag">Default</span></div>
+      <p class="sample-h" style="font-family:'Gilda Display', Georgia, serif;font-weight:400;letter-spacing:-0.012em;font-size:clamp(2.5rem,8vw,4rem)">Blue Barn Pet Resort</p>
+      <p class="why">An elegant serif with the same fine strokes as the B/B monogram in their logo, so the name reads as a resort.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H2 Fjalla One 400</b></div>
+      <p class="sample-h" style="font-family:'Fjalla One', 'Arial Narrow', Arial, sans-serif;font-weight:400;letter-spacing:0em;font-size:clamp(2.5rem,8vw,3.875rem)">Blue Barn Pet Resort</p>
+      <p class="why">Sturdy, narrow letters like a painted sign on the side of a barn.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H3 Montserrat 700 / 600</b></div>
+      <p class="sample-h" style="font-family:'Montserrat', 'Helvetica Neue', Arial, sans-serif;font-weight:700;letter-spacing:-0.025em;font-size:clamp(2rem,6.6vw,3.25rem)">Blue Barn Pet Resort</p>
+      <p class="why">Wide, plain letters close to the BLUE BARN line in their logo, for a clean and modern look.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Body fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>B1 Manrope 400 / 500 / 600</b><span class="tag">Default</span></div>
+      <p class="name-b" style="font-family:'Manrope', 'Helvetica Neue', Arial, sans-serif">Blue Barn Pet Resort</p>
+      <p class="sample-b" style="font-family:'Manrope', 'Helvetica Neue', Arial, sans-serif">Outside there’s a fenced grass yard with slides, a playhouse and tennis balls to chase. Call (214) 843-7992.</p>
+      <p class="why">Clean and open, easy to read on a phone and a calm partner to a fine serif.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B2 Inria Serif 400 / 700</b></div>
+      <p class="name-b" style="font-family:'Inria Serif', Georgia, serif">Blue Barn Pet Resort</p>
+      <p class="sample-b" style="font-family:'Inria Serif', Georgia, serif">Outside there’s a fenced grass yard with slides, a playhouse and tennis balls to chase. Call (214) 843-7992.</p>
+      <p class="why">A crisp book serif that gives the page a slower, more personal voice.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B3 Raleway 400 / 500 / 600</b></div>
+      <p class="name-b" style="font-family:'Raleway', 'Helvetica Neue', Arial, sans-serif">Blue Barn Pet Resort</p>
+      <p class="sample-b" style="font-family:'Raleway', 'Helvetica Neue', Arial, sans-serif">Outside there’s a fenced grass yard with slides, a playhouse and tennis balls to chase. Call (214) 843-7992.</p>
+      <p class="why">Light and stylish with wide round letters, the dressiest of the three.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Color palettes</h2>
+    <div class="opt default">
+      <div class="meta"><b>C1 Barn siding and apricot</b><span class="tag">Default</span></div>
+      <div class="swatches"><div class="sw"><i style="background:#234A70"></i><code>#234A70</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#F5BE86"></i><code>#F5BE86</code>accent</div><div class="sw"><i style="background:#2B1A0A"></i><code>#2B1A0A</code>on-accent</div><div class="sw"><i style="background:#16314D"></i><code>#16314D</code>heading</div><div class="sw"><i style="background:#2F3D4B"></i><code>#2F3D4B</code>text</div><div class="sw"><i style="background:#55636F"></i><code>#55636F</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#EDF3F8"></i><code>#EDF3F8</code>tint</div><div class="sw"><i style="background:#CEDAE5"></i><code>#CEDAE5</code>line</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-hero</div><div class="sw"><i style="background:#2C5882"></i><code>#2C5882</code>barn wall</div><div class="sw"><i style="background:#1B2126"></i><code>#1B2126</code>roof trim</div><div class="sw"><i style="background:#DCEAF6"></i><code>#DCEAF6</code>sky</div></div>
+      <div class="strip" style="background:#2C5882;border-top:10px solid #1B2126;color:#FFFFFF"><span class="btn" style="background:#F5BE86;color:#2B1A0A">Get Free Quote</span> &nbsp; <span class="btn" style="background:#234A70;color:#FFFFFF">Call (214) 843-7992</span></div>
+      <p class="why">The painted blue of the barn itself, with a button in the apricot of the doodles and the gravel path. Siding shadow (hero overlay): rgb(9 28 48 / 0.34).</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C2 White door and pink ball</b></div>
+      <div class="swatches"><div class="sw"><i style="background:#24292E"></i><code>#24292E</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#C22A60"></i><code>#C22A60</code>accent</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-accent</div><div class="sw"><i style="background:#1D2226"></i><code>#1D2226</code>heading</div><div class="sw"><i style="background:#3A4248"></i><code>#3A4248</code>text</div><div class="sw"><i style="background:#5B656C"></i><code>#5B656C</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#F1F4F6"></i><code>#F1F4F6</code>tint</div><div class="sw"><i style="background:#D5DCE1"></i><code>#D5DCE1</code>line</div><div class="sw"><i style="background:#1D2226"></i><code>#1D2226</code>on-hero</div><div class="sw"><i style="background:#DFE8EF"></i><code>#DFE8EF</code>barn wall</div><div class="sw"><i style="background:#24292E"></i><code>#24292E</code>roof trim</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>sky</div></div>
+      <div class="strip" style="background:#DFE8EF;border-top:10px solid #24292E;color:#1D2226"><span class="btn" style="background:#C22A60;color:#FFFFFF">Get Free Quote</span> &nbsp; <span class="btn" style="background:#24292E;color:#FFFFFF">Call (214) 843-7992</span></div>
+      <p class="why">A lighter, quieter barn: the soft black and white of their logo and front door, with a button the pink of the ball in the yard. Siding shadow (hero overlay): rgb(36 60 82 / 0.17).</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C3 Summer yard and tennis ball</b></div>
+      <div class="swatches"><div class="sw"><i style="background:#1E4A32"></i><code>#1E4A32</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#DDEB5C"></i><code>#DDEB5C</code>accent</div><div class="sw"><i style="background:#1B2A0E"></i><code>#1B2A0E</code>on-accent</div><div class="sw"><i style="background:#163A27"></i><code>#163A27</code>heading</div><div class="sw"><i style="background:#2E4237"></i><code>#2E4237</code>text</div><div class="sw"><i style="background:#51645A"></i><code>#51645A</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#EFF6EA"></i><code>#EFF6EA</code>tint</div><div class="sw"><i style="background:#D0DFCE"></i><code>#D0DFCE</code>line</div><div class="sw"><i style="background:#10301F"></i><code>#10301F</code>on-hero</div><div class="sw"><i style="background:#9CC8E6"></i><code>#9CC8E6</code>barn wall</div><div class="sw"><i style="background:#163A27"></i><code>#163A27</code>roof trim</div><div class="sw"><i style="background:#EAF5D8"></i><code>#EAF5D8</code>sky</div></div>
+      <div class="strip" style="background:#9CC8E6;border-top:10px solid #163A27;color:#10301F"><span class="btn" style="background:#DDEB5C;color:#1B2A0E">Get Free Quote</span> &nbsp; <span class="btn" style="background:#1E4A32;color:#FFFFFF">Call (214) 843-7992</span></div>
+      <p class="why">The barn on a bright day, with green from the lawn and a tennis-ball yellow button. Siding shadow (hero overlay): rgb(14 58 84 / 0.22).</p>
+    </div>
+  </section>
+  <section>
+    <h2>Button and card at 3px radius</h2>
+    <div class="demo">
+      <article class="card"><img src="web/fb-two-dogs-playhouse.jpg" alt="A tall black dog and a brown and white pointer beside a play slide in the fenced yard"><h3>Dog care</h3><p>Playtime in the fenced yard, with grass to run on, slides to climb and toys to chase.</p></article>
+      <span class="btn">Get Free Quote</span>
+    </div>
+  </section>
+</main>
+</body>
+</html>
