@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | The Mutt Puddle (Allen)</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Unna:wght@700&family=Kaushan+Script&family=Amaranth:wght@700&family=Host+Grotesk:wght@400;500;600&family=Taviraj:wght@400;500;600&family=Palanquin:wght@400;500;600&display=swap");
+:root {
+  --color-primary: #1E2745;
+  --color-on-primary: #FFFFFF;
+  --color-accent: #2C4AA3;
+  --color-on-accent: #FFFFFF;
+  --color-heading: #1E2745;
+  --color-text: #353D55;
+  --color-muted: #575F78;
+  --color-page: #FFFFFF;
+  --color-tint: #EFF3FB;
+  --color-line: #D3DBEC;
+  --color-on-hero: #1E2745;
+  --hero-ground: #F5E48E;
+  --hero-overlay: rgb(222 186 62 / 0.3);
+  --color-star: #2C4AA3;
+  --radius: 14px;
+  --font-heading: "Unna", Georgia, "Times New Roman", serif;
+  --font-body: "Host Grotesk", "Helvetica Neue", Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-page); color: var(--color-text); font: 400 1rem/1.5 var(--font-body); -webkit-font-smoothing: antialiased; font-synthesis-weight: none; }
+h1, h2, h3, p { margin: 0; }
+.wrap { width: min(100% - 40px, 1040px); margin-inline: auto; }
+header { padding-block: 48px; background: var(--hero-ground); color: var(--color-on-hero); }
+header h1 { font: 700 3rem/1.05 var(--font-heading); letter-spacing: -0.02em; }
+header p { max-width: 66ch; margin-top: 12px; }
+main { display: grid; gap: 48px; padding-block: 48px 72px; }
+section { display: grid; gap: 16px; }
+h2 { color: var(--color-heading); font: 700 1.75rem/1.15 var(--font-heading); letter-spacing: -0.02em; }
+.opt { display: grid; gap: 10px; padding: 20px 0; border-top: 1px solid var(--color-line); }
+.opt.default { border-top: 4px solid var(--color-accent); }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.meta b { color: var(--color-heading); font-weight: 600; }
+.tag { padding: 3px 9px; border-radius: 3px; background: var(--color-accent); color: var(--color-on-accent); font-size: 0.8125rem; font-weight: 600; }
+.why { max-width: 70ch; color: var(--color-muted); font-size: 0.9375rem; }
+.sample-h { color: var(--color-heading); line-height: 1.05; }
+.name-b { color: var(--color-heading); font-size: 1.5rem; font-weight: 600; line-height: 1.2; }
+.sample-b { max-width: 64ch; font-size: 1.0625rem; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px; }
+.sw { display: grid; gap: 3px; color: var(--color-muted); font-size: 0.8125rem; }
+.sw i { display: block; height: 52px; border: 1px solid rgb(0 0 0 / 0.1); border-radius: var(--radius); }
+.sw code { color: var(--color-heading); font: 500 0.8125rem/1.2 var(--font-body); }
+.strip { padding: 18px; border-radius: var(--radius); }
+.btn { display: inline-flex; align-items: center; min-height: 50px; padding: 12px 22px; border-radius: var(--radius); font-weight: 600; font-size: 0.9375rem; }
+.demo { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(260px, 300px)); align-items: start; padding: 24px; border-radius: var(--radius); background: var(--color-tint); }
+.demo .btn { justify-self: start; background: var(--color-accent); color: var(--color-on-accent); }
+.card img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 12%; border-radius: var(--radius); }
+.card h3 { margin: 15px 0 6px; color: var(--color-heading); font: 700 1.375rem/1.2 var(--font-heading); }
+.strip { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.strip b { font: 700 1.375rem/1.2 var(--font-heading); }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>The Mutt Puddle</h1>
+  <p>Brand card for the Allen home page mockup. The defaults are H1 + B1 + C1. Radius is 14px, soft like a rounded trim. There is no logo file yet, so the name is set as a wordmark in the header font. The signature is the hero: a dog cut out of a photo taken from above, standing on the page and looking up at you, with a paw over the edge. It is set apart from the McKinney mockup on purpose (thin letters, lavender, framed photo there).</p>
+</div></header>
+<main class="wrap">
+  <section>
+    <h2>Header fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>H1 Unna 700</b><span class="tag">Default</span></div>
+      <p class="sample-h" style="font-family:'Unna', Georgia, 'Times New Roman', serif;font-weight:700;letter-spacing:-0.02em;font-size:clamp(2.25rem,8vw,3.5rem)">The Mutt Puddle</p>
+      <p class="why">A bold, curvy magazine serif. It gives the Allen shop a salon feel with a lot more punch than thin, elegant letters.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H2 Kaushan Script 400</b></div>
+      <p class="sample-h" style="font-family:'Kaushan Script', 'Brush Script MT', cursive;font-weight:400;letter-spacing:0em;font-size:clamp(2.25rem,8vw,3.5rem)">The Mutt Puddle</p>
+      <p class="why">A quick brush script, the closest of the three to the handwritten name in their poodle logo.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>H3 Amaranth 700</b></div>
+      <p class="sample-h" style="font-family:'Amaranth', 'Trebuchet MS', Arial, sans-serif;font-weight:700;letter-spacing:-0.01em;font-size:clamp(2.25rem,8vw,3.5rem)">The Mutt Puddle</p>
+      <p class="why">A sturdy sans with a few playful curls. The friendliest and the easiest to read from a distance.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Body fonts</h2>
+    <div class="opt default">
+      <div class="meta"><b>B1 Host Grotesk 400 / 500 / 600</b><span class="tag">Default</span></div>
+      <p class="name-b" style="font-family:'Host Grotesk', 'Helvetica Neue', Arial, sans-serif">The Mutt Puddle</p>
+      <p class="sample-b" style="font-family:'Host Grotesk', 'Helvetica Neue', Arial, sans-serif">Tell the groomer how you’d like your dog to look before the haircut starts. Call (972) 678-4727.</p>
+      <p class="why">Clean and open with a little warmth. Clear on a phone and calm next to a bold headline.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B2 Taviraj 400 / 500 / 600</b></div>
+      <p class="name-b" style="font-family:'Taviraj', Georgia, serif">The Mutt Puddle</p>
+      <p class="sample-b" style="font-family:'Taviraj', Georgia, serif">Tell the groomer how you’d like your dog to look before the haircut starts. Call (972) 678-4727.</p>
+      <p class="why">An open, light-footed serif for a page that reads more like a magazine.</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>B3 Palanquin 400 / 500 / 600</b></div>
+      <p class="name-b" style="font-family:'Palanquin', 'Trebuchet MS', Arial, sans-serif">The Mutt Puddle</p>
+      <p class="sample-b" style="font-family:'Palanquin', 'Trebuchet MS', Arial, sans-serif">Tell the groomer how you’d like your dog to look before the haircut starts. Call (972) 678-4727.</p>
+      <p class="why">A narrower sans with a slight pen-drawn feel. Softer than Host Grotesk and it fits more on a line.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Color palettes</h2>
+    <div class="opt default">
+      <div class="meta"><b>C1 Yellow room, blue flowers</b><span class="tag">Default</span></div>
+      <div class="swatches"><div class="sw"><i style="background:#1E2745"></i><code>#1E2745</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#2C4AA3"></i><code>#2C4AA3</code>accent</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-accent</div><div class="sw"><i style="background:#1E2745"></i><code>#1E2745</code>heading</div><div class="sw"><i style="background:#353D55"></i><code>#353D55</code>text</div><div class="sw"><i style="background:#575F78"></i><code>#575F78</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#EFF3FB"></i><code>#EFF3FB</code>tint</div><div class="sw"><i style="background:#D3DBEC"></i><code>#D3DBEC</code>line</div><div class="sw"><i style="background:#1E2745"></i><code>#1E2745</code>on-hero</div><div class="sw"><i style="background:#F5E48E"></i><code>#F5E48E</code>hero-ground</div><div class="sw"><i style="background:#2C4AA3"></i><code>#2C4AA3</code>star</div></div>
+      <div class="strip" style="background:#F5E48E;color:#1E2745"><b>The Mutt Puddle</b><span class="btn" style="background:#2C4AA3;color:#FFFFFF">Get Free Quote</span></div>
+      <p class="why">The butter-yellow wall in their grooming room, with a button in the blue of the flowered mat on the table. Shading at the bottom of the hero floor: rgb(222 186 62 / 0.3).</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C2 Gray floor, pink bandana</b></div>
+      <div class="swatches"><div class="sw"><i style="background:#29262D"></i><code>#29262D</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#B4115A"></i><code>#B4115A</code>accent</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-accent</div><div class="sw"><i style="background:#29262D"></i><code>#29262D</code>heading</div><div class="sw"><i style="background:#423E47"></i><code>#423E47</code>text</div><div class="sw"><i style="background:#625E68"></i><code>#625E68</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#F1F4F3"></i><code>#F1F4F3</code>tint</div><div class="sw"><i style="background:#D6DDDA"></i><code>#D6DDDA</code>line</div><div class="sw"><i style="background:#232026"></i><code>#232026</code>on-hero</div><div class="sw"><i style="background:#C5CECB"></i><code>#C5CECB</code>hero-ground</div><div class="sw"><i style="background:#B4115A"></i><code>#B4115A</code>star</div></div>
+      <div class="strip" style="background:#C5CECB;color:#232026"><b>The Mutt Puddle</b><span class="btn" style="background:#B4115A;color:#FFFFFF">Get Free Quote</span></div>
+      <p class="why">Straight from the hero photo: the cool gray salon floor, black fur, and a button in the hot pink splash on the bandana. Shading at the bottom of the hero floor: rgb(128 142 137 / 0.28).</p>
+    </div>
+    <div class="opt">
+      <div class="meta"><b>C3 Red satin bow</b></div>
+      <div class="swatches"><div class="sw"><i style="background:#5B0F1D"></i><code>#5B0F1D</code>primary</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-primary</div><div class="sw"><i style="background:#F7D27A"></i><code>#F7D27A</code>accent</div><div class="sw"><i style="background:#3A0A14"></i><code>#3A0A14</code>on-accent</div><div class="sw"><i style="background:#4E0D19"></i><code>#4E0D19</code>heading</div><div class="sw"><i style="background:#43313A"></i><code>#43313A</code>text</div><div class="sw"><i style="background:#6C565E"></i><code>#6C565E</code>muted</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>page</div><div class="sw"><i style="background:#FBF3EE"></i><code>#FBF3EE</code>tint</div><div class="sw"><i style="background:#EBD8D2"></i><code>#EBD8D2</code>line</div><div class="sw"><i style="background:#FFFFFF"></i><code>#FFFFFF</code>on-hero</div><div class="sw"><i style="background:#A3162B"></i><code>#A3162B</code>hero-ground</div><div class="sw"><i style="background:#A3162B"></i><code>#A3162B</code>star</div></div>
+      <div class="strip" style="background:#A3162B;color:#FFFFFF"><b>The Mutt Puddle</b><span class="btn" style="background:#F7D27A;color:#3A0A14">Get Free Quote</span></div>
+      <p class="why">The big red satin bows with gold edging that their dogs wear for photos. Red fills the hero and the button is gold. Shading at the bottom of the hero floor: rgb(70 4 16 / 0.35).</p>
+    </div>
+  </section>
+  <section>
+    <h2>Button and card at 14px radius</h2>
+    <div class="demo">
+      <article class="card"><img src="web/doodle-cream-coat.jpg" alt="Cream and white doodle with a neat, wavy coat, sitting on a couch"><h3>Doodle grooming</h3><p>Baths and haircuts for curly doodle coats.</p></article>
+      <span class="btn">Get Free Quote</span>
+    </div>
+  </section>
+</main>
+</body>
+</html>

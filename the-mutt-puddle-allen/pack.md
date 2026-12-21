@@ -1,6 +1,6 @@
 # Prospect: The Mutt Puddle (Allen)
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/the-mutt-puddle-allen/
 
@@ -186,57 +186,79 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Unna 700 (headline, headings, wordmark, stats), tracking -0.02em
+- Body font in use: Host Grotesk 400, 500, 600
+- Colors in use: primary #1E2745, accent #2C4AA3, hero floor #F5E48E (heading #1E2745, text #353D55, tint #EFF3FB). Source: palette C1
+- Corner radius: 14px
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is a 1080px line drawing of a poodle standing on the shop name, reference only)
+- Set apart from the McKinney mockup on purpose, since one owner may see both. McKinney: thin Tenor Sans, lavender, a framed photo with a puddle foot. Allen: heavy Unna, butter yellow and blue, a cut-out dog with no frame. No photo is used on both pages.
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Unna 700 | A bold, curvy magazine serif. It gives the Allen shop a salon feel with a lot more punch than thin, elegant letters.   H2: Kaushan Script 400 | A quick brush script, the closest of the three to the handwritten name in their poodle logo.   H3: Amaranth 700 | A sturdy sans with a few playful curls. The friendliest and the easiest to read from a distance.
+- B1: Host Grotesk 400/500/600 | Clean and open with a little warmth. Clear on a phone and calm next to a bold headline.   B2: Taviraj 400/500/600 | An open, light-footed serif for a page that reads more like a magazine.   B3: Palanquin 400/500/600 | A narrower sans with a slight pen-drawn feel. Softer than Host Grotesk and it fits more on a line.
+- C1 Yellow room, blue flowers: primary #1E2745, accent #2C4AA3 (text on it #FFFFFF), heading #1E2745, text #353D55, muted #575F78, page #FFFFFF, tint #EFF3FB, line #D3DBEC, hero text #1E2745 on hero floor #F5E48E, stars #2C4AA3, overlay rgb(222 186 62 / 0.3) | The butter-yellow wall in their grooming room, with a button in the blue of the flowered mat on the table.
+- C2 Gray floor, pink bandana: primary #29262D, accent #B4115A (text on it #FFFFFF), heading #29262D, text #423E47, muted #625E68, page #FFFFFF, tint #F1F4F3, line #D6DDDA, hero text #232026 on hero floor #C5CECB, stars #B4115A, overlay rgb(128 142 137 / 0.28) | Straight from the hero photo: the cool gray salon floor, black fur, and a button in the hot pink splash on the bandana.
+- C3 Red satin bow: primary #5B0F1D, accent #F7D27A (text on it #3A0A14), heading #4E0D19, text #43313A, muted #6C565E, page #FFFFFF, tint #FBF3EE, line #EBD8D2, hero text #FFFFFF on hero floor #A3162B, stars #A3162B, overlay rgb(70 4 16 / 0.35) | The big red satin bows with gold edging that their dogs wear for photos. Red fills the hero and the button is gold.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md, plus hero text on the hero floor at its lightest and darkest (lowest pair: C1 5.7, C2 5.7, C3 6.1). Hero text never sits on the photo or on primary, so check --color-on-hero against --hero-ground.
+- Palettes also set --hero-ground (the floor the dog stands on, also the nav and the About band) and --color-star. --hero-overlay is the soft shading at the bottom of that floor. Header options also set --h1-scale, --h-scale and --lh-h1 so the three fonts read at the same size.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Dog baths, trims and doodle cuts in Allen
+- Subhead: A women-owned grooming salon on East Stacy Road, right behind Ulta. (Yelp attribute "Women-owned"; "Behind Ulta" from the Facebook address)
+- Hero image: web/hero-pup-looking-up.webp (from photos/02-small-white-dog-with-black-tan-ears.jpg, Google, 1948px). Composition: the dog is cut out of the gray salon floor and stands on a floor in the brand color, looking up at the reader, with one paw stepping over the bottom edge onto the page. The shadow comes from the original photo. It is a 1000px WebP (127 KB) because JPEG can't be transparent. On phones the dog stands under the buttons with the two stats beside it.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Allen (Yelp's service area lists only Allen, TX)
+- Testimonials on page (1 to 2): Google review 7, Sandi R. (names the Allen shop); Google review 10, Allie S. (doodles, matches the Doodle grooming card). Both Google, quoted in full.
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: MISSING
+- License line: MISSING
+- Email: muttpuddleallen@gmail.com (Allen Facebook page, confirmed match; Google has none)
+- Thumbtack: none found
+- Trust stat 2: Since 2007 | our first year (Yelp "Established in: 2007")
+- Trust stat 3: MISSING (Yelp rating is 4.3, under the 4.5 minimum)
+- Social links: Facebook, Google and Yelp (4.3)
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog Grooming in Allen, TX | The Mutt Puddle
+- Page description: Dog baths, trims, doodle grooming and a self-wash at 190 E Stacy Rd in Allen, TX, right behind Ulta. Call (972) 678-4727.
+- Services heading: Baths and haircuts, | or wash your dog yourself
+- Services on page: first four of the pack list, in order (Dog bathing, Dog trim shown as "Dog trims", Doodle grooming, Self-wash). Final trim and Teeth cleaning don't fit in four cards; teeth cleaning is in the FAQ.
+- Service blurbs: 1. Your dog goes home clean and smelling good. (Google review 9, Yelp reviews 6 and 10) 2. Tell the groomer how you’d like your dog to look before the haircut starts. (Google review 1, Yelp review 2) 3. Baths and haircuts for curly doodle coats. (plain reading of the tag) 4. Rather do it yourself? Bring your dog in and wash them here. (plain reading of the tag)
+- About heading: We are completely dog obsessed (their own words, Yelp History)
+- About body: The Mutt Puddle is a women-owned pet salon in Allen. We wash dogs, trim them and groom doodles, and there’s a self-wash if you’d rather do the scrubbing. You’ll find us in Suite 1612 at 190 E Stacy Road, behind Ulta. (Yelp attribute; Google address and review tags; Facebook address)
+- Footer tagline: Dog grooming and self-wash in Allen, TX.
+- FAQ 1: When are you open? | Tuesday through Saturday 9 AM to 5 PM, and Sunday 10 AM to 5 PM. We’re closed on Monday. (Google hours, same on Yelp)
+- FAQ 2: Can I wash my dog myself? | Yes. There’s a self-wash at the salon. Call (972) 678-4727 before your first visit and we’ll tell you how it works. (Google tag "Self-wash")
+- FAQ 3: Do you clean dogs’ teeth? | Yes. Ask for a teeth cleaning when you request your quote. (Google tag "Teeth cleaning", Yelp review 9)
+- FAQ 4: Is it easy to get in the door? | Yes. There are no steps or stairs, the main entrance is ADA-compliant, and there’s accessible parking near it. (Yelp attributes)
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/bath-white-dog-flower-clips.jpg (yelp-photos/26) | Clean white dog with red and white flower clips by its ears, sitting on a grooming table in front of a yellow wall 2. web/trim-round-white-coat.jpg (photos/07) | White dog with a round, evenly trimmed head and a fluffy tail, sitting on a wood floor 3. web/doodle-cream-coat.jpg (photos/03) | Cream and white doodle with a neat, wavy coat, sitting on a couch 4. web/selfwash-golden-on-leash.jpg (photos/05) | Happy golden dog on a purple leash, standing on a gray floor next to a black and white striped chair
+- About: web/about-poodle-floral-mat.jpg (photos/01) | Apricot dog with a round haircut and its tongue out, sitting on a blue flowered mat in the salon
+- Gallery, up to 6: web/g-pomeranian.jpg (yelp-photos/24), web/g-small-dog-pink-flower.jpg (photos/08), web/g-yorkie-aqua-rug.jpg (yelp-photos/33), web/g-merle-dog-bandana.jpg (photos/06), web/g-white-poodle-trim.jpg (yelp-photos/18), web/g-dark-doodle-floral-mat.jpg (yelp-photos/35) | Six different dogs, each with its own alt text. The script "The Mutt Puddle" on some photos is the salon's own watermark.
+- Hero image description: Freshly groomed small white dog with black and tan ears and a pink, black and white bandana, looking straight up at you
+- Skipped on purpose: 13 Yelp photos that are identical to ones on the McKinney listing (01-03, 05-13, 22) and fb-photos/06, so the two shops don't share pictures; the rest of the Facebook set (all Christmas shots); yelp-photos/25 (heart graphic) and 30 (looks like two exposures joined down the middle of the face).
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: They have a modern website with online booking, so this is an upgrade pitch, not a "you have no site" pitch. The gaps: the button on the Allen page reads "Book Your Allen Apointment". The home page still has leftover text from another trade ("One Day Coordination - We ensure everything runs smoothly on your big day"). The Facebook and Instagram icons go to facebook.com and instagram.com, not to their pages. There are no hours, prices or service menu, FAQ and Privacy Policy aren't links, and Allen visitors land on a page shared with McKinney and have to pick the right phone number.
+- Hook to open with: "The booking button on your Allen page has a typo in the word appointment. Here's a page that's only about the Allen shop, with your hours, your number and your own dogs on it."
+- Second hook: "You showed up in 2,538 Yelp searches. This is where those people could land, with your 4.4 from 237 Google reviews on the first screen."
+- One owner, two locations: the McKinney mockup is in the-mutt-puddle-mckinney. The two look different on purpose. Show them together as two directions, or let the owner pick one look for both shops. Ask for Miriah P. (she signs Yelp replies as "OWNER"). Her name is not on the page.
+- Questions to ask in person:
+  - Are you Miriah, and do you own both the Allen and McKinney salons? One site with two location pages, or a page for each?
+  - Are you open every Sunday, 10 to 5? Google and Yelp say so, but a June 2025 Google review says the shop was closed on a Sunday afternoon.
+  - Yelp says 2007 for both shops. Did Allen open that year, or is that the year the business started?
+  - What's on your full service menu, with prices? Google only shows review tags, so the cards here are bathing, trims, doodles and self-wash. Do you still do teeth cleaning, nail trims and the blueberry facial?
+  - How does the self-wash work now? Your website says no appointment, first come first served, last wash an hour before closing. The page only says it exists.
+  - A few recent reviews mention add-on fees they didn't expect. Would a short price list on the page help?
+  - Do you want people to ask for a quote or book online? The main button here says "Get Free Quote".
+  - Which photos were taken in Allen? Thirteen Yelp photos are on both shops' listings.
+  - Is muttpuddleallen@gmail.com the right address for the page?
+  - Yelp lists only Allen as your service area. Do you get many customers from Fairview, Lucas or Plano?
+  - Can we get the poodle logo as a vector or transparent PNG?
