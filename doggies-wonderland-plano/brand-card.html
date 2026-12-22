@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | Doggie’s Wonderland</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Paytone+One&amp;family=Comic+Neue:wght@700&amp;family=Arvo:wght@700&amp;family=Catamaran:wght@400;500;600;700&amp;family=Outfit:wght@400;500;600;700&amp;family=Gentium+Book+Plus:wght@400;700&amp;display=swap">
+<style>
+:root {
+  --font-heading: "Paytone One", "Arial Rounded MT Bold", "Trebuchet MS", sans-serif;
+  --weight-h1: 400;
+  --weight-heading: 400;
+  --tracking-heading: -0.01em;
+  --font-body: "Catamaran", "Helvetica Neue", Arial, sans-serif;
+  --color-primary: #1D3C96;
+  --color-on-primary: #FFFFFF;
+  --color-accent: #B4C6FF;
+  --color-on-accent: #13235A;
+  --color-heading: #13235A;
+  --color-text: #2D3347;
+  --color-muted: #545A70;
+  --color-page: #FFFFFF;
+  --color-tint: #F7F0E1;
+  --color-line: #E5DAC3;
+  --color-on-hero: #FFFFFF;
+  --hero-overlay: linear-gradient(90deg, rgb(13 29 82 / 0.88) 0%, rgb(13 29 82 / 0.74) max(820px, 50% + 100px), rgb(13 29 82 / 0.16) 100%);
+  --radius: 16px;
+  --paw: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cellipse cx='5' cy='10' rx='2.3' ry='2.9'/%3E%3Cellipse cx='9.3' cy='5.4' rx='2.4' ry='3'/%3E%3Cellipse cx='14.7' cy='5.4' rx='2.4' ry='3'/%3E%3Cellipse cx='19' cy='10' rx='2.3' ry='2.9'/%3E%3Cpath d='M12 11.2c-3.2 0-6.4 4.3-6.4 7.2 0 2 1.5 3 3.2 3 1.4 0 2-.8 3.2-.8s1.8.8 3.2.8c1.7 0 3.2-1 3.2-3 0-2.9-3.2-7.2-6.4-7.2Z'/%3E%3C/svg%3E");
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-page); color: var(--color-text); font: 400 1.0625rem/1.55 var(--font-body); }
+main { width: min(100% - 32px, 1040px); margin: 0 auto; padding: 40px 0 80px; }
+h1, h2 { margin: 0; color: var(--color-heading); font-family: var(--font-heading); font-weight: var(--weight-heading); letter-spacing: var(--tracking-heading); line-height: 1.1; }
+h1 { display: flex; align-items: center; gap: 12px; font-size: clamp(1.9rem, 6vw, 2.75rem); }
+h1::before { content: ""; flex: none; width: 0.9em; height: 0.9em; background: var(--color-primary); -webkit-mask: var(--paw) center / contain no-repeat; mask: var(--paw) center / contain no-repeat; }
+h2 { margin: 52px 0 16px; font-size: 1.5rem; }
+p { margin: 0; }
+.lede { margin-top: 10px; max-width: 70ch; color: var(--color-muted); }
+.grid { display: grid; gap: 16px; }
+@media (min-width: 810px) { .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.opt, .pal { display: grid; gap: 12px; align-content: start; padding: 20px; border-radius: calc(var(--radius) * 1.5); background: var(--color-tint); }
+.pal { background: var(--color-page); box-shadow: 0 0 0 1px var(--color-line), 0 2px 0 1px var(--color-line); color: var(--color-text); }
+.meta { color: var(--color-heading); font-size: 0.9375rem; }
+.meta b { margin-right: 4px; }
+.tag { display: inline-block; margin-left: 6px; padding: 1px 9px; border-radius: 99px; background: var(--color-primary); color: var(--color-on-primary); font-size: 0.8125rem; font-weight: 600; }
+.sample-h { color: var(--color-heading); font-size: clamp(1.75rem, 5.5vw, 2.25rem); line-height: 1.05; overflow-wrap: anywhere; }
+.sample-bn { color: var(--color-heading); font-size: 1.375rem; font-weight: 700; }
+.sample-b { margin-top: 4px; }
+.why { color: var(--color-muted); font-size: 0.9375rem; }
+.demo-hero { display: grid; gap: 14px; justify-items: start; padding: 20px; border-radius: var(--radius); background: var(--color-primary); color: var(--color-on-hero); }
+.demo-h { font: 400 1.375rem/1.1 var(--font-heading); }
+.btn-quote { display: inline-flex; align-items: center; gap: 24px; min-height: 50px; padding: 5px 5px 5px 18px; border-radius: var(--radius); background: var(--color-accent); color: var(--color-on-accent); font-weight: 600; font-size: 0.9375rem; }
+.btn-quote::after { content: ""; width: 39px; height: 39px; border-radius: calc(var(--radius) / 2);
+  background: #FFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b1b1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 18px no-repeat; }
+.swatches { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 0.8125rem; line-height: 1.3; }
+.swatches li { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.chip { flex: none; width: 34px; height: 34px; border-radius: 10px; box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.15); }
+code { font-family: inherit; font-weight: 700; }
+.overlay { font-size: 0.8125rem; color: var(--color-muted); overflow-wrap: anywhere; }
+.demo-row { display: grid; gap: 24px; align-items: start; }
+@media (min-width: 810px) { .demo-row { grid-template-columns: minmax(0, 1fr) minmax(0, 340px); } }
+.card-demo { padding: 8px 8px 20px; border-radius: calc(var(--radius) * 1.5); background: var(--color-page); box-shadow: 0 0 0 1px var(--color-line), 0 2px 0 1px var(--color-line); }
+.card-demo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); background: var(--color-line); }
+.card-demo h3 { margin: 15px 9px 6px; color: var(--color-heading); font: 400 1.1875rem/1.2 var(--font-heading); }
+.card-demo p { margin: 0 9px; color: var(--color-muted); }
+.notes { display: grid; gap: 12px; max-width: 70ch; }
+</style>
+</head>
+<body>
+<main>
+<h1>Doggie’s Wonderland</h1>
+<p class="lede">Brand card for the home page mockup. The page is built with H1 + B1 + C1. Corner radius 16px (cards 24px). No logo file yet, so the name is a wordmark in the header font, led by a paw mark taken from the periwinkle paw prints that replace the o’s on their storefront sign.</p>
+
+<h2>Header fonts</h2>
+<div class="grid three"><article class="opt"><p class="meta"><b>H1</b> Paytone One 400 <span class="tag">Default</span></p>
+<p class="sample-h" style="font-family:&quot;Paytone One&quot;, &quot;Arial Rounded MT Bold&quot;, &quot;Trebuchet MS&quot;, sans-serif;font-weight:400;letter-spacing:-0.01em">Doggie’s Wonderland</p>
+<p class="why">Chunky and round like a playground sign; loud enough for a place called Wonderland without turning into a cartoon.</p></article><article class="opt"><p class="meta"><b>H2</b> Comic Neue 700</p>
+<p class="sample-h" style="font-family:&quot;Comic Neue&quot;, &quot;Comic Sans MS&quot;, &quot;Trebuchet MS&quot;, sans-serif;font-weight:700;letter-spacing:0em">Doggie’s Wonderland</p>
+<p class="why">A cleaned-up cousin of the hand-drawn letters on their storefront sign, so the page reads like the building they already know.</p></article><article class="opt"><p class="meta"><b>H3</b> Arvo 700</p>
+<p class="sample-h" style="font-family:&quot;Arvo&quot;, Rockwell, Georgia, serif;font-weight:700;letter-spacing:-0.015em">Doggie’s Wonderland</p>
+<p class="why">A sturdy geometric slab for the grown-up direction: an established business open in Plano since 2005.</p></article></div>
+
+<h2>Body fonts</h2>
+<div class="grid three"><article class="opt"><p class="meta"><b>B1</b> Catamaran 400, 500, 600, 700 <span class="tag">Default</span></p>
+<div style="font-family:&quot;Catamaran&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif"><p class="sample-bn">Doggie’s Wonderland</p><p class="sample-b">Since 2005, dogs here have played off leash in large open spaces, indoors and out, instead of waiting in a kennel.</p></div>
+<p class="why">Friendly, slightly narrow sans that keeps long service lines compact on a phone; sits well under Paytone One.</p></article><article class="opt"><p class="meta"><b>B2</b> Outfit 400, 500, 600, 700</p>
+<div style="font-family:&quot;Outfit&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif"><p class="sample-bn">Doggie’s Wonderland</p><p class="sample-b">Since 2005, dogs here have played off leash in large open spaces, indoors and out, instead of waiting in a kennel.</p></div>
+<p class="why">Round, geometric and modern, echoing the circles in Comic Neue and Paytone; the cleanest of the three.</p></article><article class="opt"><p class="meta"><b>B3</b> Gentium Book Plus 400, 700</p>
+<div style="font-family:&quot;Gentium Book Plus&quot;, Georgia, serif"><p class="sample-bn">Doggie’s Wonderland</p><p class="sample-b">Since 2005, dogs here have played off leash in large open spaces, indoors and out, instead of waiting in a kennel.</p></div>
+<p class="why">A warm reading serif with a letter-from-the-owner feel; best with Arvo.</p></article></div>
+
+<h2>Color palettes</h2>
+<div class="grid three"><article class="pal" style="--color-primary:#1D3C96;--color-on-primary:#FFFFFF;--color-accent:#B4C6FF;--color-on-accent:#13235A;--color-heading:#13235A;--color-text:#2D3347;--color-muted:#545A70;--color-page:#FFFFFF;--color-tint:#F7F0E1;--color-line:#E5DAC3;--color-on-hero:#FFFFFF;--hero-overlay:linear-gradient(90deg, rgb(13 29 82 / 0.88) 0%, rgb(13 29 82 / 0.74) max(820px, 50% + 100px), rgb(13 29 82 / 0.16) 100%)"><p class="meta"><b>C1</b> Storefront sky <span class="tag">Default</span></p>
+<div class="demo-hero"><p class="demo-h">Open-play dog daycare in Plano</p><span class="btn-quote">Get Free Quote</span></div>
+<ul class="swatches"><li><span class="chip" style="background:#1D3C96"></span><span>primary<br><code>#1D3C96</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>on-primary<br><code>#FFFFFF</code></span></li><li><span class="chip" style="background:#B4C6FF"></span><span>accent<br><code>#B4C6FF</code></span></li><li><span class="chip" style="background:#13235A"></span><span>on-accent<br><code>#13235A</code></span></li><li><span class="chip" style="background:#13235A"></span><span>heading<br><code>#13235A</code></span></li><li><span class="chip" style="background:#2D3347"></span><span>text<br><code>#2D3347</code></span></li><li><span class="chip" style="background:#545A70"></span><span>muted<br><code>#545A70</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>page<br><code>#FFFFFF</code></span></li><li><span class="chip" style="background:#F7F0E1"></span><span>tint<br><code>#F7F0E1</code></span></li><li><span class="chip" style="background:#E5DAC3"></span><span>line<br><code>#E5DAC3</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>on-hero<br><code>#FFFFFF</code></span></li></ul>
+<p class="overlay">Hero overlay: <code>linear-gradient(90deg, rgb(13 29 82 / 0.88) 0%, rgb(13 29 82 / 0.74) max(820px, 50% + 100px), rgb(13 29 82 / 0.16) 100%)</code></p>
+<p class="why">The deep blue sky over their sign, the periwinkle paw prints in its lettering, and the sandstone of the building; also close to the blue on their current site.</p></article><article class="pal" style="--color-primary:#22572A;--color-on-primary:#FFFFFF;--color-accent:#FFC93C;--color-on-accent:#2B2205;--color-heading:#173D1D;--color-text:#2C3A2D;--color-muted:#536152;--color-page:#FFFFFF;--color-tint:#F2F6E6;--color-line:#D6E2BF;--color-on-hero:#FFFFFF;--hero-overlay:linear-gradient(90deg, rgb(15 44 20 / 0.88) 0%, rgb(15 44 20 / 0.74) max(820px, 50% + 100px), rgb(15 44 20 / 0.16) 100%)"><p class="meta"><b>C2</b> Play yard</p>
+<div class="demo-hero"><p class="demo-h">Open-play dog daycare in Plano</p><span class="btn-quote">Get Free Quote</span></div>
+<ul class="swatches"><li><span class="chip" style="background:#22572A"></span><span>primary<br><code>#22572A</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>on-primary<br><code>#FFFFFF</code></span></li><li><span class="chip" style="background:#FFC93C"></span><span>accent<br><code>#FFC93C</code></span></li><li><span class="chip" style="background:#2B2205"></span><span>on-accent<br><code>#2B2205</code></span></li><li><span class="chip" style="background:#173D1D"></span><span>heading<br><code>#173D1D</code></span></li><li><span class="chip" style="background:#2C3A2D"></span><span>text<br><code>#2C3A2D</code></span></li><li><span class="chip" style="background:#536152"></span><span>muted<br><code>#536152</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>page<br><code>#FFFFFF</code></span></li><li><span class="chip" style="background:#F2F6E6"></span><span>tint<br><code>#F2F6E6</code></span></li><li><span class="chip" style="background:#D6E2BF"></span><span>line<br><code>#D6E2BF</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>on-hero<br><code>#FFFFFF</code></span></li></ul>
+<p class="overlay">Hero overlay: <code>linear-gradient(90deg, rgb(15 44 20 / 0.88) 0%, rgb(15 44 20 / 0.74) max(820px, 50% + 100px), rgb(15 44 20 / 0.16) 100%)</code></p>
+<p class="why">Turf green and the yellow of the play slides in their yard photos: the outdoor, run-around direction.</p></article><article class="pal" style="--color-primary:#3A2272;--color-on-primary:#FFFFFF;--color-accent:#7DE3D8;--color-on-accent:#14303A;--color-heading:#29175A;--color-text:#352F48;--color-muted:#5B5470;--color-page:#FFFFFF;--color-tint:#F3EFFA;--color-line:#DDD4EE;--color-on-hero:#FFFFFF;--hero-overlay:linear-gradient(90deg, rgb(34 18 72 / 0.88) 0%, rgb(34 18 72 / 0.74) max(820px, 50% + 100px), rgb(34 18 72 / 0.16) 100%)"><p class="meta"><b>C3</b> Foam party</p>
+<div class="demo-hero"><p class="demo-h">Open-play dog daycare in Plano</p><span class="btn-quote">Get Free Quote</span></div>
+<ul class="swatches"><li><span class="chip" style="background:#3A2272"></span><span>primary<br><code>#3A2272</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>on-primary<br><code>#FFFFFF</code></span></li><li><span class="chip" style="background:#7DE3D8"></span><span>accent<br><code>#7DE3D8</code></span></li><li><span class="chip" style="background:#14303A"></span><span>on-accent<br><code>#14303A</code></span></li><li><span class="chip" style="background:#29175A"></span><span>heading<br><code>#29175A</code></span></li><li><span class="chip" style="background:#352F48"></span><span>text<br><code>#352F48</code></span></li><li><span class="chip" style="background:#5B5470"></span><span>muted<br><code>#5B5470</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>page<br><code>#FFFFFF</code></span></li><li><span class="chip" style="background:#F3EFFA"></span><span>tint<br><code>#F3EFFA</code></span></li><li><span class="chip" style="background:#DDD4EE"></span><span>line<br><code>#DDD4EE</code></span></li><li><span class="chip" style="background:#FFFFFF"></span><span>on-hero<br><code>#FFFFFF</code></span></li></ul>
+<p class="overlay">Hero overlay: <code>linear-gradient(90deg, rgb(34 18 72 / 0.88) 0%, rgb(34 18 72 / 0.74) max(820px, 50% + 100px), rgb(34 18 72 / 0.16) 100%)</code></p>
+<p class="why">Party violet with bubble aqua, after the bubble foam rave parties a Google reviewer mentions; the boldest option.</p></article></div>
+
+<h2>Button and card at the chosen radius</h2>
+<div class="demo-row">
+  <div class="notes">
+    <span class="btn-quote" style="justify-self:start">Get Free Quote</span>
+    <p>Hero: the photo of the pack in the play yard sits behind the copy on wide screens, under a wash of the palette’s primary color that is strongest behind the text and fades over the dogs. On phones the photo gets its own frame above the copy, and the copy sits on solid primary. A row of foam bubbles, a nod to their bubble foam parties, closes the hero.</p>
+    <p>All three palettes pass 4.5:1 on on-primary/primary, on-accent/accent, text and muted on page and tint, and hero text on its overlay (checked with a white photo pixel under the lightest part of the wash behind the text).</p>
+  </div>
+  <article class="card-demo"><img src="web/service-outdoor-doodles.jpg" alt="A cream doodle and a black and white doodle side by side on the turf under the trees"><h3>Outdoor Play Area</h3><p>A big outdoor playground with shaded areas, open to dogs whenever they want to run.</p></article>
+</div>
+</main>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Prospect: Doggie's Wonderland
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/doggies-wonderland-plano/
 
@@ -190,57 +190,77 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Paytone One 400 (its only weight; headings, wordmark, stats), tracking -0.01em
+- Body font in use: Catamaran 400, 500, 600, 700
+- Colors in use: primary #1D3C96, accent #B4C6FF (text on accent #13235A, headings #13235A, tint #F7F0E1). Source: palette C1
+- Corner radius: 16px (cards and review cards 24px)
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is a photo of a yellow Lab, not a logo, and is not on the page). The wordmark is led by a small paw mark, after the periwinkle paw prints that replace the o's on their storefront sign (fb-cover.jpg).
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Paytone One 400 | Chunky and round like a playground sign; loud enough for a place called Wonderland without turning into a cartoon.   H2: Comic Neue 700 | A cleaned-up cousin of the hand-drawn letters on their storefront sign, so the page reads like the building they already know.   H3: Arvo 700 | A sturdy geometric slab for the grown-up direction: an established business open in Plano since 2005.
+- B1: Catamaran 400/500/600/700 | Friendly, slightly narrow sans that keeps long service lines compact on a phone; sits well under Paytone One.   B2: Outfit 400/500/600/700 | Round, geometric and modern, echoing the circles in Comic Neue and Paytone; the cleanest of the three.   B3: Gentium Book Plus 400/700 | A warm reading serif with a letter-from-the-owner feel; best with Arvo.
+- C1 Storefront sky: primary #1D3C96 (text on it #FFFFFF), accent #B4C6FF (text on it #13235A), heading #13235A, text #2D3347, muted #545A70, page #FFFFFF, tint #F7F0E1, line #E5DAC3, on-hero #FFFFFF, overlay linear-gradient(90deg, rgb(13 29 82 / 0.88) 0%, rgb(13 29 82 / 0.74) max(820px, 50% + 100px), rgb(13 29 82 / 0.16) 100%) | The deep blue sky over their sign, the periwinkle paw prints in its lettering, and the sandstone of the building; also close to the blue on their current site.
+- C2 Play yard: primary #22572A (text on it #FFFFFF), accent #FFC93C (text on it #2B2205), heading #173D1D, text #2C3A2D, muted #536152, page #FFFFFF, tint #F2F6E6, line #D6E2BF, on-hero #FFFFFF, overlay linear-gradient(90deg, rgb(15 44 20 / 0.88) 0%, rgb(15 44 20 / 0.74) max(820px, 50% + 100px), rgb(15 44 20 / 0.16) 100%) | Turf green and the yellow of the play slides in their yard photos: the outdoor, run-around direction.
+- C3 Foam party: primary #3A2272 (text on it #FFFFFF), accent #7DE3D8 (text on it #14303A), heading #29175A, text #352F48, muted #5B5470, page #FFFFFF, tint #F3EFFA, line #DDD4EE, on-hero #FFFFFF, overlay linear-gradient(90deg, rgb(34 18 72 / 0.88) 0%, rgb(34 18 72 / 0.74) max(820px, 50% + 100px), rgb(34 18 72 / 0.16) 100%) | Party violet with bubble aqua, after the bubble foam rave parties a Google reviewer mentions; the boldest option.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (lowest: C2 muted on tint 5.97). Hero text: on screens 810px and up it sits on the photo under the overlay, which holds 0.88 to 0.74 opacity across the whole text column (the color stop tracks the text's right edge) and only fades to 0.16 past it over the dogs; worst case with a pure white photo pixel under the 0.74 stop is 6.5:1 (C2). Under 810px the photo sits above the copy and the text is on solid primary (8.5:1 or better).
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Open-play dog daycare, boarding and grooming in Plano
+- Subhead: Since 2005, dogs here have played off leash in large open spaces, indoors and out, instead of waiting in a kennel.
+- Hero image: web/hero-pack-in-play-yard.jpg (from photos/google-08.jpg, 2000px, resized to 1920). Composition: full-bleed photo with copy bottom-left over a primary-color wash on wide screens; on phones the photo is framed above the copy. A row of foam bubbles (after the bubble foam parties in Kevin E.'s Google review) closes the hero into the services section.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Plano, Richardson, Allen, Carrollton (Yelp has no service area, so home city plus nearby cities; confirm in person)
+- Testimonials on page (1 to 2): "I absolutely love this place and so does my dog. I love the fact that they have a big outdoor space where they spent most of the time. I left my dog for a week and he seemed very happy. I absolutely recommend it!" - Francesca A. (Google). "We love doggie wonderland, the boys are so excited when we pull up to the door! Then I love it going home totally exhausted. Favorite place for Brutus and Durango" - Valerie F. (Google).
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: Doggie's Wonderland
+- License line: MISSING
+- Email: plano@doggieswonderland.com (Google has none; matches on the Facebook page per Research notes)
+- Thumbtack: none found
+- Trust stat 1: 4.6 | from 334 Google reviews
+- Trust stat 2: Since 2005 | open-play daycare in Plano (Yelp "Established in" 2005 and Yelp history)
+- Trust stat 3: MISSING (Yelp rating is 3.2, under the 4.5 cutoff)
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog Daycare, Boarding & Grooming in Plano, TX | Doggie's Wonderland
+- Page description: Open-play, kennel-free dog daycare with boarding and grooming at 460 Independence Pkwy in Plano, TX. Rated 4.6 from 334 Google reviews.
+- Services heading: Off leash and | out of the kennel
+- Service blurbs: 1. Dog Socialization: Dogs spend the day playing in groups with other dogs and people, not alone on a leash. 2. Outdoor Play Area: A big outdoor playground with shaded areas, open to dogs whenever they want to run. 3. Indoor Play Area: Indoor space dogs can head into whenever they like, so play goes on rain or shine. 4. Live Cam Access: Camera access, so you can check in on your dog during the day. (Titles are the four Google review tags, which is the Services source per the pack; Google categories daycare, boarding and grooming would come next but there's no 5th slot, so they are in the headline, title, FAQ and footer instead. Blurbs use Yelp specialties and review wording.)
+- About heading: Open play since 2005
+- About body: Doggie's Wonderland opened its first location in Plano in 2005, built on one belief: dogs like to play and socialize in large open spaces, not on a leash or locked in a kennel. Other than feeding and sleeping time, every dog here, boarding guests included, can move between the indoor facilities and the outdoor playground at their own will. Dogs are group animals just like us, and time spent with other dogs and people helps them enjoy longer, happier lives. (Yelp history and specialties.)
+- Footer tagline: Where dog dreams come true. Open-play dog daycare, boarding and grooming in Plano, TX. (first sentence is their Facebook description)
+- FAQ 1: Will my dog spend the day in a kennel? | No. Other than feeding and sleeping time, dogs can move between our indoor facilities and outdoor playground at their own will.
+- FAQ 2: Can I check on my dog during the day? | Yes. We offer live cam access, so you can look in on your dog while you're away.
+- FAQ 3: Do you offer boarding and grooming too? | Yes. Along with open-play daycare, we offer overnight boarding and dog grooming.
+- FAQ 4: Where are you located? | We're at 460 Independence Pkwy, Plano, TX 75075.
+- FAQ sources: 1. Yelp specialties. 2. Google review tag "live cam / camera access". 3. Google categories. 4. Google address. No hours question, because Thursday and Friday can't be answered yet.
+- Hours on page: Mon-Wed 7 AM–7 PM, Sat-Sun 9 AM–5 PM (Google). Thursday and Friday are left blank on purpose: Google's Thu 7-11 AM / Fri Closed look like Christmas Eve/Day holiday hours (Research notes).
+- Links on page: Google profile (footer icon and "Leave Us A Review"), Facebook. Yelp is left off: 3.2 stars with recent injury complaints is not a page their own site should send visitors to.
+- Section headings rewritten: gallery "Faces from the play yard", FAQ "Before your dog's first visit", reviews "What dog parents say", areas "Dogs come to play from".
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/service-socialization-golden-and-labs.jpg (fb-photos/fb-18.jpg) | A golden retriever and two yellow Labs grinning at each other in an indoor playroom 2. web/service-outdoor-doodles.jpg (photos/google-03.jpg) | A cream doodle and a black and white doodle side by side on the turf under the trees 3. web/service-indoor-playroom.jpg (fb-photos/fb-14.jpg) | A German Shepherd mix and a group of dogs hanging out in the indoor playroom 4. web/service-live-cam-smiling-lab.jpg (photos/google-05.jpg) | A smiling yellow Lab in a blue collar lying on the playroom floor and looking up at the camera
+- About: web/about-dogs-on-yellow-slide.jpg (photos/google-02.jpg) | Three small fluffy dogs piled together on a yellow play slide in the outdoor yard
+- Gallery, up to 6: web/gallery-1-bow-tie.jpg (google-04), web/gallery-2-doodle-bandana.jpg (google-07), web/gallery-3-groomed-doodles.jpg (yelp-01, 985px, gallery only: the one grooming before/after photo), web/gallery-4-fluffy-on-turf.jpg (google-06), web/gallery-5-back-to-school-glasses.jpg (fb-09), web/gallery-6-back-to-school-pyrenees.jpg (fb-06) | Dogs playing, posing and freshly groomed at Doggie's Wonderland in Plano
+- Hero image description: Australian Shepherds and other dogs resting together on the turf of a shaded outdoor play yard
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: They have a site, but desktop visitors see a plain dark-blue hero with no dogs (the photo is hidden at 981px and up), and phones hide the hero paragraph and every service description and block pinch-zoom. Grooming is buried as the fourth card with no groomed-dog photos. Every "Book Now" goes to a page of four off-site Gingr links. Old pages are still public: /register/ says "FORM GOES HERE" and /plano/ lists the old number (972) 881-1905, which is also the number on Yelp. The Live Cams in the main menu are password pages with no explanation, there's no About page for the 2005 story, footer phone numbers aren't tap-to-call, and the review widget says 206 reviews while Google shows 334. About 210 KB of HTML with 14 stylesheets and 30 scripts, including an unused AdSense script.
+- Hook to open with: "Your Google profile has 334 reviews at 4.6, but your own site's desktop hero doesn't show a single dog, and your Yelp listing, which showed up in 577 searches, gives a different phone number than Google. Here's a home page that leads with the play yard."
+- Questions to ask in person:
+  - Google shows Thursday 7-11 AM and Friday closed this week. Christmas Eve and Christmas Day only? Your site and Yelp say Mon-Fri 7-7. Thursday and Friday are blank on the mockup until you confirm.
+  - Yelp lists (972) 881-1905 (also on your old /plano/ page), while Google, Facebook and the site use (972) 954-1551. Is the 881 number still yours? Yelp should be updated either way.
+  - Your Google description says 2022 and 2023 Best in DFW, 1st place for boarding and daycare from the Dallas Morning News. Do you have the badge or link? It would go on the page once we can show it.
+  - Confirm service areas: the mockup shows Plano, Richardson, Allen and Carrollton. Where do most of your Plano clients come from?
+  - Should the Corinth location be on this page or have its own? Is Coppell (in your Yelp history) closed?
+  - How do clients get the live cam password? Should the page explain it?
+  - Is Davidlee (listed on Yelp as Manager) the owner, and would he or the team (Tina, Damian the trainer, Jacob the groomer are named in reviews) like to be on the page?
+  - Training with AKC Canine Good Citizen testing and Pack Memberships are on your site but not on Google. Want them on Google so they can be on the page too?
+  - Do you have the original logo file (SVG or large PNG)? Facebook only has a photo of a yellow Lab.
+  - Recent Google 1-star reviews mention an escaped dog (Sept), a bite (Aug) and an unfinished groom (Oct). Have they been answered? Worth replying before you send people to the reviews.
+  - One Google reviewer says dogs are crated at night while the site says cage-free boarding. Which is right? The mockup only says dogs roam freely "other than feeding and sleeping time" (your Yelp wording).
