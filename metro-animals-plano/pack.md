@@ -1,6 +1,6 @@
 # Prospect: Metro Animals
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/metro-animals-plano/
 
@@ -161,57 +161,75 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: M PLUS Rounded 1c 800 (H1, wordmark), 700 (other headings), tracking -0.015em
+- Body font in use: Gantari 400, 500, 600
+- Colors in use: primary #0F5B5C, accent #F08A5D (text on accent #2B1208, headings #0B3B3C, tint #FDF0E8). Source: palette C1
+- Corner radius: 16px
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is a reference only and is not on the page)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: M PLUS Rounded 1c 700/800 | Round-ended, heavy letters like the Metro Animals sign over the door and the name on their badge logo; friendly and easy to read from across a parking lot.   H2: Shantell Sans 600/700 | Marker-pen handwriting, like a note on the daily report card; the most playful of the three.   H3: Coustard 400/900 | A soft, chunky serif with a storybook feel, for the family-owned-since-2005 side of the business.
+- B1: Gantari 400/500/600 | Round, open geometric letters that sit well under a rounded heading and stay clear on a phone.   B2: Sarabun 400/500/600 | A plainer, slightly narrow sans that keeps long lines calm; the best partner for the handwritten Shantell Sans.   B3: Pridi 400/500/600 | A warm, sturdy reading serif that sounds like a letter from the owner; pairs best with Coustard.
+- C1 Playroom: primary #0F5B5C (text on it #FFFFFF), accent #F08A5D (text on it #2B1208), heading #0B3B3C, text #2C3A3A, muted #4F6262, page #FFFFFF, tint #FDF0E8, line #F0D9CB, on-hero #FFFFFF, overlay transparent | The coral walls and deep teal of their Plano playrooms and boarding suites, and the teal of their badge logo.
+- C2 Storefront sign: primary #23365E (text on it #FFFFFF), accent #F3A59C (text on it #3B1418), heading #1B2A4A, text #333A4A, muted #586074, page #FFFFFF, tint #F4F1EE, line #E2DCD6, on-hero #FFFFFF, overlay transparent | The navy and blush of the Metro Animals sign on the storefront and the salmon pink in their logo, on the logo's warm gray.
+- C3 Play yard: primary #24552F (text on it #FFFFFF), accent #33B0E0 (text on it #06222F), heading #1A3F23, text #2E3A30, muted #526156, page #FFFFFF, tint #EEF5EA, line #D3E3CC, on-hero #FFFFFF, overlay transparent | The green turf and blue splash pool of the outdoor play yard; the brightest, most outdoorsy of the three.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (lowest: C2 muted on tint 5.59). Hero text sits on the solid primary wall, never on the photo, so the overlay is transparent in all three.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Dog daycare, boarding and grooming in Plano, TX
+- Subhead: Family owned since 2005. Play, scent games and puzzles all day, a report card with photos every day, and open 7 AM to 7 PM, seven days a week.
+- Hero image: web/hero-whippet-teal-wall.jpg (from fb-photos/fb-05.jpg, 1536px, saved at 1200px). Composition: one of their own playroom walls. Text sits on the solid primary color, a strip of white subway tile with an accent rail runs along the bottom (their rooms are painted above white tile), and the photo hangs beside the text in a white frame on wide screens, below the text on phones.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Plano, Carrollton, Richardson, Frisco (no Yelp service area, so home city plus the nearest neighboring cities to Coit and Parker; all four also appear in the website FAQ list)
+- Testimonials on page (1 to 2): "We've been going here for about a year now, and my dog absolutely loves it! The staff are always so nice and friendly, and I feel comfortable knowing he's in good hands. Even after moving farther away, I still bring him back here for grooming because we've always had such a great experience." - Tina T. (Google). "Our dogs were very well cared for during their stay. We received daily updates and they came home happy and tired!" - Jacquelyn W. (Google).
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: Metro Animals
+- License line: MISSING
+- Email: plano@metroanimals.com (Facebook Plano page, match confirmed in Research notes; Google has none)
+- Thumbtack: none found
+- Trust stat 1: 4.8 | from 125 Google reviews
+- Trust stat 2: Since 2005 | family owned in North Texas (Yelp "Established in" 2005; Yelp specialties "family-owned ... caring for North Texas pups since 2005")
+- Trust stat 3: 4.6 on Yelp | from 9 Yelp reviews (Yelp rating, 4.5 or higher)
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog Daycare, Boarding & Grooming in Plano, TX | Metro Animals
+- Page description: Family owned dog daycare, boarding and grooming at Coit and Parker in Plano, TX. Open 7 AM to 7 PM every day. Call (214) 291-0514.
+- Services heading: Grooming, daycare and boarding, | open seven days a week
+- Service blurbs: 1. Full grooming: Baths and full grooming for dogs and cats. 2. Dog daycare: Play, scent games, puzzles and time with friends, with real chances to settle and a report card with photos every day. 3. Basic training: Basic command training is built into every daycare day. 4. Boarding: Overnight stays for your dog, with daily updates while you're away.
+- Services source order: Google profile and Yelp have no services list, so: Google review tags ("full grooming"; the other tags describe the place, not a service: photo updates, aging dog care, spotless facility, pet-loving staff, safe environment), then Google categories in order (Dog day care center, Dog trainer, Kennel / Pet boarding service). Blurb facts from Yelp specialties; "daily updates" from Google reviews (Jacquelyn W., Chelle S.). Pet Taxi, pet sitting and retail didn't fit in 4 cards; the taxi is in the FAQ.
+- About heading: It started with Charlsye and Marcus's own dogs
+- About body: Metro Animals started in 2005, when Charlsye and Marcus wanted a place for their own dogs to spend the day. It's still family owned, women owned and Native American owned, and Fort Worth grown, with Metro Animals Plano at Coit and Parker. Our Pack Leaders build each day around your dog, and every new pup's first day is free. (Yelp history and specialties; women-owned and Indigenous-owned are Google attributes. The Kelly Clarkson Show, NBC 5 and Dog Gurus claims from Yelp specialties were left off for now: see questions.)
+- Footer tagline: Dog daycare, boarding and grooming at Coit and Parker in Plano. It's a great day to play! (second sentence is the tagline on their own logo and storefront sign)
+- FAQ 1: What are your hours? | We're open every day, 7 AM to 7 PM. (Google hours)
+- FAQ 2: Is the first day free? | Yes. Every new pup's first day is free. (Yelp specialties and history)
+- FAQ 3: Will I hear how my dog's day went? | Yes. You get a report card with photos every day. (Yelp specialties; Google and Yelp reviews)
+- FAQ 4: Can you pick up and drop off my dog? | Yes. Our Pet Taxi runs seven days a week. (Yelp specialties "a seven-day Pet Taxi"; Google review from Grant M.)
+- Hours on page: Sun-Sat 7 AM–7 PM (Google)
+- Links on page: Google profile (footer icon and "Leave Us A Review"), Facebook (Plano page), Yelp (4.6)
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/service-grooming-doodle.jpg (photos/google-01.jpg) | A smiling golden doodle with a fresh trim standing on a grooming table 2. web/service-daycare-pack.jpg (fb-photos/fb-10.jpg) | A group of small dogs and a whippet playing together on green turf 3. web/service-training-sit-pretty.jpg (fb-photos/fb-19.jpg) | A brown and white dog sitting up on its back legs in the play yard 4. web/service-boarding-suites.jpg (yelp-photos/yelp-08.jpg, 750px, card only) | Rows of teal and black boarding suites under a coral wall
+- About: web/about-pack-looking-up.jpg (fb-cover.jpg, cropped to drop the logo badge in the corner) | A pointer and two golden retrievers looking up at the camera in the indoor playroom
+- Gallery, up to 6: web/gallery-1-google-02.jpg, web/gallery-2-fb-08.jpg, web/gallery-3-google-06.jpg, web/gallery-4-fb-13.jpg, web/gallery-5-google-08.jpg, web/gallery-6-fb-20.jpg | Dogs fresh from the groom and out in the play yard at Metro Animals Plano
+- Hero image description: A grinning whippet in a navy sweater sitting on a dog cot in front of a teal wall
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: They have a current, recently redesigned site, so this is an upgrade pitch, not a first website. Every "Book now" button sends people to the Gingr portal login and the home page has no inquiry form. Grooming is phone-only and priced "By Consultation", with no groomed-dog photos on the home page, even though most of their Google photos are fresh grooms. The Plano page leans on Fort Worth awards and Fort Worth locations instead of Plano's own 4.8 from 125 Google reviews. Small errors: the Taxi page still talks about "the pandemic", a stray parenthesis in the grooming price table, and spay/neuter age is 6 months on one page and 7 on another. A first-day-free popup plus a cookie banner cover the page on load.
+- Hook to open with: "You showed up in 2,900 Yelp searches and Plano gives you a 4.8 from 125 Google reviews, but your Plano page sells you with Fort Worth awards and sends every Book button to a login screen. Here's a Plano page that leads with your own dogs and your own reviews."
+- Pitch concern: Metro Animals is a multi-location business (three Fort Worth spots plus Plano) with a site redesigned in Oct-Dec 2026, so they likely already pay an agency or have a web person. The decision maker is probably Charlsye, not the Plano manager.
+- Questions to ask in person:
+  - Your Facebook page is "Metro Animals Plano" while Google and Yelp say "Metro Animals". Which name should the Plano page use?
+  - Confirm service areas: the mockup shows Plano, Carrollton, Richardson and Frisco. Your website lists 17 cities; which matter most?
+  - Is Charlsye happy to have her and Marcus's names and story on the page?
+  - Google lists you as a Dog trainer. Is training sold on its own, or only the basic commands built into daycare?
+  - Yelp says you were on The Kelly Clarkson Show and NBC 5 and scored highest in the country at the Dog Gurus Daycare Games. Which year, and can we put those on the Plano page?
+  - Is Bri (Bree) still grooming in Plano? Reviews ask for her by name, so she could be featured. Can grooming prices or a starting price be shown?
+  - Spay/neuter age: is it 6 months or 7? The boarding and orientation pages disagree.
+  - Facebook shows your price range as "£"; want us to fix that while we're at it?
+  - Do you have the logo as an SVG or large PNG? Only the Facebook copy is online.
