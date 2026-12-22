@@ -1,6 +1,6 @@
 # Prospect: Boarding Bungalow
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/boarding-bungalow/
 
