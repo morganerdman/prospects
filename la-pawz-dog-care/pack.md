@@ -1,6 +1,6 @@
 # Prospect: La Pawz Dog Care
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/la-pawz-dog-care/
 
@@ -162,49 +162,77 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Colors:
-- Header font:
-- Body font:
-- Corner radius:
-- Logo:
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Shantell Sans 700 (headline), 600 (other headings, wordmark, badge text), tracking -0.01em
+- Body font in use: Reddit Sans 400, 500, 600
+- Colors in use: primary #1E4B42, accent #E8B84A (text on it #1C2A25), hero wall #BFE0DA (text on it #143329), ring gold #C99A2E, tint #EAF4F1. Source: palette C1
+- Corner radius: 16px
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is a 300px reference only and is not on the page). Its round "La Pawz / Excellence in Pet Care" ring with a paw-heart inspired the hero badge and the C1 green and gold.
+
+## Style options (Morgan picks one of each on the review page)
+- H1: Shantell Sans 600/700 | Marker-drawn letters with a little bounce, like the hand-lettered "La Pawz" on their round logo; friendly without going cartoonish.   H2: Rufina 400/700 | A crisp, calligraphic serif that leans into the "Excellence in Pet Care" side of their logo: the boutique salon direction.   H3: Familjen Grotesk 600/700 | A compact grotesk with quirky curves: the clean, modern-shop direction, closest to a polished local brand.
+- B1: Reddit Sans 400/500/600 | Plain, open and easy on a phone; it stays quiet so the hand-drawn headings can carry the personality.   B2: Gentium Book Plus 400/700 | A warm book serif that reads like a note from the salon; best with Rufina.   B3: Plus Jakarta Sans 400/500/600 | Rounded, modern sans with a bit of polish; best with Familjen Grotesk or Shantell Sans.
+- C1 Salon wall: primary #1E4B42 (text on it #FFFFFF), accent #E8B84A (text on it #1C2A25), heading #163A32, text #2C3A36, muted #4C5E59, page #FFFFFF, tint #EAF4F1, line #CFE2DD, hero #BFE0DA, on-hero #143329, ring #C99A2E, overlay transparent | The mint-teal of their grooming room walls (behind the poodle in the hero), with the forest green and gold of their round logo.
+- C2 Table and backdrop: primary #23292E (text on it #FFFFFF), accent #1D66C9 (text on it #FFFFFF), heading #1A1F24, text #333A41, muted #525C66, page #FFFFFF, tint #EDF2F8, line #D4DDE7, hero #23292E, on-hero #FFFFFF, ring #4FA3F0, overlay transparent | The black diamond-plate grooming tables and the bright blue photo backdrop in their own shots; the boldest, most modern of the three.
+- C3 Bow tie: primary #5C2250 (text on it #FFFFFF), accent #F2B340 (text on it #2A1326), heading #44173B, text #3B2D37, muted #644F5E, page #FFFFFF, tint #FBEEF3, line #EDD5DF, hero #F7DDE6, on-hero #44173B, ring #B9822A, overlay transparent | Plum and marigold from the bow ties, bandanas and party hats their groomers send dogs home in; the most playful of the three.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (lowest: C2 white on accent 5.53). Hero text sits on the solid hero wall (--color-hero), never on the photo, so --hero-overlay is transparent. Each palette also sets --color-hero and --color-ring.
 
 ## Hero
-- Headline:
-- Subhead:
-- Hero image:
+- Headline: Dog grooming, daycare and boarding in Plano
+- Subhead: Baths, haircuts and nail trims for every breed from tiny to XX-large, plus daycare and overnight boarding, with appointments that fit your schedule. (Facebook description; Google review tag "nail trim"; Google categories)
+- Hero image: web/hero-brown-poodle.jpg (from photos/01-brown-poodle-freshly-groomed-close-up.jpg, 1452px, resized to 1400px). Composition: text on a solid wall in the salon's own mint; the photo sits beside it (above it on phones) inside a round badge modeled on their logo, with "La Pawz Dog Care" curving over the top, "Excellence in Pet Care" underneath and two small hearts.
 
 ## Page content
-- Service areas:
-- Testimonials on page (1 to 2):
+- Service areas: Plano, Frisco, Richardson (Yelp service area, home city first; Yelp lists only three)
+- Testimonials on page (1 to 2): "I've had a great experience here. They understand what I'm wanting for grooming my toy Aussiedoodle, and Andie is happy when I pick her up. It's like she knows she looks pretty and feels better all trimmed and cleaned up." - Amy S. (Google). "This place is amazing. If you want your pet to be pampered and well loved this is the place to come. The staff are so kind and caring." - Joseph E. (Google).
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name:
-- License line:
-- Email:
-- Thumbtack:
-- Trust stat 2:
-- Trust stat 3:
+- Legal name: MISSING
+- License line: MISSING
+- Email: lapawzplano@gmail.com (Facebook; Google has none)
+- Thumbtack: none found
+- Trust stat 1: 4.1 | from 163 Google reviews
+- Trust stat 2: Since 2012 | caring for dogs in Plano (Yelp "Established in" 2012 and History "opened in October 2012")
+- Trust stat 3: MISSING (Yelp rating is 3.8, under the 4.5 cutoff)
 
 Written by designer:
-- Page title:
-- Page description:
-- Services heading:
-- Service blurbs:
-- About heading:
-- About body:
-- Footer tagline:
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities):
+- Page title: Dog Grooming, Daycare & Boarding in Plano, TX | La Pawz Dog Care
+- Page description: Dog grooming, nail trims, daycare and boarding on Custer Rd in Plano, TX. All breeds, from tiny to XX-large. Call (469) 527-2996.
+- Services heading: From a quick nail trim | to an overnight stay
+- Services (CLAUDE.md source order): 1. Nail Trims (Google review tag "nail trim", the only review tag that names a service; "gentle grooming" folds into card 2) 2. Dog Grooming (Google category Pet groomer) 3. Dog Daycare (Google category Dog day care center) 4. Dog Boarding (Google category Pet boarding service). Pet sitter (4th category) left off at the 4-card cap. The website-only items in Part 1 (Cat Grooming, Wellness Care Plans) aren't in the source order, so they have no card.
+- Service blurbs: 1. Short, neat nails, one of the things our Google reviewers mention most. 2. Baths and haircuts for all breeds, from tiny to XX-large. 3. Company and play with other dogs while you're at work. 4. Overnight stays for your dog when you're out of town.
+- About heading: Grooming dogs in Plano since 2012
+- About body: La Pawz opened in Plano in October 2012, and in July 2017 we expanded to add daycare and boarding. We groom all breeds, from tiny to XX-large, and offer appointments to fit your schedule. You'll find us at 3000 Custer Rd, Suite 200. (Yelp history, Facebook description, Google address. No owner name: ownership is unclear, see Research notes. Yelp's "Dog Trainer" specialty left off: training isn't on Google or the current website.)
+- Footer tagline: Dog grooming, daycare and boarding in Plano, TX. Excellence in pet care. (second sentence is the line on their own logo)
+- FAQ 1: When are you open? | Tuesday through Saturday from 8:30 AM to 4:30 PM, and Sunday from 9:30 AM to 4:30 PM. We're closed on Mondays. (Google hours)
+- FAQ 2: Do you groom big dogs? | Yes. We groom all breeds, from tiny to XX-large. (Facebook description)
+- FAQ 3: Do you offer daycare and boarding too? | Yes. We added daycare and boarding in July 2017, so your dog can spend the day or stay overnight. (Yelp history; Google categories)
+- FAQ 4: Where are you? | 3000 Custer Rd #200, Plano, TX 75075. (Google)
+- Hours on page: Sun 9:30 AM-4:30 PM, Mon Closed, Tue-Sat 8:30 AM-4:30 PM (Google). Yelp's Wednesday "Closed" is a likely listing error and isn't used.
+- Phone on page: (469) 527-2996 (Google). The (972) 599-7870 on Facebook and Yelp isn't used.
+- Links on page: Google profile (footer icon and "Leave Us A Review"), Facebook (the "Le Pawz" page), Yelp.
 
 Photo picks (path + short description; a photo can be reused):
-- Services:
-- About:
-- Gallery, up to 6:
-- Hero image description:
+- Services: 1. web/service-nail-trims-cream-poodle.jpg (photos/06) | A cream poodle with a neat trim standing on the grooming table 2. web/service-grooming-clippers.jpg (fb-photos/02, cropped to 3:2) | A groomer holding a small fluffy dog's front paws while trimming its coat 3. web/service-daycare-sheltie.jpg (photos/08) | A sheltie in a small black hat lying on a wood floor 4. web/service-boarding-shih-tzu.jpg (yelp-photos/34, 750px, card only) | A black and white shih tzu on a tile floor next to a food bowl
+- About: web/about-schnauzer-with-groomer.jpg (photos/05) | A gray schnauzer mix with a fresh cut on the grooming table, groomer behind
+- Gallery, up to 6: web/gallery-1-orange-hat.jpg (photos/03), web/gallery-2-pomeranian-bow-tie.jpg (photos/02), web/gallery-3-party-hat.jpg (photos/07), web/gallery-4-tan-fluffy-dog.jpg (fb-photos/01), web/gallery-5-terrier-bandana.jpg (yelp-photos/16, 1000px), web/gallery-6-yorkie-pink-bow.jpg (yelp-photos/23, 1000px) | A freshly groomed dog at La Pawz Dog Care
+- Hero image description: A brown poodle with a fresh, fluffy haircut smiling on the grooming table
+- Not used: photos/04 is a white cat, not a dog as its file name says; yelp-photos/13 is a two-photo composite; yelp-photos/34 shows no crate despite its file name.
 
 ## Pitch notes (not on the page)
-- What their web presence is missing:
-- Hook to open with:
+- What their web presence is missing: Their site lives on the booking vendor's address (wagroster.com/lapawzplano), not their own domain, and lapawz.com, which is printed on old cards and directory listings, no longer loads. The home page badge still says "4.6 on Google, 160 reviews" while Google now shows 4.1 from 163, and a customer who checks will notice. There's no owner or team story even though reviews name Peter, Sebastian, Kelly, Sunny and Moxie, and no links to Facebook or Yelp. Online booking is only a request that staff have to confirm. The listings disagree: Google and the site use (469) 527-2996, while Facebook and Yelp use (972) 599-7870; Yelp shows Wednesdays closed; the Facebook page is named "Le Pawz" and has 1 follower and no reviews. About 1 in 6 Google reviews is 1-star (cuts shorter than asked, matting shaves, payment disputes), some owner replies read as defensive ("we have no record of you"), 10 of the 36 reviews at 3 stars or lower have no reply, and Yelp has had no owner replies since June 2022.
+- Hook to open with: "Your website still tells people you're 4.6 on Google, and Google now says 4.1. Here's a home page on your own name that leads with your groomers' work and the reviews where owners say you cut it exactly how they asked."
+- Research flagged this one as "Likely HAS SITE - SKIP (decision for Morgan)": they have a current, decent WagRoster site with pricing, a hero video and booking requests. The pitch is their own domain and brand, the out-of-date rating, and cleaning up the listings, not "you have no website".
 - Questions to ask in person:
+  - Who owns La Pawz today: Peter, Sebastian, or both? Yelp's owner profile still shows Debbie W. and David. Would the owner like their name and story on the page?
+  - Which phone number is current, (469) 527-2996 or (972) 599-7870? Google uses the first, Facebook and Yelp the second.
+  - Your name shows up three ways: "La Pawz Dog Care" on Google, "LaPawz" on Yelp, "Le Pawz" on Facebook. Which one is right? Should we fix the other two?
+  - Yelp shows you closed on Wednesdays, but Google and your site say 8:30 to 4:30. Can we fix Yelp?
+  - Confirm service areas: Yelp lists Plano, Frisco and Richardson. Should Allen, Murphy or others go on the page?
+  - Do you still offer dog training? Yelp lists it, but your current site doesn't.
+  - Should cat grooming and the wellness care plans get their own cards? They're on your site, but Google doesn't list services, so the mockup leaves them off for now.
+  - Do you have the original logo file (SVG or large PNG)? The only copy online is 300px on Facebook.
+  - Do you own lapawz.com, or could you get it back? It's printed on your old business cards.
