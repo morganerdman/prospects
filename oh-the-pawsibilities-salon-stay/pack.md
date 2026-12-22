@@ -1,6 +1,6 @@
 # Prospect: Oh the Pawsibilities Salon & Stay
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/oh-the-pawsibilities-salon-stay/
 
