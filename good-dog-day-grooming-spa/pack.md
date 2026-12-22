@@ -1,6 +1,6 @@
 # Prospect: Good Dog Day Grooming & Spa
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/good-dog-day-grooming-spa/
 
