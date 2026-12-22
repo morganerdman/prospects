@@ -1,6 +1,6 @@
 # Prospect: Rita’s Grooming Spa
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/ritas-grooming-spa/
 
@@ -160,57 +160,78 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Kalnia 600 (headline, wordmark, stats) / 500 (other headings, card titles, FAQ, cities), tracking -0.01em
+- Body font in use: Alexandria 400, 500, 600
+- Colors in use: primary #33203D (aubergine), accent #F07F2A (bow-tie orange, dark #2A1630 text on it), heading #33203D, tint #F6F0F7. Source: palette C1
+- Corner radius: 14px (cards 21px); hero and About photos are framed as arched salon mirrors (round top, 14px bottom corners), the hero one with a thin accent-colored outline behind it
+- Logo: none, use wordmark (manual/ is empty; the website's gold logo wasn't saved, and fb-logo-source.jpg is a staff group photo, so it isn't on the page)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Kalnia 600/500 | A high-contrast display serif with soft, flared strokes: the polish of a salon sign and the magazine-cover look one owner said her doodle goes home with, without feeling stiff.   H2: Cherry Swash 700 | A friendly serif whose curled terminals read like ribbon, a nod to the bow ties and bows every groomed pup leaves wearing. More boutique, less fashion.   H3: Cherry Bomb One 400 | Puffy, rounded letters, as soft as a freshly blown-out doodle (one review says her pup came home smelling like a vanilla marshmallow). The most playful of the three.
+- B1: Alexandria 400/500/600 | A clean, round geometric sans with open letters, so prices, hours and the phone number read easily on a phone; calm enough to let the headings carry the personality.   B2: Lunasima 400/700 | A warm humanist sans with a slightly hand-drawn rhythm; it feels like a neighborhood shop and sits well next to Cherry Swash or Cherry Bomb One.   B3: Yrsa 400/500/600 (set at 1.125rem, line height 1.6, through `--body-size` and `--body-leading` in its vars) | A book serif set a little larger, for an all-serif, salon-menu feel with Kalnia; the reviews and About story read like a letter from Rita.
+- C1 Bow tie: primary #33203D (text on it #FFFFFF), accent #F07F2A (text on it #2A1630), heading #33203D, text #3B3442, muted #625A6B, page #FFFFFF, tint #F6F0F7, line #E4D7E6, on-hero #FFFFFF, overlay transparent | The bright orange bow ties and bandanas their groomed dogs wear in the Google photos, set against a deep aubergine like a salon wall. Bold and happy, and the button can't be missed.
+- C2 Salon gold: primary #1E3D38 (text on it #FFFFFF), accent #D9AE3A (text on it #1B2623), heading #1E3D38, text #2E3836, muted #56625F, page #FFFFFF, tint #EFF4F1, line #D3DFD8, on-hero #FFFFFF, overlay transparent | A gold like the lettering of the Rita's logo on their website (no logo file yet, so it isn't sampled), paired with a deep spruce green for a calm day-spa feel. The most upscale option, and the closest to the brand they already use.
+- C3 Pink bow: primary #8A2350 (text on it #FFFFFF), accent #F5B4C7 (text on it #4A1029), heading #6B1A3E, text #3E2C35, muted #6B5661, page #FFFFFF, tint #FCF0F4, line #F0D2DD, on-hero #FFFFFF, overlay transparent | Raspberry and soft bow pink, from the pink top-knot bows and bandanas in their Facebook and Google photos. Sweet and boutique, aimed at owners of small fluffy dogs.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (lowest: C2 muted/tint 5.71, C1 muted/tint 5.86, C1 on-accent/accent 6.19). Hero text sits on the solid primary wall, never on the photo, so the overlay is transparent in all three.
+- Fonts were checked against every other pack and the shared claims list for this run: none of the six is used by any other business. All six verified on npm under @fontsource/.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Salon-style dog and cat grooming in Plano, TX
+- Subhead: Baths, full grooms and haircuts for dogs of every size, and cats too, from Rita and her team in West Park Village on Coit Road.
+- Hero image: web/hero-black-doodle-orange-bow-tie.jpg (from photos/google-04.jpg, 2000px, cropped 4:5 from the top, saved at 1200px). Composition: copy on a solid aubergine wall; the photo sits beside it (below the stats on phones) in an arched salon-mirror frame, with a thin bow-tie-orange outline offset behind it.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Plano, Richardson, Dallas, Carrollton (Yelp lists no service area: home city plus nearest neighbors; confirm)
+- Testimonials on page (1 to 2): "Rita was recommended by our neighbors, and we’re so happy we found this place! Booking an appointment was easy, and communication was great. Our foster girlie needed a mini groom, and they did a fantastic job with her. She left the spa with silky hair, a beautifully tidied face and feet, and smelling like a vanilla marshmallow! 🤍" - Monika W. (Google). "Rita’s is a 10/10! Bronx has been twice now, and every time he comes back super excited, smelling amazing, and looking like he’s ready for the cover of Vogue Magazine! 😂 Huge shoutout to the staff for being so patient with my super reactive doodle, Bronxie. I never know what cut I want, but the same groomer always nails it even without a vision. Highly recommend!" - Kaleah N. (Google).
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: Rita’s Grooming Spa
+- License line: MISSING (the website says "Rita is accredited and certified as a professional" but names no certifying body)
+- Email: Rita@ritasgroomingspa.com (Google and website)
+- Thumbtack: none found
+- Trust stat 1: 4.7 | from 160 Google reviews
+- Trust stat 2: 5.0 | from 20 Yelp reviews (Yelp shows 5.0; exact 4.95, over the 4.5 cutoff)
+- Trust stat 3: MISSING (no Yelp "Established in"; the website's "more than 10 years" isn't a Yelp year, so it stays in the About text only)
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog & Cat Grooming in Plano, TX | Rita’s Grooming Spa
+- Page description: Salon-style dog and cat grooming on Coit Rd in Plano, TX: baths, full grooms, haircuts and nail trims. Call (469) 734-1702.
+- Services heading: From a quick bath | to a full spa day
+- Service blurbs: 1. Bath and Groom: A bath and blow dry, or a mini groom that tidies the face and feet between haircuts. 2. Full Grooming: The full visit: bath, blow dry, haircut and finishing touches, for dogs of every size and cats. 3. Pet Haircuts: Teddy bear cuts, poodle and doodle styles, or bring a photo of the look you want. 4. Nails and Ears: Nail clipping or grinding and ear cleaning, on their own or added to any bath or groom. (Cards 1-3 are the Yelp Services Offered in order: "Bath and groom only", "Full grooming", "Pet haircut". Card 4 is the next Google review service tags that aren't already covered: "Dog ear cleaning" (7) and "Dog nail trimming" (6), merged into one card. Blurb facts: website service and price list (bath, mini groom / puppy package, poodle and doodle prices, cat prices, dogs priced from under 15 to 100+ lbs, nail clipping and grinding add-ons), Google review tags (bathing and blow dry), and Google reviews (mini groom tidying face and feet, teddy bear haircut, matching a photo, monthly bath and nail trim).)
+- About heading: Rita and her team
+- About body: Rita’s Grooming Spa is a salon-style spa in West Park Village, focused on giving every pet a positive and luxurious experience. For more than 10 years, Rita has cared for fur babies and their owners, and today her team grooms dogs of every size, from under 15 pounds to over 100, plus cats. You can book and get updates by phone or text. (Facebook/website description, Google "located in West Park Village", website About Us owner line, website price lists, Google review tags for cats, and the website booking notice plus Google and Yelp reviews for texting.)
+- Footer tagline: A salon-style spa focused on a positive and luxurious experience for every dog. (their own Facebook description, shortened)
+- FAQ 1: What are your hours? | Monday to Saturday, 9 AM to 4:30 PM. We're closed on Sunday.
+- FAQ 2: Do you groom cats? | Yes. Along with dogs, we groom cats, with baths, brushing, mini grooms and shave-downs.
+- FAQ 3: Do you take large dogs? | Yes. We groom dogs of every size, from under 15 pounds to over 100, including poodles and doodles.
+- FAQ 4: How can I pay? | We take credit cards, debit cards and tap-to-pay mobile payments.
+- FAQ sources: 1. Google hours. 2. Website cat price list (Shave & Bath, Shave, Bath, Brushing, Mini Groom) and the "Cat grooming and styling" Google review tag. 3. Website dog price list by weight (under 15 lbs to 100+ lbs) and Poodles and Doodles list. 4. Google amenities (credit cards, debit cards, NFC mobile payments). No walk-in or prices question: walk-ins only come from one Yelp review, and the website's two price lists disagree on cats.
+- Hours on page: Mon-Sat 9 AM–4:30 PM, Sun Closed (Google).
+- Links on page: Google profile (footer icon and "Leave Us A Review"), Facebook, Yelp.
+- Section headings rewritten: gallery "Fresh from the spa", FAQ "Good to know before your visit", reviews "What owners say at pickup" (eyebrow "Reviews"), areas "Pets come to us from".
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/service-bath-doodle-orange-bandana.jpg (photos/google-03) | A cream doodle in an orange bandana sitting on the grass after a bath 2. web/service-full-groom-bichon-on-table.jpg (fb-photos/fb-06, 958px, card only) | A groomer finishing a fluffy white bichon on a lit grooming table 3. web/service-haircut-teddy-face.jpg (photos/google-02) | Close-up of an apricot doodle with a soft, rounded teddy bear face 4. web/service-nails-ears-shih-tzu.jpg (photos/google-05) | A white shih tzu with neat dark ears, freshly groomed
+- About: web/about-groomer-with-maine-coon.jpg (fb-photos/fb-01, 720px) | A groomer at Rita’s hugging a big, fluffy orange Maine Coon cat
+- Gallery, up to 6: web/gallery-1-poodles-on-sofa.jpg (fb-cover.jpg), web/gallery-2-black-poodle-bow-tie.jpg (photos/google-07), web/gallery-3-apricot-doodle-on-table.jpg (photos/google-01), web/gallery-4-pomeranian-red-bow-tie.jpg (fb-photos/fb-10), web/gallery-5-terrier-pink-bandana.jpg (photos/google-08), web/gallery-6-yorkie-pink-bow.jpg (fb-photos/fb-05) | A dog or pair of poodles freshly groomed at Rita’s Grooming Spa, many wearing a bow tie, bow or bandana
+- Hero image description: A happy black doodle with a fresh, fluffy trim and an orange bow tie, sitting with its tongue out
+- Photo descriptions that don't match the Photos list (checked by eye): google-01 is an apricot (not white) doodle on the grooming table; google-08 is a white and gray wire-haired terrier mix in a pink bandana, not a black Pomeranian; fb-07 is an apricot doodle with a pink bow, not a white poodle; fb-08 is two doodles at a gate with two people, not a Pomeranian; fb-09 is a white bichon/poodle with a red bow tie and fb-10 a cream Pomeranian with a red bow tie; fb-11 to fb-13 are a black chow-type dog, and fb-14 is a Bedlington terrier. Alts above describe what the photos show. The kennel photos (fb-03, fb-04) were left off. No Yelp photos are used (all are client home shots under 1000px).
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: They have a Wix site, but online booking tells people to call or text a second number afterward to confirm, so it isn't really online booking. Every price and service description is a screenshot image (unreadable to Google, hard to read on a phone), and the cat prices on the Book Online page ($50) and the Our Services image ($70+ bath, $85+ mini groom) disagree. No hours anywhere on the site, no reviews or star rating despite 4.7 from 160 Google reviews and 5.0 on Yelp, no contact form, phone numbers aren't tap-to-call, two phone numbers with no explanation, a Wix stock video in the hero, an About page with an empty "Our Team" section, and 57 of 63 home page images have no alt text. Facebook hasn't posted since April 2024. They showed up in 2,911 Yelp searches, and people also searched for poodle and goldendoodle grooming, cat grooming and nail trims, which the site can't rank for while it's all images.
+- Hook to open with: "Rita, 160 Google reviews at 4.7 and you showed up in 2,911 Yelp searches, but your website hides your prices in screenshots and tells people who book online to call you anyway. Here's a page that shows your hours, your reviews and your bow-tie dogs, and rings (469) 734-1702 in one tap."
+- Questions to ask in person:
+  - Which is the main line: (469) 734-1702 (Google, Facebook, Yelp) or 214-713-7180 (website footer and booking notice)? Is 214-713-7180 the texting line?
+  - Is the online booking system fixed, or would a booking link that confirms on its own help?
+  - Which cat prices are current: the Book Online $50 or the Our Services $70+ bath / $85+ mini groom?
+  - Confirm service areas: the mockup lists Plano, Richardson, Dallas and Carrollton.
+  - Can we say "more than 10 years" on the page, as the website does? Which certification does Rita hold (the site says accredited and certified but names no body)? It could go in the license line.
+  - Are walk-ins still welcome for nail trims (one Yelp review says so)? It would make a good FAQ.
+  - Do you have the gold logo as an SVG or large PNG? The page uses a wordmark until then.
+  - Would you like the team on the page? Reviews name Christy, Anna, Amber, Helen and Denise, and the About page has an empty "Our Team" heading. Is the groomer holding the Maine Coon in the Facebook photo Rita?
+  - Would you want the pet birthday cakes and gift certificates on the home page?
+  - Pitch caution: recent Google reviews include a Sep 2026 2-star (cut shorter than asked) and a Sep 2026 1-star (rude front desk). The page asks owners for reviews, so be ready if she brings these up.
