@@ -1,6 +1,6 @@
 # Prospect: Pat's Pet Grooming
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/pats-pet-grooming/
 
