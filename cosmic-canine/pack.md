@@ -1,6 +1,6 @@
 # Prospect: Cosmic Canine
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/cosmic-canine/
 
