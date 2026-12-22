@@ -1,6 +1,6 @@
 # Prospect: Pet Wants West Plano
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/pet-wants-west-plano/
 
@@ -133,57 +133,80 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Patua One 400 (its only weight; headline, headings, wordmark, stats, FAQ questions, cities), tracking -0.005em, sized at 0.92x the template scale because it runs wide
+- Body font in use: Kantumruy Pro 400, 500, 600 (1rem, line height 1.55)
+- Colors in use: primary #46351F (stamp-ink brown), accent #55651A (olive, from the logo ring), hero panel #CDB083 (kraft paper), tint #F4EDE1. Source: palette C1
+- Corner radius: 10px (cards and review cards 15px, hero photo 20px)
+- Logo: none, use wordmark ("Pet Wants" in the header font with "West Plano" under it in the body font). manual/ is empty; fb-logo-source.jpg was only a color reference and is not on the page.
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Patua One 400 | A chunky, friendly slab like the lettering stamped on a Pet Wants food bag: warm and sturdy, and easy to read on a phone.   H2: Antonio 700/600 | Tall, narrow letters like the shelf tags and signs in a fresh-food market: crisp and current, and long headings fit on one line.   H3: Libre Bodoni 700/600 | A polished high-contrast serif with a boutique feel, for leaning into the grooming salon side of the shop.
+- B1: Kantumruy Pro 400/500/600 | Open, rounded and plain-spoken: clear for prices, hours and delivery days, and quiet enough to let the heading font lead.   B2: Varta 400/500/600 | A compact humanist sans with a slightly hand-cut feel; fits more on a line and pairs well with the narrow Antonio.   B3: Ibarra Real Nova 400/500/600 | A warm book serif that reads like a note from the owner; the homiest of the three, best with Patua One or Libre Bodoni.
+- C1 Kraft bag: primary #46351F (text on it #FFFFFF), accent #55651A (text on it #FFFFFF), hero panel #CDB083 (text on it #2F2314), heading #3A2B1A, text #3B3026, muted #67574A, page #FFFFFF, tint #F4EDE1, line #E2D5C0, overlay transparent | The kraft paper bag and the brown and olive stamp of the Pet Wants logo, so the page looks like the bags customers carry home. Earthy and natural, which suits fresh, slow-cooked food.
+- C2 Green wall: primary #173826 (text on it #FFFFFF), accent #2E6A21 (text on it #FFFFFF), hero panel #AFD25A (text on it #14301C), heading #173826, text #233229, muted #4D5E52, page #FFFFFF, tint #F0F6E2, line #D5E4BC, overlay transparent | The lime green walls in the store and grooming room (they show up behind the dogs in the photos), with deep forest green. Bright, fresh and grocery-market.
+- C3 Salon pink: primary #2E1B33 (text on it #FFFFFF), accent #B32D5E (text on it #FFFFFF), hero panel #F5DCE3 (text on it #2E1B33), heading #2E1B33, text #3A2E3C, muted #66566A, page #FFFFFF, tint #FBF0F3, line #EED6DE, overlay transparent | Blush and raspberry like the pink grooming loops in their photos, with a deep plum for text. Soft and boutique, it puts the grooming salon first.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md, checked numerically (lowest: C1 muted on tint 5.94; on-accent/accent 6.44 / 6.56 / 6.08; hero text on the hero panel 7.39 / 8.30 / 12.29). Hero text sits on a solid hero panel (new `--color-hero`, filled in every palette), never on the photo, so the overlay is transparent in all three.
+- Each heading option also sets `--heading-scale` (Patua One 0.92, Antonio 1.12, Libre Bodoni 1) and each body option sets `--size-body` and `--leading-body`, so every combo looks evenly sized.
+- Fonts were checked against every other pack and this run's shared claims list: none of the six is used by any other business. All six verified on npm under @fontsource/.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Fresh pet food and grooming in West Plano
+- Subhead: Small-batch, slow-cooked food, healthy treats and cage-free grooming for dogs and cats, from a women-owned shop on Preston Rd.
+- Hero image: web/hero-groomed-goldendoodle.jpg (from photos/01-goldendoodle-freshly-groomed-on-grooming-table.jpg, 1816px, cropped 4:5 to the dog, saved at 1080px). Composition: a kraft-paper colored panel (palette hero color with a faint paper grain) holds the copy; the photo sits beside it on tablet and desktop and below the copy on phones. The bottom edge of the panel is pinked like the cut top of a paper food bag.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Plano, Dallas, Addison, Carrollton (no Yelp service area: home city plus the nearest neighbors to 1501 Preston Rd in southwest Plano; confirm)
+- Testimonials on page (1 to 2): "We can't say enough about this place. We moved to the area about a year ago and were so happy to find Sharmeen and her store. Pet Wants has the best food, chews and treats. Finding a good groomer has been a struggle, but Luis is THE BEST! They take such good care of our Remington!" - William D. (Google). "I was so anxious to take my boys to a new groomer, but as soon as I walked in, Sharmeen made us feel at ease! Camille did the best job on our boys' grooms and they were the most relaxed upon pickup I've ever seen them. Grooming typically makes them very anxious and tired. We will definitely be back!" - Kara E. (Google).
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: Pet Wants West Plano
+- License line: MISSING
+- Email: sjilla@petwants.com (Facebook page email; Google lists none)
+- Thumbtack: none found
+- Trust stat 1: 4.9 | from 79 Google reviews
+- Trust stat 2: MISSING (no Yelp "Established in")
+- Trust stat 3: MISSING (Yelp rating is 4.2, under the 4.5 cutoff)
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Fresh Pet Food & Grooming in Plano, TX | Pet Wants West Plano
+- Page description: Small-batch pet food, healthy treats and cage-free dog and cat grooming at 1501 Preston Rd in Plano, TX. Call (469) 214-2101.
+- Services heading: Food, treats and grooming | for dogs and cats
+- Service blurbs: 1. Healthy treats: Chews, bones and scratch-made treats for dogs and cats. 2. Natural pet food: Small-batch, slow-cooked food made from fresh, all-natural ingredients, delivered to your door. 3. Dog & cat grooming: Haircuts, nail trims and full grooming packages, all cage-free. 4. Pet supplies: Toys and everyday must-haves, plus help choosing the right food. (Cards follow the source order: the two Google review tags that name an offering, "healthy treats" and "natural items", then the Google categories "Pet groomer" and "Pet supply store"/"Pet store". The other tags (rescue dog, comfortable and relaxed pet, first time groomer, informative staff, awesome owner, welcoming atmosphere, walk-in, happy pets) describe the experience, not a service, so they don't get cards. Blurb facts: Google reviews ("best food, chews and treats", "scratch made food/treats"), the Google owner description (small-batch, slow-cooked food with delivery; haircuts, nail trimming, full grooming packages; cage-free), Yelp specialties (fresh, all-natural ingredients), Google review 9 (dogs and cats), Yelp reviews RoseAnn J. ("toys and other must haves") and Lina K. ("very helpful with product choices").)
+- About heading: Inspired by Luka
+- About body: Pet Wants West Plano is owner Sharmeen’s one-stop shop for pet nutrition, wellness and education. Her best furry friend, Luka, was the inspiration, and her family has lived in Plano for years. Stop in for small-batch, slow-cooked food and healthy treats, or book a cage-free groom for your dog or cat. (Yelp owner bio, Google owner description; about eyebrow "Women-owned, by a Plano family" from the Google women-owned attribute and the Yelp bio. Franchise boilerplate from Yelp specialties and the website's Our Story details left off.)
+- Footer tagline: Fresh food, healthy treats and cage-free grooming for dogs and cats in West Plano.
+- FAQ 1: What are your hours? | Monday to Wednesday, 10 AM to 6 PM. Thursday, 10 AM to 2 PM. Saturday, 12 to 6 PM. Closed Friday and Sunday.
+- FAQ 2: Do you groom cats? | Yes. We groom both dogs and cats, and we keep them separate.
+- FAQ 3: Do you deliver? | Yes. We deliver fresh food to your door on Tuesdays, Thursdays and Saturdays.
+- FAQ 4: Do you offer a military discount? | Yes, we offer a military discount.
+- FAQ sources: 1. Google main hours (Google wins the hours conflict with the website and Yelp). 2. Google review 9 (Nathan M.), backed by the cat packages on the booking page. 3. Google owner description and Google Delivery hours (Tue, Thu, Sat; the website agrees on the days). Delivery time windows left off because Google and the website disagree. 4. Yelp amenity "Offers military discount".
+- Hours on page: Sun Closed, Mon-Wed 10 AM–6 PM, Thu 10 AM–2 PM, Fri Closed, Sat 12–6 PM (Google main hours).
+- Address on page: 1501 Preston Rd, Suite 500, Plano, TX 75093 (Google's address with its "Sute" typo corrected).
+- Links on page: Google profile (footer icon and "Leave Us A Review"), Facebook, Yelp.
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/service-treats-senior-dog.jpg (yelp-photos/04, 750px, card only) | A gray-muzzled fawn dog gently taking a treat from a hand 2. web/service-food-cat.jpg (yelp-photos/07, 932px, card only) | A black and white cat eyeing a few pieces of food next to a Pet Wants fresh pet food card 3. web/service-grooming-doodle-on-table.jpg (photos/06) | A curly doodle sitting on the grooming table in a pile of freshly trimmed fur 4. web/service-supplies-doodle-at-counter.jpg (yelp-photos/03, 750px, card only) | A brown curly doodle with its paws up on the store counter beside a bag of food and the lime green wall
+- About: web/about-doodle-in-store.jpg (photos/04, cropped to leave out a customer's legs) | A curly red doodle on a pink leash sitting in the store, with bags of pet food on the shelves behind
+- Gallery, up to 6: web/gallery-1-dark-dog-on-table.jpg (photos/02), web/gallery-2-white-doodle-green-wall.jpg (photos/07), web/gallery-3-parti-doodle-on-couch.jpg (photos/08), web/gallery-4-cream-doodle-on-rug.jpg (photos/03), web/gallery-5-gray-doodle-with-chew.jpg (yelp-05), web/gallery-6-senior-dog-and-treat.jpg (yelp-02) | Dogs who come to Pet Wants West Plano for food and grooming
+- Hero image description: A freshly groomed apricot goldendoodle sitting on the grooming table in the Pet Wants salon
+- Photo notes (contents checked by eye): fb-photos/01 "beagle puppy" is really a gray-muzzled brown lab-type dog chewing a bully stick on a deck; both fb-photos are polished franchise marketing shots with a Pet Wants bag, so they were left off in favor of real customer and store photos. photos/05 "in store" is really a kitchen at home (same jute rug and likely the same dog as photos/03). photos/08 "red collar" is a blue collar with a pink tag. photos/02 "gray schnauzer mix" reads as a dark brown or black doodle-type dog. yelp-07 was cropped so a framed family photo of a child on the counter is not on the page. fb-cover.jpg (960px stock-style spaniel) not used.
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: They have a modern franchise store (online shop and grooming booking), but grooming is buried: the nav's "Grooming Services" goes straight into the booking flow, and the only grooming page is leftover copy from Pet Wants Naperville, Illinois ("New pricing in affect January 2025", "Pet Wants Naperville", a different price menu) that search engines still index. The site title and branding are food-only, and none of their 79 Google reviews at 4.9 or their groomers (Luis, Camille) appear anywhere. Store hours on the website (open Fri and Sun, Thu until 6) don't match Google (closed Fri and Sun, Thu until 2), and Yelp has a third set; delivery windows also disagree. /terms-conditions and /sitemap.xml return 404. A franchise vendor's New York phone number shows up in the brand data.
+- Hook to open with: "Sharmeen, you have 79 Google reviews at 4.9, many of them naming Luis and Camille, but the grooming page on your website still talks about Pet Wants Naperville, Illinois, and it's still indexed by search engines. Here's a West Plano page that puts your groomers, your food and your reviews up front."
+- Questions to ask in person:
+  - Which hours are right? Google says closed Friday and Sunday and Thursday until 2 PM; the website and Yelp say open seven days. Are Google's hours temporary?
+  - Which delivery window is current: Tue/Thu 4-8 PM and Sat 12-6 PM (Google) or Tue/Thu 10-6 and Sat 11-5 (website)?
+  - Yelp lists you as "Pet Wants" with no street address, and Google spells the suite "Sute 500". Want help fixing both?
+  - What can a franchisee change on the website? Would the franchise allow a separate grooming page or landing site for West Plano?
+  - Confirm service areas: the mockup lists Plano, Dallas, Addison and Carrollton. Where do you deliver?
+  - Is sjilla@petwants.com the email customers should use, or is there a store address?
+  - Do you offer a rescue discount (a Google reviewer from a dog rescue mentions one)? Could it go on the page?
+  - Can we use a photo of Luka for the about section?
+  - Do you have the logo as an SVG or large PNG, and are there franchise brand rules for colors and fonts?
+  - Is there a photo of the grooming room or the storefront you like? Most of the usable photos online are customers' dogs at home.
+  - Pitch caution: the only 1-star Google review (Aug 2026) alleges a spinal injury after grooming, and a Nov 2026 4-star mentions a choppy cut; both have owner replies. Not used on the page. One "not recommended" Yelp review appears to be the owner reviewing her own store.
