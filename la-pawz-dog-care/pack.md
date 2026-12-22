@@ -1,6 +1,6 @@
 # Prospect: La Pawz Dog Care
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/la-pawz-dog-care/
 
