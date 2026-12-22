@@ -1,6 +1,6 @@
 # Prospect: Patriot Dog Training
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/patriot-dog-training/
 
@@ -145,57 +145,77 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Saira Condensed 700 (headline), 600 (other headings), tracking -0.005em; wordmark set in 700 capitals like the ribbon on their shield logo
+- Body font in use: Chivo 400, 500, 600
+- Colors in use: primary #1C2D5A (navy), accent #B3192E (red); heading #14213F, tint #EDF1F7. Source: palette C1
+- Corner radius: 2px (crisp, squared-off corners on buttons, cards and photos)
+- Logo: none, use wordmark (manual/ is empty; the Facebook shield logo is a 612px reference only and is not on the page)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Saira Condensed 600/700 | Squared-off, condensed letters with a stenciled-equipment feel, close to the blocky capitals on their shield ribbon; the most disciplined of the three.   H2: Graduate 400 | Varsity block slab, like lettering on a team jersey: fits a board-and-train program where dogs come home "graduated"; louder and friendlier.   H3: Libre Baskerville 700 | Colonial-era American serif, the kind of type Ben Franklin championed; the traditional, flag-and-founders reading of "Patriot".
+- B1: Chivo 400/500/600 | Sturdy American-style grotesque with firm, plain letters; pairs with Saira Condensed without competing.   B2: Public Sans 400/500/600 | The typeface the US government designed for its own websites: neutral, very readable on phones, a quiet nod to service.   B3: PT Serif 400/700 | Sturdy reading serif that feels like a printed field manual; best with Libre Baskerville or Graduate.
+- C1 Shield: primary #1C2D5A (text on it #FFFFFF), accent #B3192E (text on it #FFFFFF), heading #14213F, text #2E3645, muted #556072, page #FFFFFF, tint #EDF1F7, line #D3DBE7, on-hero #FFFFFF, overlay transparent | The navy and red of their own shield logo and van wrap, so the page looks like it belongs to the brand people already know.
+- C2 Field kit: primary #3B4528 (text on it #FFFFFF), accent #C9A66B (text on it #22261A), heading #2C331D, text #393D31, muted #5E6352, page #FFFFFF, tint #F0F1E8, line #D9DBC8, on-hero #FFFFFF, overlay transparent | Olive drab and coyote tan from working-dog gear and the Hill Country field in their trainer photos; earthy, no flag colors.
+- C3 Training floor: primary #34383E (text on it #FFFFFF), accent #1D63C6 (text on it #FFFFFF), heading #22262B, text #363B42, muted #5A616B, page #FFFFFF, tint #EEF0F2, line #D5D9DE, on-hero #FFFFFF, overlay transparent | The gray studio floor and bright blue training leash that run through every one of their Facebook dog portraits; modern and calm.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md. Hero text sits on the solid primary panel beside the photo (above it on phones), never on the photo, so the overlay is transparent in all three.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Dog training and boarding in Dallas, TX
+- Subhead: Veteran-owned board and train, puppy and adult training, and boarding in Far North Dallas, with pickup and delivery to make drop-off easier.
+- Hero image: web/hero-benny-shepherd.jpg (from photos/google-01.jpg, 2000px). Composition: split hero. Copy sits on a solid primary panel on the left, the photo fills the right half on wide screens and sits above the copy on phones. A thin stripe in the accent color runs along the bottom of the hero, borrowed from the stripes on their shield. The gallery is a "roll call": six of their matching gray-studio Facebook portraits in an even 4:5 grid.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Dallas, Plano, Richardson, Addison (no Yelp service area: home city plus the nearest neighbors to 75252)
+- Testimonials on page (1 to 2): "Benny and his team did an amazing job with my puppy Giovanni. I sent Gio to them after a week of purchasing him, he had a lot of things he needed to work on such as potty training, separation anxiety, crate and leash training and more. I sent him to PDT for 6 weeks but he was actually there for 7. Benny and his team were constantly keeping me updated on his current progress which was great, and answered any and all questions I had throughout the whole process. Their facility’s are spotless and the staff obviously cares about each and every dog just as much as the owner. My puppy came out a completely different dog, in all the best ways. He maintained his cute personality but gained so many valuable attributes as a new family member. Even after I got him back, they are still in contact with me to check up on how the transition is going. I would highly recommend Benny and his team if you’re looking to improve your dogs behavior. 100/5 stars. Thanks so much 🙏🏼" - Bryson H. (Google). "Benito, Erica and their entire team went above and beyond with our lab "Bear". We highly recommend their team for training your pup. The pickup and delivery service makes our life easier, especially during boarding. Thank you Patriot Dog Training!" - Rick D. (Google).
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: Patriot Dog Training
+- License line: MISSING
+- Email: admin@patriotdogtraining.com (Facebook DFW page and website; Google has none)
+- Thumbtack: none found
+- Trust stat 1: 5.0 | from 10 Google reviews
+- Trust stat 2: MISSING (no Yelp "Established in", no Yelp rating)
+- Trust stat 3: MISSING
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog Training & Boarding in Dallas, TX | Patriot Dog Training
+- Page description: Veteran-owned dog training in Far North Dallas: board and train, puppy and adult training, and boarding. Call (469) 333-0005.
+- Services heading: Train them, board them, | or both at once
+- Service blurbs: 1. Board and Train: Your dog stays and trains with us for 3 to 8 weeks, with progress updates along the way. 2. Dog Training: Puppy and adult training for potty, crate and leash habits, anxiety and everyday manners. 3. Dog Boarding: Overnight stays while you’re away, with pickup and delivery to make drop-off easier.
+- Services source: Google has no Services list and Yelp has no Services Offered, so the cards come from Google's review "services" options (Dog boarding with training, Dog training, Dog boarding), backed by the review tags "boarding" and "dog training". The fourth source, Google categories, only adds "Dog trainer", already covered, so there are 3 cards. The website's daycare, private lessons and group classes have no Google or Yelp source and are left off. Blurb details: 3 to 8 weeks from the website's program lengths (Part 1 Research notes); updates, potty/crate/leash training and anxiety from Bryson H. and Amber S.'s Google reviews; pickup and delivery from Rick D.'s Google review.
+- About heading: Started by a Navy veteran
+- About body: Patriot Dog Training is veteran owned. Founder Benito “Benny” Olson is a Navy veteran who has trained dogs for Navy SEAL teams, and he wrote the book “The Underdogs.” Today Benny, Erica and the team work with puppies, rescues and family dogs, and they keep checking in after your dog comes home. (Google description "veteran owned"; owner bio from the website About page in Part 1; Erica, rescues and the follow-up from Google reviews.)
+- Footer tagline: Veteran-owned dog training and boarding in Far North Dallas.
+- FAQ 1: When are you open? | Thursday through Sunday, 9 AM to 5 PM. We’re closed Monday through Wednesday. (Google, matches Yelp)
+- FAQ 2: How long is a board and train program? | Programs run 3, 4, 6 or 8 weeks, depending on what your dog needs. (website program lengths in Part 1 Research notes)
+- FAQ 3: Can you pick up and drop off my dog? | Yes. Pickup and delivery is available for training and boarding. Ask about it when you call. (Rick D.'s Google review; website door-to-door DFW service)
+- FAQ 4: Is your building wheelchair accessible? | Yes. Both the entrance and the parking lot are wheelchair accessible. (Google attributes)
+- Hours on page: Thu-Sun 9 AM–5 PM, Mon-Wed Closed (Google, matches Yelp). Holiday "might affect these hours" notices are not on the page.
+- Links on page: Google profile (footer icon and "Leave Us A Review"), Facebook DFW page. Yelp left off: the Yelp page is unclaimed with 0 reviews and 0 photos, so it would only send visitors to an empty page.
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/service-board-train-ramp.jpg (photos/google-03.jpg, 960px) | A trainer guiding a German shepherd-type dog up a wooden ramp outdoors 2. web/service-training-table.jpg (photos/google-06.jpg) | A brown and white pit bull-type dog tilting its head on a blue training table 3. web/service-boarding-cot.jpg (fb-photos/fb-01.jpg) | A gray and white pit bull-type puppy sitting on a blue raised dog cot
+- About: web/about-trainer-malinois.jpg (photos/google-02.jpg) | A trainer in a blue shirt working with a Belgian Malinois-type dog on a round training platform indoors
+- Gallery, up to 6: web/gallery-1-fb-03.jpg (fb-03), web/gallery-2-fb-09.jpg (fb-09), web/gallery-3-fb-07.jpg (fb-07), web/gallery-4-fb-15.jpg (fb-15), web/gallery-5-fb-05.jpg (fb-05), web/gallery-6-fb-17.jpg (fb-17) | Dogs sitting calmly on leash for their portraits at Patriot Dog Training
+- Hero image description: A trainer kneeling in tall grass beside a black German shepherd-type dog
+- Left off on purpose: google-07 (a groomed dog; grooming isn't a service here), google-04/05/08 (customer photos that don't show training), fb-cover (van wrap shows the San Antonio 830 number), fb-logo-source (reference only).
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: The Google listing for the Dallas location sends people to the San Antonio site. The home page title says "San Antonio, TX", the footer shows the Bulverde address, the (830) number and Bulverde hours, and the Dallas address (17811 Davenport Rd Ste 1) and Dallas phone (469) 333-0005 appear nowhere on the site. The Dallas page offers "Dallas group and private classes" while the newer DFW page says dogs train in Bulverde, so a Dallas visitor can't tell where their dog would go. The home page shows a broken Instagram shortcode as raw text, "Reservations" drops new customers on a Gingr login, none of the Dallas listing's ten 5-star Google reviews appear on the site, and the link preview image is the "All Pet" logo instead of Patriot's.
+- Hook to open with: "Your Dallas location has a perfect 5.0 on Google and showed up in 972 Yelp searches, but anyone who clicks through lands on a San Antonio website with an 830 number. Here's a Dallas home page with your Dallas phone, address, hours and reviews."
+- Questions to ask in person:
+  - Is the Davenport Rd location still open as a facility, and do Dallas dogs train there or in Bulverde with pickup and delivery? The page says neither, so it can go either way.
+  - Are Thursday to Sunday, 9 AM to 5 PM still the Dallas hours? Google flags Christmas Eve, Christmas and Boxing Day as "might affect these hours" with no holiday hours set.
+  - Confirm service areas. The page shows Dallas, Plano, Richardson and Addison (your city plus the nearest neighbors); which cities do you pick up from?
+  - Your Facebook page is named "Patriot Dog Training Dallas-Fort Worth" while Google and Yelp say "Patriot Dog Training". Which name should the Dallas site use?
+  - Which services does the Dallas location offer: daycare, private lessons and group classes too? Google and Yelp list no services, so the page only shows board and train, training and boarding. Adding a Services list to your Google profile would help too.
+  - Are the 3, 4, 6 and 8-week program lengths and prices (Bronze $2,700 to Noble $8,000) the same for Dallas? Should prices go on the site?
+  - Can we name Benny and Erica on the page, and use Benny's Navy and SEAL-team background and "The Underdogs"? Is the trainer in the field photo Benny?
+  - Your Yelp page is unclaimed with no photos or reviews. Want help claiming it? It's already showing up in searches.
+  - Do you have the shield logo as an SVG or large PNG? The only copy we have is 612px from Facebook, so the mockup uses a text wordmark.
+  - One Google review on the Dallas listing praises a grooming appointment. Do you groom, or was that review meant for another business?
+  - Many of the Facebook portraits look like the Bulverde facility. Do you have photos from the Dallas location?
