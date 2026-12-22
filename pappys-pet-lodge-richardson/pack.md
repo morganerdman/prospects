@@ -1,6 +1,6 @@
 # Prospect: Pappy's Pet Lodge - Richardson
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/pappys-pet-lodge-richardson/
 
