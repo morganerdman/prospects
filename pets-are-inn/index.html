@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>In-Home Pet Boarding in Plano, TX | Pets Are Inn</title>
+<meta name="description" content="Cage-free pet boarding in Plano, TX. Your pet stays with a pre-screened host family as the only guest, with pet taxi pick up. (972) 424-8400.">
+
+<!-- ============================================================
+     BRAND BLOCK: the only part you edit to restyle a business.
+     If you change a font name, change it in the @import line too.
+     ============================================================ -->
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Solway:wght@700;800&family=Anek+Latin:wght@400;500;600&display=swap");
+
+:root {
+  /* Colors: palette C1 "Pet taxi", from the magenta and turquoise stripes on their van */
+  --color-primary: #0D5C63;       /* hero wall, nav button, footer, call bar */
+  --color-on-primary: #FFFFFF;    /* text on primary */
+  --color-accent: #B5175E;        /* main quote button, key tag */
+  --color-on-accent: #FFFFFF;     /* text on accent */
+  --color-heading: #0A3F45;
+  --color-text: #22343A;
+  --color-muted: #4B5F66;
+  --color-page: #FFFFFF;          /* page and card background */
+  --color-tint: #EAF5F5;          /* alternating sections */
+  --color-line: #C9E2E3;          /* borders and image placeholders */
+  --color-on-hero: #FFFFFF;
+  --hero-overlay: transparent;    /* hero text sits on the solid primary wall, not the photo */
+
+  /* Type */
+  --font-heading: "Solway", Rockwell, Georgia, serif;
+  --font-body: "Anek Latin", "Trebuchet MS", Arial, sans-serif;
+  --weight-h1: 800;
+  --weight-heading: 700;
+  --tracking-heading: -0.01em;
+  --body-size: 1.0625rem;
+  --leading-body: 1.55;
+
+  /* Radius: cards and small tiles scale from this one value */
+  --radius: 14px;
+
+  /* Spacing scale */
+  --space-1: 7px;
+  --space-2: 10px;
+  --space-3: 15px;
+  --space-4: 20px;
+  --space-5: 30px;
+  --space-6: 40px;
+  --space-7: 60px;
+  --space-8: 100px;
+}
+</style>
+<!-- ==================== END BRAND BLOCK ==================== -->
+
+<style>
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--color-page);
+  color: var(--color-text);
+  font: 400 var(--body-size)/var(--leading-body) var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, ul, blockquote, figure { margin: 0; }
+ul { padding: 0; list-style: none; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; background: var(--color-line); }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3 {
+  color: var(--color-heading);
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading);
+  letter-spacing: var(--tracking-heading);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+h1 { font-size: 2.25rem; font-weight: var(--weight-h1); line-height: 1.04; }
+h2 { font-size: 1.75rem; line-height: 1.14; }
+h3 { font-size: 1.125rem; line-height: 1.2; letter-spacing: -0.02em; }
+p { overflow-wrap: anywhere; }
+:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; }
+.hero :focus-visible, .footer :focus-visible { outline-color: currentColor; }
+
+/* ---------- Empty states ----------
+   data-if holds a token. If the token is filled with nothing (or the
+   word MISSING), the element disappears along with its label. */
+[data-if=""], [data-if="MISSING"] { display: none !important; }
+h1:empty, h2:empty, h3:empty, p:empty, cite:empty, .stat span:empty,
+h2:has(.part):not(:has(.part:not(:empty))) { display: none; }
+.legal-name:not(:empty) + .legal-fallback { display: none; } /* no legal name: use the display name */
+.stats:not(:has(.stat:not([data-if=""], [data-if="MISSING"]))),
+.hours:not(:has(li:not([data-if=""], [data-if="MISSING"]))),
+.socials:not(:has(a:not([data-if=""], [data-if="MISSING"]))),
+.review:has(blockquote p:empty),
+.reviews:not(:has(blockquote p:not(:empty))),
+.faq-item:has(p:empty), .faq-item:has(summary:empty),
+.faq:not(:has(summary:not(:empty) + p:not(:empty))),
+.about:has(.about-body:empty) { display: none; }
+
+/* ---------- Layout ---------- */
+.wrap { width: min(100% - 2 * var(--space-4), 1360px); margin-inline: auto; }
+.section { padding-block: var(--space-7); }
+.tint { background: var(--color-tint); }
+.section-head { display: grid; gap: var(--space-1); margin-bottom: var(--space-6); }
+.section-head.center { justify-items: center; text-align: center; }
+.eyebrow { display: flex; align-items: center; gap: 9px; color: var(--color-heading); font-size: 0.9375rem; font-weight: 600; line-height: 1.2; }
+/* Accent detail: a small key-tag grommet before each eyebrow, from the "Inn" in the name */
+.eyebrow::before { content: ""; flex: none; width: 9px; height: 9px; border: 2.5px solid var(--color-accent); border-radius: 50%; }
+.section-head.center .eyebrow { justify-content: center; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  min-height: 50px; padding: 12px 22px;
+  border: 1.5px solid transparent; border-radius: var(--radius);
+  font: 600 0.9375rem/1.2 var(--font-body);
+  cursor: pointer; transition: filter 0.2s, background-color 0.2s;
+}
+.btn:hover { filter: brightness(1.1); }
+.btn-dark { background: var(--color-primary); color: var(--color-on-primary); }
+.btn-outline { border-color: currentColor; }
+.btn-quote { gap: var(--space-5); padding: 5px 5px 5px 20px; background: var(--color-accent); color: var(--color-on-accent); }
+.btn-quote::after {
+  content: ""; width: 39px; height: 39px; border-radius: calc(var(--radius) / 2);
+  background: #FFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b1b1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 18px no-repeat;
+}
+.icon { flex: none; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- Nav ---------- */
+.nav { position: sticky; top: 0; z-index: 10; background: var(--color-page); }
+.nav-row { display: flex; align-items: center; justify-content: space-between; min-height: 76px; }
+.logo { display: flex; align-items: center; min-width: 0; }
+.logo img { width: auto; min-width: 60px; max-width: 170px; height: 56px; object-fit: contain; background: none; }
+.logo img.no-photo { width: 96px; background: var(--color-line); }
+/* Wordmark shows only when there is no logo file */
+.logo img:not([data-if=""], [data-if="MISSING"]) + .wordmark { display: none; }
+.wordmark { color: var(--color-heading); font: 600 1.25rem/1.1 var(--font-heading); letter-spacing: -0.02em; }
+.menu-btn { width: 46px; height: 46px; padding: 11px; border: 0; background: none; color: var(--color-heading); cursor: pointer; }
+.menu-btn .icon { width: 24px; height: 24px; }
+.menu {
+  position: absolute; inset: 100% 0 auto; display: none;
+  padding: var(--space-3) var(--space-4) var(--space-5);
+  background: var(--color-page); border-top: 1px solid var(--color-line);
+  box-shadow: 0 20px 30px rgb(0 0 0 / 0.12);
+}
+.menu.open { display: block; animation: fade 0.2s both; }
+.menu li > a { display: block; padding: 11px 0; color: var(--color-heading); font-weight: 500; }
+.menu .dropdown { display: none; }
+.menu-cta { display: grid; gap: var(--space-2); margin-top: var(--space-3); color: var(--color-heading); }
+
+/* ---------- Hero ---------- */
+.hero { position: relative; isolation: isolate; overflow: hidden; background: var(--color-primary); color: var(--color-on-hero); }
+.hero-row { display: grid; }
+.hero-art { position: relative; justify-self: center; width: min(100% - 24px, 320px); margin-bottom: var(--space-7); }
+.hero-photo { position: relative; aspect-ratio: 4 / 5; overflow: hidden; border-radius: 999px 999px var(--radius) var(--radius); box-shadow: 0 0 0 8px rgb(255 255 255 / 0.14); }
+.hero-photo::after { content: ""; position: absolute; inset: 0; background: var(--hero-overlay); }
+.hero-photo img { object-position: 50% 40%; }
+/* Key tag: a fact from their Yelp page, hung on the photo like a room key */
+.key-tag {
+  position: absolute; left: -6px; bottom: 44px; display: flex; align-items: center; gap: 10px;
+  padding: 11px 22px 11px 14px; border-radius: calc(var(--radius) * 0.6) 999px 999px calc(var(--radius) * 0.6);
+  background: var(--color-accent); color: var(--color-on-accent);
+  font: var(--weight-heading) 1rem/1.15 var(--font-heading); letter-spacing: var(--tracking-heading);
+  box-shadow: 0 10px 24px rgb(0 0 0 / 0.22); transform: rotate(-6deg); transform-origin: left center;
+}
+.key-tag::before { content: ""; flex: none; width: 12px; height: 12px; border: 2.5px solid currentColor; border-radius: 50%; }
+.hero-copy { display: grid; gap: var(--space-5); max-width: 680px; padding-block: 56px var(--space-6); }
+.hero h1 { color: inherit; }
+.license { display: flex; align-items: center; gap: var(--space-2); font-size: 0.875rem; font-weight: 500; }
+.license::before { content: ""; width: 24px; height: 1px; background: currentColor; opacity: 0.6; }
+.hero-sub { max-width: 630px; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); padding-top: var(--space-5); border-top: 1px solid rgb(255 255 255 / 0.45); }
+.stat b { display: block; font: 500 1.375rem/1.25 var(--font-heading); letter-spacing: -0.025em; overflow-wrap: anywhere; }
+.stat span { display: block; font-size: 0.9375rem; line-height: 1.4; overflow-wrap: anywhere; }
+
+/* ---------- Services ---------- */
+.cards { display: grid; gap: var(--space-4); margin-bottom: var(--space-5); }
+.card { padding: var(--space-1) var(--space-1) var(--space-4); border-radius: calc(var(--radius) * 1.5); background: var(--color-page); box-shadow: 5px 3px 10px rgb(0 0 0 / 0.03); }
+.card img { height: auto; aspect-ratio: 3 / 2; border-radius: var(--radius); }
+.card { box-shadow: 0 1px 0 var(--color-line), 0 12px 28px rgb(13 40 45 / 0.06); }
+.card-text { display: grid; gap: var(--space-1); padding: var(--space-3) 9px 0; }
+.card-text p { color: var(--color-muted); }
+
+/* ---------- About ---------- */
+.about-row { display: grid; gap: var(--space-5); }
+.about-photo { width: min(100%, 460px); aspect-ratio: 4 / 5; border-radius: 999px 999px var(--radius) var(--radius); overflow: hidden; }
+.about-text { display: grid; justify-items: start; gap: var(--space-4); }
+.about-text .eyebrow { margin-bottom: calc(var(--space-1) - var(--space-4)); }
+.about-text .btn { margin-top: var(--space-3); }
+
+/* ---------- Gallery: last row always fills, whatever the photo count ---------- */
+.photos { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.photos figure { flex: 1 1 40%; height: 42vw; border-radius: var(--radius); overflow: hidden; }
+
+/* ---------- FAQ ---------- */
+.faq-list { display: grid; gap: var(--space-2); max-width: 816px; margin-inline: auto; }
+.faq-item { border-radius: var(--radius); background: var(--color-tint); }
+.faq-item summary {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-4);
+  padding: 20px 18px; cursor: pointer; list-style: none;
+  color: var(--color-heading); font: 500 1rem/1.25 var(--font-heading); letter-spacing: -0.02em;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; flex: none; font-size: 1.5rem; font-weight: 400; line-height: 0.8; }
+.faq-item[open] summary::after { content: "\2212"; }
+.faq-item p { padding: 0 18px 22px; color: var(--color-muted); }
+.faq-item[open] p { animation: fade 0.3s both; }
+
+/* ---------- Reviews ---------- */
+.review-row { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-4); margin-bottom: var(--space-5); }
+.review { flex: 1 1 300px; max-width: 670px; padding: var(--space-5) var(--space-4); border-radius: calc(var(--radius) * 1.5); background: var(--color-page); box-shadow: 5px 3px 10px rgb(0 0 0 / 0.03); }
+.review blockquote { display: grid; gap: var(--space-3); height: 100%; grid-template-rows: auto 1fr auto; }
+.review blockquote p { color: var(--color-heading); font-size: 1.0625rem; }
+.stars { color: #C98A00; font-size: 1.125rem; letter-spacing: 0.12em; line-height: 1; }
+.review cite { font-size: 0.9375rem; font-style: normal; font-weight: 600; }
+.center-row { display: flex; justify-content: center; }
+
+/* ---------- Service areas ---------- */
+.areas .section-head { margin-bottom: var(--space-5); }
+.area-list { display: grid; }
+.area-list li { display: flex; align-items: center; gap: var(--space-3); padding: 16px 0; border-top: 1px solid var(--color-line); color: var(--color-heading); font: 500 1.125rem/1.2 var(--font-heading); letter-spacing: -0.02em; overflow-wrap: anywhere; }
+.area-list .icon { color: var(--color-muted); }
+
+/* ---------- Quote form ---------- */
+.areas:not([data-if=""], [data-if="MISSING"]) + .quote { padding-top: 0; }
+.quote-row { display: grid; gap: var(--space-6); }
+.contact { display: grid; align-content: start; gap: var(--space-3); }
+.contact a, .contact address { font-size: 1.0625rem; font-style: normal; font-weight: 500; }
+.contact a { justify-self: start; padding-block: 4px; }
+.contact a:hover { text-decoration: underline; }
+.map { width: 100%; height: 280px; margin-top: var(--space-2); border: 0; border-radius: var(--radius); background: var(--color-line); }
+.form { display: grid; gap: var(--space-3); padding: var(--space-5) var(--space-4); border-radius: var(--radius); background: var(--color-tint); }
+.form label { display: grid; gap: 6px; color: var(--color-heading); font-size: 0.9375rem; font-weight: 500; }
+.form input, .form textarea { width: 100%; padding: 13px 14px; border: 1px solid #8A959E; border-radius: var(--radius); background: #FFF; color: #1B1B1F; font: 400 1rem/1.4 var(--font-body); }
+.form textarea { min-height: 130px; resize: vertical; }
+.form-note { color: var(--color-heading); font-weight: 500; }
+
+.modal { width: min(100% - 2 * var(--space-4), 620px); max-height: 88dvh; padding: 0; border: 0; border-radius: calc(var(--radius) * 1.5); background: var(--color-tint); }
+.modal[open] { animation: fade 0.2s both; }
+.modal::backdrop { background: rgb(0 0 0 / 0.7); }
+.modal-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); padding: var(--space-4) var(--space-4) 0; }
+.modal-close { flex: none; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--color-page); color: var(--color-heading); font-size: 1.5rem; line-height: 1; cursor: pointer; }
+
+/* ---------- Footer ---------- */
+.footer { padding-block: var(--space-7) calc(100px + env(safe-area-inset-bottom)); /* room for the call bar */ background: var(--color-primary); color: var(--color-on-primary); }
+.footer-row { display: grid; gap: var(--space-7); }
+.footer-brand { display: grid; justify-items: start; gap: var(--space-4); max-width: 430px; }
+.footer .wordmark { color: inherit; }
+.footer .logo img { padding: 6px 10px; border-radius: var(--radius); background: #FFF; }
+.socials { display: flex; gap: var(--space-2); margin-left: -10px; }
+.socials a { display: grid; place-items: center; width: 44px; height: 44px; }
+.socials svg { width: 24px; height: 24px; fill: currentColor; }
+.footer-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-4); font-size: 0.9375rem; }
+.footer-cols b { display: block; margin-bottom: var(--space-2); font-weight: 600; }
+.footer-cols li { overflow-wrap: anywhere; }
+.footer-cols li, .footer-cols li a { padding-block: 5px; }
+.footer-cols li:has(a) { padding-block: 0; }
+.footer-cols li a { display: inline-block; }
+.footer a:hover { text-decoration: underline; }
+.footer .btn:hover { text-decoration: none; }
+.legal { margin-top: var(--space-7); padding-top: var(--space-4); border-top: 1px solid rgb(255 255 255 / 0.25); font-size: 0.875rem; }
+
+/* ---------- Mobile call bar ---------- */
+.call-bar {
+  position: fixed; z-index: 9; inset: auto 0 0;
+  padding: 12px var(--space-4) calc(12px + env(safe-area-inset-bottom));
+  background: var(--color-page); box-shadow: 0 -4px 20px rgb(0 0 0 / 0.12);
+}
+.call-bar .btn { display: flex; min-height: 56px; font-size: 1.0625rem; }
+
+/* ---------- Motion: fades and rises only ---------- */
+@keyframes fade { from { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(32px); } }
+.hero-copy { animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.js .reveal { opacity: 0; }
+.js .reveal.seen { opacity: 1; animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.cards > :nth-child(2) { animation-delay: 0.1s !important; }
+.cards > :nth-child(3) { animation-delay: 0.2s !important; }
+.cards > :nth-child(4) { animation-delay: 0.3s !important; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; }
+}
+
+/* ---------- Tablet, 810px and up ---------- */
+@media (min-width: 810px) {
+  .call-bar { display: none; }
+  .footer { padding-bottom: var(--space-5); }
+  .hero .btn-outline { border-color: transparent; }
+  .hero .btn-outline:hover { border-color: currentColor; }
+  .wrap { width: min(100% - 2 * var(--space-5), 1360px); }
+  .section { padding-block: var(--space-8); }
+  .section-head { margin-bottom: var(--space-7); }
+  h1 { font-size: 2.875rem; }
+  h2 { font-size: 2.25rem; }
+  h3 { font-size: 1.25rem; }
+  .hero-copy { padding-block: 96px var(--space-7); }
+  .hero-art { width: min(100%, 440px); }
+  .hero-sub, .about-body { font-size: 1.0625rem; }
+  .stats { grid-template-columns: repeat(3, auto); justify-content: start; gap: var(--space-6); }
+  .cards { grid-template-columns: 1fr 1fr; }
+  .about-row:has(.about-photo:not([data-if=""], [data-if="MISSING"])) { grid-template-columns: 1fr 1fr; align-items: center; gap: var(--space-6); }
+  .about-photo { order: 2; justify-self: end; }
+  .about-text { max-width: 600px; }
+  .photos { gap: var(--space-3); }
+  .photos figure { flex-basis: 30%; height: 280px; }
+  /* Exactly four photos: two by two */
+  .photos:has(:nth-child(4):not([data-if=""], [data-if="MISSING"])):not(:has(:nth-child(5):not([data-if=""], [data-if="MISSING"]))) figure { flex-basis: 45%; height: 360px; }
+  .review { padding: var(--space-6); }
+  .area-list { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0 var(--space-5); }
+  .area-list li { padding-block: 24px; font-size: 1.25rem; }
+  .quote-row { grid-template-columns: 1fr 1fr; }
+  .form { padding: var(--space-6); }
+  .footer-cols { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* ---------- Desktop, 1200px and up ---------- */
+@media (min-width: 1200px) {
+  .wrap { width: min(100% - 2 * var(--space-6), 1360px); }
+  h1 { font-size: 3.5rem; }
+  h2 { font-size: 2.75rem; }
+  .hero-sub, .about-body { font-size: 1.125rem; }
+  .hero-row { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); align-items: center; gap: var(--space-7); }
+  .hero-copy { padding-block: 110px; }
+  .hero-art { justify-self: end; width: min(100%, 470px); margin-block: 64px; }
+  .key-tag { left: -40px; bottom: 64px; font-size: 1.0625rem; }
+  .stat b { font-size: 1.5625rem; }
+  .stat span { font-size: 1rem; }
+  .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .about-row { gap: var(--space-7) !important; }
+  /* Six photos: staggered columns like the Framer gallery */
+  .photos:has(:nth-child(6):not([data-if=""], [data-if="MISSING"])) { display: block; columns: 3; column-gap: var(--space-3); }
+  .photos:has(:nth-child(6):not([data-if=""], [data-if="MISSING"])) figure { height: 300px; margin-bottom: var(--space-3); break-inside: avoid; }
+  .photos:has(:nth-child(6):not([data-if=""], [data-if="MISSING"])) figure:is(:nth-child(2), :nth-child(3), :nth-child(6)) { height: 520px; }
+
+  html { scroll-padding-top: 90px; }
+  .nav-row { min-height: 90px; }
+  .logo img { height: 70px; max-width: 220px; }
+  .logo img.no-photo { width: 112px; }
+  .menu-btn { display: none; }
+  .menu { position: static; display: flex; align-items: center; gap: var(--space-5); padding: 0; border: 0; box-shadow: none; }
+  .menu > ul { display: flex; gap: var(--space-4); }
+  .menu li { position: relative; }
+  .menu li > a { padding: 12px 0; font-size: 0.875rem; }
+  .menu li > a:hover { text-decoration: underline; text-underline-offset: 5px; }
+  .menu li:is(:hover, :focus-within) > .dropdown { display: block; animation: fade 0.2s both; }
+  .menu .dropdown { position: absolute; top: 100%; left: -16px; min-width: 210px; padding: 8px 16px; border-radius: var(--radius); background: var(--color-page); box-shadow: 0 10px 30px rgb(0 0 0 / 0.14); }
+  .menu-cta { display: flex; align-items: center; margin: 0; }
+  .menu-cta .btn-outline { border-color: transparent; padding-inline: 12px; }
+  .footer-row { grid-template-columns: 430px minmax(0, 700px); justify-content: space-between; }
+  .legal { margin-top: var(--space-8); }
+}
+</style>
+
+<script>
+document.documentElement.classList.add("js");
+// A photo that fails to load becomes a plain tinted box, never a broken-image icon.
+document.addEventListener("error", function (e) {
+  var img = e.target;
+  if (img.tagName !== "IMG" || img.classList.contains("no-photo")) return;
+  img.classList.add("no-photo");
+  img.src = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==";
+}, true);
+</script>
+</head>
+
+<body>
+
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+</svg>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="logo" href="#home">
+      <img src="" data-if="" alt="Pets Are Inn logo">
+      <span class="wordmark">Pets Are Inn</span>
+    </a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg class="icon"><use href="#i-menu"/></svg></button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li data-if="web/gallery-1-golden.jpg"><a href="#gallery">Gallery</a></li>
+        <li data-if="Pet Boarding"><a href="#services">Services</a>
+          <ul class="dropdown">
+            <li data-if="Pet Boarding"><a href="#services">Pet Boarding</a></li>
+            <li data-if="Pet Transportation"><a href="#services">Pet Transportation</a></li>
+            <li data-if="Long Vacations"><a href="#services">Long Vacations</a></li>
+            <li data-if="Updates and Photos"><a href="#services">Updates and Photos</a></li>
+          </ul>
+        </li>
+        <li data-if="Plano"><a href="#areas">Service Areas</a>
+          <ul class="dropdown">
+            <li data-if="Plano"><a href="#areas">Plano</a></li>
+            <li data-if="Richardson"><a href="#areas">Richardson</a></li>
+            <li data-if="Allen"><a href="#areas">Allen</a></li>
+            <li data-if="Frisco"><a href="#areas">Frisco</a></li>
+          </ul>
+        </li>
+        <li><a href="#quote">Contact</a></li>
+      </ul>
+      <div class="menu-cta">
+        <a class="btn btn-outline" href="tel:+19724248400" data-if="(972) 424-8400"><svg class="icon"><use href="#i-phone"/></svg>(972) 424-8400</a>
+        <a class="btn btn-dark" href="#quote" data-quote>Get Free Quote</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- 1. HERO + TRUST -->
+  <section class="hero">
+    <div class="wrap hero-row">
+      <div class="hero-copy">
+        <p class="license" data-if=""></p>
+        <h1>Pet boarding in a real home, here in Plano, TX</h1>
+        <p class="hero-sub">No kennels. Your dog or cat stays with a pre-screened host family as the only guest, and our pet taxi picks them up and brings them home.</p>
+        <div class="actions">
+          <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+          <a class="btn btn-outline" href="tel:+19724248400" data-if="(972) 424-8400"><svg class="icon"><use href="#i-phone"/></svg>(972) 424-8400</a>
+        </div>
+        <div class="stats">
+          <div class="stat" data-if="5.0"><b>&#9733; 5.0</b><span>from 36 Google reviews</span></div>
+          <div class="stat" data-if="Since 1994"><b>Since 1994</b><span>Family owned in Plano</span></div>
+          <div class="stat" data-if="4.7"><b>4.7</b><span>from 13 Yelp reviews</span></div>
+        </div>
+      </div>
+      <div class="hero-art" data-if="web/hero-doodle-on-host-bed.jpg">
+        <div class="hero-photo"><img src="web/hero-doodle-on-host-bed.jpg" alt="A curly white and apricot doodle lying on a big bed with gray striped sheets in front of a dark wood headboard" fetchpriority="high"></div>
+        <p class="key-tag">The only guest in the house</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SERVICES -->
+  <section class="section tint" id="services" data-if="Pet Boarding">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">What we do</p>
+        <h2><span class="part">A vacation for your pet</span> <span class="part">while you take yours</span></h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal" data-if="Pet Boarding">
+          <img src="web/service-boarding-doodle.jpg" data-if="web/service-boarding-doodle.jpg" alt="An apricot and white doodle standing on a living room rug beside a teal floor cushion" loading="lazy">
+          <div class="card-text"><h3>Pet Boarding</h3><p>Your pet stays in a pre-screened, pet-friendly home in the West Plano area, as the only guest.</p></div>
+        </article>
+        <article class="card reveal" data-if="Pet Transportation">
+          <img src="web/service-transport-van.jpg" data-if="web/service-transport-van.jpg" alt="A smiling woman sitting in the open back of a van next to a happy red hound" loading="lazy">
+          <div class="card-text"><h3>Pet Transportation</h3><p>Our chauffeured pet taxi picks your pet up at home and brings them back when you return.</p></div>
+        </article>
+        <article class="card reveal" data-if="Long Vacations">
+          <img src="web/service-long-stays-backyard.jpg" data-if="web/service-long-stays-backyard.jpg" alt="Two small white dogs sniffing around a grassy backyard" loading="lazy">
+          <div class="card-text"><h3>Long Vacations</h3><p>Short stays or long trips, planned around your pet's schedule, medications and temperament.</p></div>
+        </article>
+        <article class="card reveal" data-if="Updates and Photos">
+          <img src="web/service-updates-husky.jpg" data-if="web/service-updates-husky.jpg" alt="A grinning husky on a bed surrounded by stuffed toys" loading="lazy">
+          <div class="card-text"><h3>Updates and Photos</h3><p>You get updates and pictures while you're away, so you can enjoy your trip.</p></div>
+        </article>
+      </div>
+      <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+    </div>
+  </section>
+
+  <!-- 3. ABOUT -->
+  <section class="section about" id="about">
+    <div class="wrap about-row">
+      <div class="about-photo" data-if="web/about-man-with-doberman.jpg"><img src="web/about-man-with-doberman.jpg" alt="A smiling man in a sun hat kneeling beside a red Doberman in a fenced backyard" loading="lazy"></div>
+      <div class="about-text reveal">
+        <p class="eyebrow">About Pets Are Inn</p>
+        <h2>Like a sleepover at Grandma's house</h2>
+        <p class="about-body">Pets Are Inn in Plano has been family owned since 1994 and is run today by Donna and Al. After an in-person meet and greet, we match your pet with one of our more than 30 host families, and every host home is inspected for safety, cleanliness and love of pets. Each stay is planned around your pet's routine, medications and temperament.</p>
+        <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GALLERY -->
+  <section class="section" id="gallery" data-if="web/gallery-1-golden.jpg">
+    <div class="wrap">
+      <div class="section-head reveal"><p class="eyebrow">Gallery</p><h2>Guests making themselves at home</h2></div>
+      <div class="photos">
+        <figure data-if="web/gallery-1-golden.jpg"><img src="web/gallery-1-golden.jpg" alt="Dogs and cats relaxing, playing and cuddling with people in family homes around Plano" loading="lazy"></figure>
+        <figure data-if="web/gallery-2-cats.jpg"><img src="web/gallery-2-cats.jpg" alt="Dogs and cats relaxing, playing and cuddling with people in family homes around Plano" loading="lazy"></figure>
+        <figure data-if="web/gallery-3-vizsla-kisses.jpg"><img src="web/gallery-3-vizsla-kisses.jpg" alt="Dogs and cats relaxing, playing and cuddling with people in family homes around Plano" loading="lazy"></figure>
+        <figure data-if="web/gallery-4-lab-in-pool.jpg"><img src="web/gallery-4-lab-in-pool.jpg" alt="Dogs and cats relaxing, playing and cuddling with people in family homes around Plano" loading="lazy"></figure>
+        <figure data-if="web/gallery-5-dogs-at-window.jpg"><img src="web/gallery-5-dogs-at-window.jpg" alt="Dogs and cats relaxing, playing and cuddling with people in family homes around Plano" loading="lazy"></figure>
+        <figure data-if="web/gallery-6-couple-with-lab.jpg"><img src="web/gallery-6-couple-with-lab.jpg" alt="Dogs and cats relaxing, playing and cuddling with people in family homes around Plano" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FAQ -->
+  <section class="section faq" id="faq">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Before the first stay</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Will my pet stay in a kennel?</summary><p>No. Your pet stays in a pre-screened, pet-friendly home in the West Plano area, and is the only guest there.</p></details>
+        <details class="faq-item"><summary>How do you choose the host home?</summary><p>We meet you and your pet in person first, then match your pet with a host family. Every host home is inspected for safety, cleanliness and love of pets.</p></details>
+        <details class="faq-item"><summary>Do you pick up and drop off?</summary><p>Yes. Our chauffeured pet taxi takes your pet to the host home and brings them back to you when you get home.</p></details>
+        <details class="faq-item"><summary>What are your hours?</summary><p>Monday to Friday 10 AM to 5 PM, Saturday 10 AM to 12 PM, and Sunday 2 PM to 5:30 PM.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. REVIEWS -->
+  <section class="section tint reviews" id="reviews">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">Reviews</p>
+        <h2>What pet parents say</h2>
+      </div>
+      <div class="review-row">
+        <div class="review reveal"><blockquote><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Easiest review I have ever written. We love Pets Are Inn and use it exclusively for our dog sitting needs. Our pup has never liked the crate, so when we found out Pets Are Inn allows her to stay in another dog lover's home, free to roam and enjoy the space like her own, we were sold. The pick up and drop off services are icing on the cake!</p><cite>Jessica J., Google</cite></blockquote></div>
+        <div class="review reveal"><blockquote><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>I am so glad I found Pets Are Inn. My dog got the best one-on-one attention and cuddles the whole time I was on vacation. Before my vacation, Pets Are Inn took time to get to know my dog so they could pair him with the best host, even taking the time to meet my dog. I loved being able to get updates during my vacation too! I will definitely use again!</p><cite>Kim S., Google</cite></blockquote></div>
+      </div>
+      <div class="center-row" data-if="https://www.google.com/maps/search/?api=1&amp;query=Pets%20Are%20Inn&amp;query_place_id=ChIJKV3CgIIiTIYR6EXJi_WpTbw"><a class="btn btn-quote" href="https://www.google.com/maps/search/?api=1&amp;query=Pets%20Are%20Inn&amp;query_place_id=ChIJKV3CgIIiTIYR6EXJi_WpTbw" target="_blank" rel="noopener">Leave Us A Review</a></div>
+    </div>
+  </section>
+
+  <!-- 7. SERVICE AREAS -->
+  <section class="section areas" id="areas" data-if="Plano">
+    <div class="wrap">
+      <div class="section-head reveal"><h2>Areas we serve</h2></div>
+      <ul class="area-list">
+        <li data-if="Plano"><svg class="icon"><use href="#i-pin"/></svg>Plano</li>
+        <li data-if="Richardson"><svg class="icon"><use href="#i-pin"/></svg>Richardson</li>
+        <li data-if="Allen"><svg class="icon"><use href="#i-pin"/></svg>Allen</li>
+        <li data-if="Frisco"><svg class="icon"><use href="#i-pin"/></svg>Frisco</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 8. QUOTE FORM -->
+  <section class="section quote" id="quote">
+    <div class="wrap quote-row">
+      <div class="contact">
+        <h2>Plan your pet's next stay</h2>
+        <a href="tel:+19724248400" data-if="(972) 424-8400">(972) 424-8400</a>
+        <a href="mailto:petsareinnplano@sbcglobal.net" data-if="petsareinnplano@sbcglobal.net">petsareinnplano@sbcglobal.net</a>
+        <address data-if="2828 W Parker Rd #203, Plano, TX 75075">2828 W Parker Rd #203, Plano, TX 75075</address>
+        <iframe class="map" data-if="2828%20W%20Parker%20Rd%20%23203%2C%20Plano%2C%20TX%2075075" src="https://www.google.com/maps?q=2828%20W%20Parker%20Rd%20%23203%2C%20Plano%2C%20TX%2075075&amp;output=embed" title="Map" loading="lazy"></iframe>
+      </div>
+      <form class="form" id="quote-form">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email"></label>
+        <label>Your pet and travel dates<textarea name="details"></textarea></label>
+        <button class="btn btn-dark" type="submit">Get Free Quote</button>
+        <p class="form-note" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <a class="logo" href="#home">
+          <img src="" data-if="" alt="Pets Are Inn logo">
+          <span class="wordmark">Pets Are Inn</span>
+        </a>
+        <p>Cage-free pet boarding with host families in Plano, family owned since 1994.</p>
+        <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+        <div class="socials">
+          <a href="" data-if="" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 1 0-13.900 11.900v-8.400H7.100V12h3V9.400c0-3 1.800-4.700 4.500-4.700 1.300 0 2.700.2 2.700.2v3h-1.500c-1.500 0-2 .9-2 1.900V12h3.400l-.5 3.500h-2.800v8.400A12 12 0 0 0 24 12Z"/></svg></a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Pets%20Are%20Inn&amp;query_place_id=ChIJKV3CgIIiTIYR6EXJi_WpTbw" data-if="https://www.google.com/maps/search/?api=1&amp;query=Pets%20Are%20Inn&amp;query_place_id=ChIJKV3CgIIiTIYR6EXJi_WpTbw" aria-label="Google" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12.200 10.300v3.700h5.200c-.2 1.300-1.600 3.900-5.200 3.900a5.900 5.900 0 0 1 0-11.800c1.800 0 3 .8 3.700 1.400l2.500-2.400A9 9 0 0 0 12.200 2.600a9.400 9.400 0 1 0 0 18.800c5.400 0 9-3.800 9-9.200 0-.7 0-1.300-.2-1.900h-8.800Z"/></svg></a>
+          <a href="https://www.yelp.com/biz/pets-are-inn-plano" data-if="https://www.yelp.com/biz/pets-are-inn-plano" aria-label="Yelp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M11.500 2.300c-1.700 0-4 .6-5.300 1.300-.5.300-.6.800-.3 1.300l4.200 6.700c.6.900 1.800.5 1.800-.6l.5-7.700c0-.6-.3-1-.9-1ZM4.700 10c-.4 1-.6 2.700-.5 3.800.1.500.5.800 1 .7l4.600-1c.9-.2 1-1.300.2-1.700L5.900 9.600c-.5-.2-1-.1-1.200.4Zm5.700 5-3.200 3.500c-.3.400-.3.900.1 1.200.8.700 2.300 1.300 3.400 1.400.5.100.9-.3.900-.8l.2-4.700c0-.9-.9-1.300-1.400-.6Zm3.100-.3 2.500 4c.3.400.8.500 1.200.2 1-.7 1.900-2 2.300-3 .2-.5 0-.9-.5-1.100l-4.500-1.400c-.9-.3-1.500.6-1 1.300Zm.4-2.400 4.600-1.200c.5-.1.700-.6.500-1-.4-1-1.500-2.300-2.400-2.900-.4-.3-.9-.2-1.200.2l-2.600 3.800c-.5.700.2 1.400 1.100 1.100Z"/></svg></a>
+          <a href="" data-if="" aria-label="Thumbtack" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24ZM6.500 7h11v2.300h-11V7Zm7 9.200c0 1-.4 2-1.500 3.600-1.100-1.600-1.500-2.600-1.500-3.600v-5.300c.9-.5 1.900-.8 3-.8v6.100Z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-cols">
+        <div><b>Menu</b><ul>
+          <li><a href="#home">Home</a></li>
+          <li data-if="web/gallery-1-golden.jpg"><a href="#gallery">Gallery</a></li>
+          <li><a href="#quote">Contact</a></li>
+        </ul></div>
+        <div data-if="Pet Boarding"><b>Services</b><ul>
+          <li data-if="Pet Boarding"><a href="#services">Pet Boarding</a></li>
+          <li data-if="Pet Transportation"><a href="#services">Pet Transportation</a></li>
+          <li data-if="Long Vacations"><a href="#services">Long Vacations</a></li>
+          <li data-if="Updates and Photos"><a href="#services">Updates and Photos</a></li>
+        </ul></div>
+        <div data-if="Plano"><b>Service Areas</b><ul>
+          <li data-if="Plano"><a href="#areas">Plano</a></li>
+          <li data-if="Richardson"><a href="#areas">Richardson</a></li>
+          <li data-if="Allen"><a href="#areas">Allen</a></li>
+          <li data-if="Frisco"><a href="#areas">Frisco</a></li>
+        </ul></div>
+        <div class="hours"><b>Operating Hours</b><ul>
+          <li data-if="2–5:30 PM">Sun: 2–5:30 PM</li>
+          <li data-if="10 AM–5 PM">Mon: 10 AM–5 PM</li>
+          <li data-if="10 AM–5 PM">Tue: 10 AM–5 PM</li>
+          <li data-if="10 AM–5 PM">Wed: 10 AM–5 PM</li>
+          <li data-if="10 AM–5 PM">Thu: 10 AM–5 PM</li>
+          <li data-if="10 AM–5 PM">Fri: 10 AM–5 PM</li>
+          <li data-if="10 AM–12 PM">Sat: 10 AM–12 PM</li>
+        </ul></div>
+      </div>
+    </div>
+    <p class="legal">&copy; <span class="part">2026</span> <span class="legal-name">Pets Are Inn</span><span class="legal-fallback">Pets Are Inn</span>. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- MOBILE CALL BAR -->
+<div class="call-bar" data-if="(972) 424-8400">
+  <a class="btn btn-dark" href="tel:+19724248400"><svg class="icon"><use href="#i-phone"/></svg>Call (972) 424-8400</a>
+</div>
+
+<!-- QUOTE POP-UP: the form is copied in from the section above -->
+<dialog class="modal" aria-labelledby="modal-title">
+  <div class="modal-head"><h2 id="modal-title">Get A Free Quote</h2><button class="modal-close" type="button" aria-label="Close">&times;</button></div>
+</dialog>
+
+<script>
+(function () {
+  // Text filled with nothing, or with the word MISSING, becomes truly empty so the CSS above hides it
+  document.querySelectorAll("h1, h2, h3, p, cite, summary, .stat span, .part, .legal-name").forEach(function (el) {
+    if (!el.children.length && /^(MISSING|\s)*$/.test(el.textContent)) el.textContent = "";
+  });
+
+  // Mobile menu
+  var menu = document.getElementById("menu"), menuBtn = document.querySelector(".menu-btn");
+  function setMenu(open) { menu.classList.toggle("open", open); menuBtn.setAttribute("aria-expanded", open); }
+  menuBtn.addEventListener("click", function () { setMenu(!menu.classList.contains("open")); });
+  menu.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+
+  // Quote pop-up. Without it, quote buttons simply jump to the form section.
+  var modal = document.querySelector(".modal"), copy = document.getElementById("quote-form").cloneNode(true);
+  copy.removeAttribute("id");
+  modal.append(copy);
+  if (modal.showModal) document.querySelectorAll("[data-quote]").forEach(function (a) {
+    a.addEventListener("click", function (e) { e.preventDefault(); modal.showModal(); });
+  });
+  modal.addEventListener("click", function (e) { if (e.target === modal || e.target.closest(".modal-close")) modal.close(); });
+
+  // Mockup only: the form is not connected to anything, and says so.
+  document.querySelectorAll(".form").forEach(function (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      form.querySelector(".form-note").textContent = "This is a preview, so nothing was sent.";
+    });
+  });
+
+  // Fade and rise on scroll
+  var items = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window)) return items.forEach(function (el) { el.classList.add("seen"); });
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("seen"); io.unobserve(x.target); } });
+  });
+  items.forEach(function (el) { io.observe(el); });
+})();
+</script>
+<script type="application/json" id="style-options">
+{
+ "h": [
+  {
+   "id": "H1",
+   "family": "Solway",
+   "weights": [
+    700,
+    800
+   ],
+   "vars": {
+    "--font-heading": "\"Solway\", Rockwell, Georgia, serif",
+    "--weight-h1": "800",
+    "--weight-heading": "700",
+    "--tracking-heading": "-0.01em"
+   },
+   "gf": "Solway:wght@700;800",
+   "css": "\"Solway\", Rockwell, Georgia, serif",
+   "why": "A soft, rounded slab like painted wooden house numbers or an inn's hanging sign: homey and sturdy, never cute."
+  },
+  {
+   "id": "H2",
+   "family": "Trocchi",
+   "weights": [
+    400
+   ],
+   "vars": {
+    "--font-heading": "\"Trocchi\", Georgia, serif",
+    "--weight-h1": "400",
+    "--weight-heading": "400",
+    "--tracking-heading": "-0.005em"
+   },
+   "gf": "Trocchi:wght@400",
+   "css": "\"Trocchi\", Georgia, serif",
+   "why": "A heavy, old-fashioned book serif with a grandmotherly warmth, for the \"sleepover at Grandma's house\" side of the business."
+  },
+  {
+   "id": "H3",
+   "family": "Darker Grotesque",
+   "weights": [
+    700,
+    800
+   ],
+   "vars": {
+    "--font-heading": "\"Darker Grotesque\", \"Arial Narrow\", Arial, sans-serif",
+    "--weight-h1": "800",
+    "--weight-heading": "700",
+    "--tracking-heading": "0em"
+   },
+   "gf": "Darker+Grotesque:wght@700;800",
+   "css": "\"Darker Grotesque\", \"Arial Narrow\", Arial, sans-serif",
+   "why": "Tall, tight retro grotesque letters like a vintage travel poster, for the pet's-own-vacation angle."
+  }
+ ],
+ "b": [
+  {
+   "id": "B1",
+   "family": "Anek Latin",
+   "weights": [
+    400,
+    500,
+    600
+   ],
+   "vars": {
+    "--font-body": "\"Anek Latin\", \"Trebuchet MS\", Arial, sans-serif",
+    "--body-size": "1.0625rem",
+    "--leading-body": "1.55"
+   },
+   "gf": "Anek+Latin:wght@400;500;600",
+   "css": "\"Anek Latin\", \"Trebuchet MS\", Arial, sans-serif",
+   "why": "Open, friendly letters that stay clear on a phone for the many longtime, older clients; plain enough to let the slab lead."
+  },
+  {
+   "id": "B2",
+   "family": "Rasa",
+   "weights": [
+    400,
+    500,
+    600
+   ],
+   "vars": {
+    "--font-body": "\"Rasa\", Georgia, serif",
+    "--body-size": "1.125rem",
+    "--leading-body": "1.6"
+   },
+   "gf": "Rasa:wght@400;500;600",
+   "css": "\"Rasa\", Georgia, serif",
+   "why": "A gentle reading serif that makes the page feel like a handwritten note from the host family; set a touch larger with extra line spacing."
+  },
+  {
+   "id": "B3",
+   "family": "Ruda",
+   "weights": [
+    400,
+    500,
+    600
+   ],
+   "vars": {
+    "--font-body": "\"Ruda\", Verdana, sans-serif",
+    "--body-size": "1rem",
+    "--leading-body": "1.55"
+   },
+   "gf": "Ruda:wght@400;500;600",
+   "css": "\"Ruda\", Verdana, sans-serif",
+   "why": "A compact, slightly squared sans with a practical, no-fuss tone; pairs best with Darker Grotesque or Solway."
+  }
+ ],
+ "c": [
+  {
+   "id": "C1",
+   "name": "Pet taxi",
+   "vars": {
+    "--color-primary": "#0D5C63",
+    "--color-on-primary": "#FFFFFF",
+    "--color-accent": "#B5175E",
+    "--color-on-accent": "#FFFFFF",
+    "--color-heading": "#0A3F45",
+    "--color-text": "#22343A",
+    "--color-muted": "#4B5F66",
+    "--color-page": "#FFFFFF",
+    "--color-tint": "#EAF5F5",
+    "--color-line": "#C9E2E3",
+    "--color-on-hero": "#FFFFFF",
+    "--hero-overlay": "transparent"
+   },
+   "why": "The magenta and turquoise stripes on their pet taxi van, deepened so white text reads clearly. The most recognizable choice: it's what clients already see in their driveway."
+  },
+  {
+   "id": "C2",
+   "name": "Guest room",
+   "vars": {
+    "--color-primary": "#24435C",
+    "--color-on-primary": "#FFFFFF",
+    "--color-accent": "#F0B43C",
+    "--color-on-accent": "#1C2733",
+    "--color-heading": "#1B3347",
+    "--color-text": "#2E3A44",
+    "--color-muted": "#53616C",
+    "--color-page": "#FFFFFF",
+    "--color-tint": "#EEF2F6",
+    "--color-line": "#D2DCE5",
+    "--color-on-hero": "#FFFFFF",
+    "--hero-overlay": "transparent"
+   },
+   "why": "The blue-gray walls of the host bedroom in the hero photo, with a warm lamp-light gold button. Calm and restful, like a good night's sleep."
+  },
+  {
+   "id": "C3",
+   "name": "Walnut and quilt",
+   "vars": {
+    "--color-primary": "#4B2E22",
+    "--color-on-primary": "#FFFFFF",
+    "--color-accent": "#2D6B66",
+    "--color-on-accent": "#FFFFFF",
+    "--color-heading": "#3D2419",
+    "--color-text": "#3A2F29",
+    "--color-muted": "#66574D",
+    "--color-page": "#FFFFFF",
+    "--color-tint": "#F5EFEA",
+    "--color-line": "#E3D6CB",
+    "--color-on-hero": "#FFFFFF",
+    "--hero-overlay": "transparent"
+   },
+   "why": "The dark walnut headboard and teal floor cushion from the host homes in their photos. Cozy and traditional, the most grandma's-house of the three."
+  }
+ ]
+}
+</script>
+<script>
+// Review-page style switcher. Does nothing unless the URL has ?h=, &b= or &c= (values 1-3).
+(function () {
+  var q = new URLSearchParams(location.search);
+  if (!q.has("h") && !q.has("b") && !q.has("c")) return;
+  var opts = JSON.parse(document.getElementById("style-options").textContent);
+  function pick(list, key) { var n = parseInt(q.get(key), 10); return list[(n >= 1 && n <= list.length) ? n - 1 : 0]; }
+  function fam(o) { return o.family.replace(/ /g, "+") + (o.weights && o.weights.length ? ":wght@" + o.weights.slice().sort(function (a, b) { return a - b; }).join(";") : ""); }
+  var h = pick(opts.h, "h"), b = pick(opts.b, "b"), c = pick(opts.c, "c");
+  var link = document.createElement("link");
+  link.rel = "stylesheet";
+  link.href = "https://fonts.googleapis.com/css2?family=" + fam(h) + "&family=" + fam(b) + "&display=swap";
+  document.head.appendChild(link);
+  var root = document.documentElement.style, vars = Object.assign({}, h.vars, b.vars, c.vars);
+  Object.keys(vars).forEach(function (k) { root.setProperty(k, vars[k]); });
+})();
+</script>
+</body>
+</html>

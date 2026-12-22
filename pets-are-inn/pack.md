@@ -1,6 +1,6 @@
 # Prospect: Pets Are Inn
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/pets-are-inn/
 
@@ -165,57 +165,80 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Solway 800 (headline), 700 (other headings, wordmark, stats, key tag), tracking -0.01em
+- Body font in use: Anek Latin 400, 500, 600 (17px, line height 1.55)
+- Colors in use: primary #0D5C63 (deep turquoise), accent #B5175E (magenta), heading #0A3F45, tint #EAF5F5. Source: palette C1 (the stripes on their pet taxi van in yelp-photos/01)
+- Corner radius: 14px (hero and about photos have arched tops, like a doorway into a host home)
+- Logo: none, use wordmark (manual/ is empty; there is no Facebook logo either)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Solway 800/700 | A soft, rounded slab like painted wooden house numbers or an inn's hanging sign: homey and sturdy, never cute.   H2: Trocchi 400 | A heavy, old-fashioned book serif with a grandmotherly warmth, for the "sleepover at Grandma's house" side of the business.   H3: Darker Grotesque 800/700 | Tall, tight retro grotesque letters like a vintage travel poster, for the pet's-own-vacation angle.
+- B1: Anek Latin 400/500/600 | Open, friendly letters that stay clear on a phone for the many longtime, older clients; plain enough to let the slab lead.   B2: Rasa 400/500/600 | A gentle reading serif that makes the page feel like a handwritten note from the host family; set a touch larger (18px) with line height 1.6.   B3: Ruda 400/500/600 | A compact, slightly squared sans with a practical, no-fuss tone; pairs best with Darker Grotesque or Solway.
+- C1 Pet taxi: primary #0D5C63 (text on it #FFFFFF), accent #B5175E (text on it #FFFFFF), heading #0A3F45, text #22343A, muted #4B5F66, page #FFFFFF, tint #EAF5F5, line #C9E2E3, on-hero #FFFFFF, overlay transparent | The magenta and turquoise stripes on their pet taxi van, deepened so white text reads clearly. The most recognizable choice: it's what clients already see in their driveway.
+- C2 Guest room: primary #24435C (text on it #FFFFFF), accent #F0B43C (text on it #1C2733), heading #1B3347, text #2E3A44, muted #53616C, page #FFFFFF, tint #EEF2F6, line #D2DCE5, on-hero #FFFFFF, overlay transparent | The blue-gray walls of the host bedroom in the hero photo, with a warm lamp-light gold button. Calm and restful, like a good night's sleep.
+- C3 Walnut and quilt: primary #4B2E22 (text on it #FFFFFF), accent #2D6B66 (text on it #FFFFFF), heading #3D2419, text #3A2F29, muted #66574D, page #FFFFFF, tint #F5EFEA, line #E3D6CB, on-hero #FFFFFF, overlay transparent | The dark walnut headboard and teal floor cushion from the host homes in their photos. Cozy and traditional, the most grandma's-house of the three.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (lowest: C2 muted/tint 5.67; C1 on-accent/accent 6.46). Hero text sits on the solid primary wall, never on the photo, so the overlay is transparent in all three. Eyebrows use the heading color (the accent only colors the small ring beside them), so the light gold of C2 never carries text on white.
+- Extra vars in the options: --body-size and --leading-body (Rasa is set larger with more line spacing).
+- Fonts: none of the six is used by any other business's pack or page, and all six were claimed in this run's shared font list. All checked on npm under @fontsource/.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Pet boarding in a real home, here in Plano, TX
+- Subhead: No kennels. Your dog or cat stays with a pre-screened host family as the only guest, and our pet taxi picks them up and brings them home.
+- Hero image: web/hero-doodle-on-host-bed.jpg (from photos/01, 2000px, cropped 4:5 around the dog, saved at 1200px). Composition: a solid turquoise wall holds the copy on the left; the photo sits on the right (below the copy on phones) in an arched frame like a doorway, with a magenta room-key tag hung on it reading "The only guest in the house" (Yelp specialties: "your pet will be the only guest").
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Plano, Richardson, Allen, Frisco (from Yelp's service area list of Allen, Frisco, McKinney, Plano, Richardson; McKinney left off to fit four, and these four are the ones the website also names; confirm)
+- Testimonials on page (1 to 2): "Easiest review I have ever written. We love Pets Are Inn and use it exclusively for our dog sitting needs. Our pup has never liked the crate, so when we found out Pets Are Inn allows her to stay in another dog lover's home, free to roam and enjoy the space like her own, we were sold. The pick up and drop off services are icing on the cake!" - Jessica J. (Google). "I am so glad I found Pets Are Inn. My dog got the best one-on-one attention and cuddles the whole time I was on vacation. Before my vacation, Pets Are Inn took time to get to know my dog so they could pair him with the best host, even taking the time to meet my dog. I loved being able to get updates during my vacation too! I will definitely use again!" - Kim S. (Google).
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: Pets Are Inn
+- License line: MISSING
+- Email: petsareinnplano@sbcglobal.net (their own site petsareinn2.com, which Google and Yelp link to; Google and Yelp list no email)
+- Thumbtack: none found
+- Trust stat 1: 5.0 | from 36 Google reviews
+- Trust stat 2: Since 1994 | Family owned in Plano (Google owner reply "Family owned since 1994" and the Google description; Yelp's "Established in 1982" is the franchise's Minnesota founding, and Yelp's own History says the Plano location was formed in 1994, so the Google value is used)
+- Trust stat 3: 4.7 | from 13 Yelp reviews
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: In-Home Pet Boarding in Plano, TX | Pets Are Inn
+- Page description: Cage-free pet boarding in Plano, TX. Your pet stays with a pre-screened host family as the only guest, with pet taxi pick up. (972) 424-8400.
+- Services heading: A vacation for your pet | while you take yours
+- Service blurbs: 1. Pet Boarding: Your pet stays in a pre-screened, pet-friendly home in the West Plano area, as the only guest. 2. Pet Transportation: Our chauffeured pet taxi picks your pet up at home and brings them back when you return. 3. Long Vacations: Short stays or long trips, planned around your pet's schedule, medications and temperament. 4. Updates and Photos: You get updates and pictures while you're away, so you can enjoy your trip. (Card order follows the CLAUDE.md source order: the pack's Services list (Yelp categories Pet Boarding, Pet Transportation), then Google review tags ("long vacations" 12, the top tag; "communication" 4, "quick updates" 2 and "photo updates" 2 combined into one card). "Host family" and "kennel" tags describe the boarding itself, so they don't get their own cards; the Google categories Pet sitter and Pet boarding service are already covered by card 1. Blurb facts: Yelp specialties (pre-screened home in W. Plano, only guest, chauffeured pet taxi, customized to behaviors, schedules, medication requirements and temperament) and Google/Yelp reviews (long vacations and short stays, updates and pictures).)
+- About heading: Like a sleepover at Grandma's house (from their Yelp specialties: "Think of it like going to Grandma's house for a sleep over.")
+- About body: Pets Are Inn in Plano has been family owned since 1994 and is run today by Donna and Al. After an in-person meet and greet, we match your pet with one of our more than 30 host families, and every host home is inspected for safety, cleanliness and love of pets. Each stay is planned around your pet's routine, medications and temperament. (Google owner reply and description for 1994; Yelp About for Donna and Al; Yelp specialties for the meet and greet, inspections and customizing; Yelp history for "over 30 host families". Surname Baron left off: it only appears on the franchisor's Team page, not on Google or Yelp.)
+- Footer tagline: Cage-free pet boarding with host families in Plano, family owned since 1994.
+- FAQ 1: Will my pet stay in a kennel? | No. Your pet stays in a pre-screened, pet-friendly home in the West Plano area, and is the only guest there.
+- FAQ 2: How do you choose the host home? | We meet you and your pet in person first, then match your pet with a host family. Every host home is inspected for safety, cleanliness and love of pets.
+- FAQ 3: Do you pick up and drop off? | Yes. Our chauffeured pet taxi takes your pet to the host home and brings them back to you when you get home.
+- FAQ 4: What are your hours? | Monday to Friday 10 AM to 5 PM, Saturday 10 AM to 12 PM, and Sunday 2 PM to 5:30 PM.
+- FAQ sources: 1-3. Yelp specialties. 4. Google main hours (Yelp and the websites differ; per the conflicts rule the Google value is used). Prices left off: Google, the franchisor page and petsareinn2.com all quote different rates.
+- Cats: "dog or cat" in the hero and Pet Boarding alt rely on Google photo 04 (two cats), Sam A.'s Yelp review (the van picks up their cat) and the website's cat rate.
+- Hours on page: Mon-Fri 10 AM–5 PM, Sat 10 AM–12 PM, Sun 2–5:30 PM (Google main hours; Google's separate Delivery hours left off).
+- Links on page: Google profile (footer icon and "Leave Us A Review"), Yelp. Facebook left off: the page linked from their sites isn't publicly visible.
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/service-boarding-doodle.jpg (photos/05, cropped 3:2) | An apricot and white doodle standing on a living room rug beside a teal floor cushion 2. web/service-transport-van.jpg (yelp-photos/01, 750px, card only) | A smiling woman sitting in the open back of a van next to a happy red hound 3. web/service-long-stays-backyard.jpg (yelp-photos/04, 1000px, card only) | Two small white dogs sniffing around a grassy backyard 4. web/service-updates-husky.jpg (yelp-photos/31, 1000px, card only) | A grinning husky on a bed surrounded by stuffed toys
+- About: web/about-man-with-doberman.jpg (photos/03, cropped 4:5 to drop the camera date stamp) | A smiling man in a sun hat kneeling beside a red Doberman in a fenced backyard
+- Gallery, up to 6: web/gallery-1-golden.jpg (photos/02), web/gallery-2-cats.jpg (photos/04), web/gallery-3-vizsla-kisses.jpg (yelp-29), web/gallery-4-lab-in-pool.jpg (photos/06), web/gallery-5-dogs-at-window.jpg (photos/08), web/gallery-6-couple-with-lab.jpg (yelp-09) | Dogs and cats relaxing, playing and cuddling with people in family homes around Plano
+- Hero image description: A curly white and apricot doodle lying on a big bed with gray striped sheets in front of a dark wood headboard
+- File name mix-ups (contents checked by eye; alts describe what the photos really show): photos/03 "golden-retriever-lying-on-bed" is a man in a sun hat with a red Doberman in a backyard; photos/04 "white-cat-resting-on-couch" is two Siamese-type cats on someone's lap; photos/05 "cream-doodle" is an apricot and white doodle; photos/06 "white-dog" is a yellow Lab in a pool at night; photos/07 "small-white-fluffy-dog" is a husky (dim and soft, not used); photos/08 "beagle" is a tan dog and a small fluffy terrier on a sofa by a window. yelp-photos/01 shows a woman and a hound in the back of the van (pink and turquoise stripes); 10 "chauffeur-alta-with-dog-by-van" is a woman holding two small black and tan dogs in a front yard, with no van; 03, 05, 07, 09, 21, 31 and others are also misnamed (e.g. 31 "dog-sleeping-on-bed" is a husky awake with toys). yelp-20 (German shepherd in a cone, dressed as a martini) left off because the cone reads as an injury.
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: They have a site (petsareinn2.com), but it can't take a booking: only a request form and the phone. It calls itself "Dog Kennel & Pet Care" on the About page while the whole pitch is "No Kennels, No Cages", says "since 1984" in the meta description and About title against 1994 everywhere else, has typos ("Excellane Google rating"), alt text naming other cities, header tel/mailto links with a stray encoded space, a Twitter/X link to an account that doesn't exist, a Facebook link to a page nobody can see logged out, two dead links on Resources, and pinch zoom turned off on phones. An anti-bot "Checking your browser" page sits in front of every page, which can break link previews. Hours and prices disagree across Google, Yelp, their site and the dated franchisor page (© 2017). 36 Google reviews at 5.0 and owner replies on 28 of them aren't put to work on the site.
+- Hook to open with: "Donna, you have 36 five-star Google reviews and clients who've trusted you for 15 years, but your own site calls you a dog kennel. Here's a page that explains host-family boarding in one look and puts those reviews up front."
+- Questions to ask in person:
+  - Hours: Google shows Sat 10-12 and Sun 2-5:30, Yelp shows weekends closed, and your site lists office hours plus separate driving hours. Which should the page show? Are Google's weekend hours really pet taxi windows?
+  - Confirm service areas: the mockup lists Plano, Richardson, Allen and Frisco. Yelp also lists McKinney, and your site mentions North Dallas. Which four matter most?
+  - Is the magenta and turquoise striped van your current pet taxi? Its colors are the default palette. Do you have a logo file (SVG or large PNG)?
+  - Are there still more than 30 host families? (That number is from your Yelp history, which isn't dated.)
+  - Which rates are current: $56-60/day (Google description), $56-76 (franchisor page) or $60/$65 (your Services page)? Pricing could go on the page once it's settled.
+  - Your About page title and meta description say "since 1984". Should that be 1994?
+  - Is the Facebook page (PetsAreInnPlano.pets) still active? It isn't visible to the public, and the X account in your footer doesn't exist.
+  - Do you board cats year-round, and other pets like parrots (Google Q&A says only at certain times of year)?
+  - Would you like a "Become a host family" section? Your Yelp page recruits hosts.
+  - How does the franchise handle websites: can the Plano location run its own site, and should the franchisor's Plano page point to it?
+  - The owner reply on your newest Google review (April 2026) looks cut off mid-sentence; you may want to fix it.
