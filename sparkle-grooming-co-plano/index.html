@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Dog Grooming in Plano, TX | Sparkle Grooming Co.</title>
+<meta name="description" content="Wellness-focused dog hygiene and salon-style grooming on Preston Road in Plano, TX, opening February 15. Call (469) 884-6828.">
+
+<!-- ============================================================
+     BRAND BLOCK: the only part you edit to restyle a business.
+     If you change a font name, change it in the @import line too.
+     ============================================================ -->
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Fustat:wght@600;800&family=Geist:wght@400;500;600&display=swap");
+
+:root {
+  /* Colors: palette C1 "Slate and cobalt" */
+  --color-primary: #30323D;       /* nav button, footer, call bar */
+  --color-on-primary: #FFFFFF;    /* text on primary */
+  --color-accent: #2B44C8;        /* main quote button, sparkles */
+  --color-on-accent: #FFFFFF;     /* text on accent */
+  --color-heading: #1F2029;
+  --color-text: #33353F;
+  --color-muted: #565968;
+  --color-page: #FFFFFF;          /* page and card background */
+  --color-tint: #F0F2F7;          /* alternating sections */
+  --color-line: #D6DAE6;          /* borders and image placeholders */
+  --color-on-hero: #1F2029;       /* hero text sits on the page, beside the photo */
+  --hero-overlay: transparent;
+
+  /* Type: H1 Fustat + B1 Geist */
+  --font-heading: "Fustat", "Avenir Next", "Segoe UI", Arial, sans-serif;
+  --font-body: "Geist", "Helvetica Neue", Arial, sans-serif;
+  --weight-h1: 800;
+  --weight-heading: 600;
+  --tracking-heading: -0.03em;
+
+  /* Radius: cards and small tiles scale from this one value */
+  --radius: 14px;
+
+  /* Spacing scale */
+  --space-1: 7px;
+  --space-2: 10px;
+  --space-3: 15px;
+  --space-4: 20px;
+  --space-5: 30px;
+  --space-6: 40px;
+  --space-7: 60px;
+  --space-8: 100px;
+}
+</style>
+<!-- ==================== END BRAND BLOCK ==================== -->
+
+<style>
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--color-page);
+  color: var(--color-text);
+  font: 400 1rem/1.5 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, ul, blockquote, figure { margin: 0; }
+ul { padding: 0; list-style: none; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; background: var(--color-line); }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3 {
+  color: var(--color-heading);
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heading);
+  letter-spacing: var(--tracking-heading);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+h1 { font-size: 2.25rem; font-weight: var(--weight-h1); line-height: 1.04; }
+h2 { font-size: 1.75rem; line-height: 1.14; }
+h3 { font-size: 1.125rem; line-height: 1.2; letter-spacing: -0.02em; }
+p { overflow-wrap: anywhere; }
+:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; }
+
+/* ---------- Empty states ----------
+   data-if holds a token. If the token is filled with nothing (or the
+   word MISSING), the element disappears along with its label. */
+[data-if=""], [data-if="MISSING"] { display: none !important; }
+h1:empty, h2:empty, h3:empty, p:empty, cite:empty, .stat span:empty,
+h2:has(.part):not(:has(.part:not(:empty))) { display: none; }
+.legal-name:not(:empty) + .legal-fallback { display: none; } /* no legal name: use the display name */
+.stats:not(:has(.stat:not([data-if=""], [data-if="MISSING"]))),
+.hours:not(:has(li:not([data-if=""], [data-if="MISSING"]))),
+.socials:not(:has(a:not([data-if=""], [data-if="MISSING"]))),
+.review:has(blockquote p:empty),
+.reviews:not(:has(blockquote p:not(:empty))),
+.faq-item:has(p:empty), .faq-item:has(summary:empty),
+.faq:not(:has(summary:not(:empty) + p:not(:empty))),
+.about:has(.about-body:empty) { display: none; }
+
+/* ---------- Layout ---------- */
+.wrap { width: min(100% - 2 * var(--space-4), 1360px); margin-inline: auto; }
+.section { padding-block: var(--space-7); }
+.tint { background: var(--color-tint); }
+.section-head { display: grid; gap: var(--space-1); margin-bottom: var(--space-6); }
+.section-head.center { justify-items: center; text-align: center; }
+.eyebrow { color: var(--color-heading); font-size: 0.875rem; font-weight: 500; line-height: 1.2; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  min-height: 50px; padding: 12px 22px;
+  border: 1.5px solid transparent; border-radius: var(--radius);
+  font: 600 0.9375rem/1.2 var(--font-body);
+  cursor: pointer; transition: filter 0.2s, background-color 0.2s;
+}
+.btn:hover { filter: brightness(1.1); }
+.btn-dark { background: var(--color-primary); color: var(--color-on-primary); }
+.btn-outline { border-color: currentColor; }
+.btn-quote { gap: var(--space-5); padding: 5px 5px 5px 20px; background: var(--color-accent); color: var(--color-on-accent); }
+.btn-quote::after {
+  content: ""; width: 39px; height: 39px; border-radius: calc(var(--radius) / 2);
+  background: #FFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b1b1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 18px no-repeat;
+}
+.icon { flex: none; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- Nav ---------- */
+.nav { position: sticky; top: 0; z-index: 10; background: var(--color-page); }
+.nav-row { display: flex; align-items: center; justify-content: space-between; min-height: 76px; }
+.logo { display: flex; align-items: center; min-width: 0; }
+.logo img { width: auto; min-width: 60px; max-width: 170px; height: 56px; object-fit: contain; background: none; }
+.logo img.no-photo { width: 96px; background: var(--color-line); }
+/* Wordmark shows only when there is no logo file */
+.logo img:not([data-if=""], [data-if="MISSING"]) + .wordmark { display: none; }
+.wordmark { color: var(--color-heading); font: 600 1.25rem/1.1 var(--font-heading); letter-spacing: -0.02em; }
+.menu-btn { width: 46px; height: 46px; padding: 11px; border: 0; background: none; color: var(--color-heading); cursor: pointer; }
+.menu-btn .icon { width: 24px; height: 24px; }
+.menu {
+  position: absolute; inset: 100% 0 auto; display: none;
+  padding: var(--space-3) var(--space-4) var(--space-5);
+  background: var(--color-page); border-top: 1px solid var(--color-line);
+  box-shadow: 0 20px 30px rgb(0 0 0 / 0.12);
+}
+.menu.open { display: block; animation: fade 0.2s both; }
+.menu li > a { display: block; padding: 11px 0; color: var(--color-heading); font-weight: 500; }
+.menu .dropdown { display: none; }
+.menu-cta { display: grid; gap: var(--space-2); margin-top: var(--space-3); color: var(--color-heading); }
+
+/* ---------- Hero ---------- */
+.hero { position: relative; isolation: isolate; background: var(--color-primary); color: var(--color-on-hero); }
+.hero-photo { position: absolute; inset: 0; z-index: -1; }
+.hero-photo::after { content: ""; position: absolute; inset: 0; background: var(--hero-overlay); }
+.hero-copy { display: grid; gap: var(--space-5); max-width: 680px; padding-block: 72px var(--space-7); }
+.hero h1 { color: inherit; }
+.license { display: flex; align-items: center; gap: var(--space-2); font-size: 0.875rem; font-weight: 500; }
+.license::before { content: ""; width: 24px; height: 1px; background: currentColor; opacity: 0.6; }
+.hero-sub { max-width: 630px; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); padding-top: var(--space-5); border-top: 1px solid rgb(255 255 255 / 0.45); }
+.stat b { display: block; font: 500 1.375rem/1.25 var(--font-heading); letter-spacing: -0.025em; overflow-wrap: anywhere; }
+.stat span { display: block; font-size: 0.9375rem; line-height: 1.4; overflow-wrap: anywhere; }
+
+/* ---------- Services ---------- */
+.cards { display: grid; gap: var(--space-4); margin-bottom: var(--space-5); }
+.card { padding: var(--space-1) var(--space-1) var(--space-4); border-radius: calc(var(--radius) * 1.5); background: var(--color-page); box-shadow: 5px 3px 10px rgb(0 0 0 / 0.03); }
+.card img { height: auto; aspect-ratio: 3 / 2; border-radius: var(--radius); }
+.card-text { display: grid; gap: var(--space-1); padding: var(--space-3) 9px 0; }
+.card-text p { color: var(--color-muted); }
+
+/* ---------- About ---------- */
+.about-row { display: grid; gap: var(--space-5); }
+.about-photo { aspect-ratio: 3 / 2; border-radius: var(--radius); overflow: hidden; }
+.about-text { display: grid; justify-items: start; gap: var(--space-4); }
+.about-text .eyebrow { margin-bottom: calc(var(--space-1) - var(--space-4)); }
+.about-text .btn { margin-top: var(--space-3); }
+
+/* ---------- Gallery: last row always fills, whatever the photo count ---------- */
+.photos { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.photos figure { flex: 1 1 40%; height: 42vw; border-radius: var(--radius); overflow: hidden; }
+
+/* ---------- FAQ ---------- */
+.faq-list { display: grid; gap: var(--space-2); max-width: 816px; margin-inline: auto; }
+.faq-item { border-radius: var(--radius); background: var(--color-tint); }
+.faq-item summary {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-4);
+  padding: 20px 18px; cursor: pointer; list-style: none;
+  color: var(--color-heading); font: 500 1rem/1.25 var(--font-heading); letter-spacing: -0.02em;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; flex: none; font-size: 1.5rem; font-weight: 400; line-height: 0.8; }
+.faq-item[open] summary::after { content: "\2212"; }
+.faq-item p { padding: 0 18px 22px; color: var(--color-muted); }
+.faq-item[open] p { animation: fade 0.3s both; }
+
+/* ---------- Reviews ---------- */
+.review-row { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-4); margin-bottom: var(--space-5); }
+.review { flex: 1 1 300px; max-width: 670px; padding: var(--space-5) var(--space-4); border-radius: calc(var(--radius) * 1.5); background: var(--color-page); box-shadow: 5px 3px 10px rgb(0 0 0 / 0.03); }
+.review blockquote { display: grid; gap: var(--space-3); height: 100%; grid-template-rows: auto 1fr auto; }
+.review blockquote p { color: var(--color-heading); font-size: 1.0625rem; }
+.stars { color: #C98A00; font-size: 1.125rem; letter-spacing: 0.12em; line-height: 1; }
+.review cite { font-size: 0.9375rem; font-style: normal; font-weight: 600; }
+.center-row { display: flex; justify-content: center; }
+
+/* ---------- Service areas ---------- */
+.areas .section-head { margin-bottom: var(--space-5); }
+.area-list { display: grid; }
+.area-list li { display: flex; align-items: center; gap: var(--space-3); padding: 16px 0; border-top: 1px solid var(--color-line); color: var(--color-heading); font: 500 1.125rem/1.2 var(--font-heading); letter-spacing: -0.02em; overflow-wrap: anywhere; }
+.area-list .icon { color: var(--color-muted); }
+
+/* ---------- Quote form ---------- */
+.areas:not([data-if=""], [data-if="MISSING"]) + .quote { padding-top: 0; }
+.quote-row { display: grid; gap: var(--space-6); }
+.contact { display: grid; align-content: start; gap: var(--space-3); }
+.contact a, .contact address { font-size: 1.0625rem; font-style: normal; font-weight: 500; }
+.contact a { justify-self: start; padding-block: 4px; }
+.contact a:hover { text-decoration: underline; }
+.map { width: 100%; height: 280px; margin-top: var(--space-2); border: 0; border-radius: var(--radius); background: var(--color-line); }
+.form { display: grid; gap: var(--space-3); padding: var(--space-5) var(--space-4); border-radius: var(--radius); background: var(--color-tint); }
+.form label { display: grid; gap: 6px; color: var(--color-heading); font-size: 0.9375rem; font-weight: 500; }
+.form input, .form textarea { width: 100%; padding: 13px 14px; border: 1px solid #8A959E; border-radius: var(--radius); background: #FFF; color: #1B1B1F; font: 400 1rem/1.4 var(--font-body); }
+.form textarea { min-height: 130px; resize: vertical; }
+.form-note { color: var(--color-heading); font-weight: 500; }
+
+.modal { width: min(100% - 2 * var(--space-4), 620px); max-height: 88dvh; padding: 0; border: 0; border-radius: calc(var(--radius) * 1.5); background: var(--color-tint); }
+.modal[open] { animation: fade 0.2s both; }
+.modal::backdrop { background: rgb(0 0 0 / 0.7); }
+.modal-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); padding: var(--space-4) var(--space-4) 0; }
+.modal-close { flex: none; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--color-page); color: var(--color-heading); font-size: 1.5rem; line-height: 1; cursor: pointer; }
+
+/* ---------- Footer ---------- */
+.footer { padding-block: var(--space-7) calc(100px + env(safe-area-inset-bottom)); /* room for the call bar */ background: var(--color-primary); color: var(--color-on-primary); }
+.footer-row { display: grid; gap: var(--space-7); }
+.footer-brand { display: grid; justify-items: start; gap: var(--space-4); max-width: 430px; }
+.footer .wordmark { color: inherit; }
+.footer .logo img { padding: 6px 10px; border-radius: var(--radius); background: #FFF; }
+.socials { display: flex; gap: var(--space-2); margin-left: -10px; }
+.socials a { display: grid; place-items: center; width: 44px; height: 44px; }
+.socials svg { width: 24px; height: 24px; fill: currentColor; }
+.footer-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-4); font-size: 0.9375rem; }
+.footer-cols b { display: block; margin-bottom: var(--space-2); font-weight: 600; }
+.footer-cols li { overflow-wrap: anywhere; }
+.footer-cols li, .footer-cols li a { padding-block: 5px; }
+.footer-cols li:has(a) { padding-block: 0; }
+.footer-cols li a { display: inline-block; }
+.footer a:hover { text-decoration: underline; }
+.footer .btn:hover { text-decoration: none; }
+.legal { margin-top: var(--space-7); padding-top: var(--space-4); border-top: 1px solid rgb(255 255 255 / 0.25); font-size: 0.875rem; }
+
+/* ---------- Mobile call bar ---------- */
+.call-bar {
+  position: fixed; z-index: 9; inset: auto 0 0;
+  padding: 12px var(--space-4) calc(12px + env(safe-area-inset-bottom));
+  background: var(--color-page); box-shadow: 0 -4px 20px rgb(0 0 0 / 0.12);
+}
+.call-bar .btn { display: flex; min-height: 56px; font-size: 1.0625rem; }
+
+/* ---------- Motion: fades and rises only ---------- */
+@keyframes fade { from { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(32px); } }
+.hero-copy { animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.js .reveal { opacity: 0; }
+.js .reveal.seen { opacity: 1; animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.cards > :nth-child(2) { animation-delay: 0.1s !important; }
+.cards > :nth-child(3) { animation-delay: 0.2s !important; }
+.cards > :nth-child(4) { animation-delay: 0.3s !important; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; }
+}
+
+/* ---------- Tablet, 810px and up ---------- */
+@media (min-width: 810px) {
+  .call-bar { display: none; }
+  .footer { padding-bottom: var(--space-5); }
+  .hero .btn-outline { border-color: transparent; }
+  .hero .btn-outline:hover { border-color: currentColor; }
+  .wrap { width: min(100% - 2 * var(--space-5), 1360px); }
+  .section { padding-block: var(--space-8); }
+  .section-head { margin-bottom: var(--space-7); }
+  h1 { font-size: 2.875rem; }
+  h2 { font-size: 2.25rem; }
+  h3 { font-size: 1.25rem; }
+  .hero-copy { padding-block: 150px var(--space-8); }
+  .hero-sub, .about-body { font-size: 1.0625rem; }
+  .stats { grid-template-columns: repeat(3, auto); justify-content: start; gap: var(--space-6); }
+  .cards { grid-template-columns: 1fr 1fr; }
+  .about-row:has(.about-photo:not([data-if=""], [data-if="MISSING"])) { grid-template-columns: 1fr 1fr; align-items: center; gap: var(--space-6); }
+  .about-photo { order: 2; }
+  .about-text { max-width: 600px; }
+  .photos { gap: var(--space-3); }
+  .photos figure { flex-basis: 30%; height: 280px; }
+  /* Exactly four photos: two by two */
+  .photos:has(:nth-child(4):not([data-if=""], [data-if="MISSING"])):not(:has(:nth-child(5):not([data-if=""], [data-if="MISSING"]))) figure { flex-basis: 45%; height: 360px; }
+  .review { padding: var(--space-6); }
+  .area-list { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0 var(--space-5); }
+  .area-list li { padding-block: 24px; font-size: 1.25rem; }
+  .quote-row { grid-template-columns: 1fr 1fr; }
+  .form { padding: var(--space-6); }
+  .footer-cols { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* ---------- Desktop, 1200px and up ---------- */
+@media (min-width: 1200px) {
+  .wrap { width: min(100% - 2 * var(--space-6), 1360px); }
+  h1 { font-size: 3.625rem; }
+  h2 { font-size: 2.75rem; }
+  .hero-sub, .about-body { font-size: 1.125rem; }
+  .hero-copy { padding-block: 190px 110px; }
+  .stat b { font-size: 1.5625rem; }
+  .stat span { font-size: 1rem; }
+  .cards { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .about-row { gap: var(--space-7) !important; }
+  /* Six photos: staggered columns like the Framer gallery */
+  .photos:has(:nth-child(6):not([data-if=""], [data-if="MISSING"])) { display: block; columns: 3; column-gap: var(--space-3); }
+  .photos:has(:nth-child(6):not([data-if=""], [data-if="MISSING"])) figure { height: 300px; margin-bottom: var(--space-3); break-inside: avoid; }
+  .photos:has(:nth-child(6):not([data-if=""], [data-if="MISSING"])) figure:is(:nth-child(2), :nth-child(3), :nth-child(6)) { height: 520px; }
+
+  html { scroll-padding-top: 90px; }
+  .nav-row { min-height: 90px; }
+  .logo img { height: 70px; max-width: 220px; }
+  .logo img.no-photo { width: 112px; }
+  .menu-btn { display: none; }
+  .menu { position: static; display: flex; align-items: center; gap: var(--space-5); padding: 0; border: 0; box-shadow: none; }
+  .menu > ul { display: flex; gap: var(--space-4); }
+  .menu li { position: relative; }
+  .menu li > a { padding: 12px 0; font-size: 0.875rem; }
+  .menu li > a:hover { text-decoration: underline; text-underline-offset: 5px; }
+  .menu li:is(:hover, :focus-within) > .dropdown { display: block; animation: fade 0.2s both; }
+  .menu .dropdown { position: absolute; top: 100%; left: -16px; min-width: 210px; padding: 8px 16px; border-radius: var(--radius); background: var(--color-page); box-shadow: 0 10px 30px rgb(0 0 0 / 0.14); }
+  .menu-cta { display: flex; align-items: center; margin: 0; }
+  .menu-cta .btn-outline { border-color: transparent; padding-inline: 12px; }
+  .footer-row { grid-template-columns: 430px minmax(0, 700px); justify-content: space-between; }
+  .legal { margin-top: var(--space-8); }
+}
+
+/* ============================================================
+   SPARKLE GROOMING CO.: business-specific styling
+   ============================================================ */
+/* Four-point sparkle, used after the wordmark and on the hero photo */
+.wordmark { display: inline-flex; align-items: flex-start; gap: 0.12em; font-weight: var(--weight-h1); }
+.wordmark::after {
+  content: ""; flex: none; width: 0.62em; height: 0.62em; margin-top: -0.1em;
+  background: var(--color-accent);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0c.9 6.4 4.7 10.6 12 12-7.3 1.4-11.1 5.6-12 12-.9-6.4-4.7-10.6-12-12C7.300 10.600 11.100 6.400 12 0Z'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0c.9 6.4 4.7 10.6 12 12-7.3 1.4-11.1 5.6-12 12-.9-6.4-4.7-10.6-12-12C7.300 10.600 11.100 6.400 12 0Z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.footer .wordmark::after { background: currentColor; }
+h1, h2, h3, .wordmark, .stat b, .faq-item summary, .area-list li { font-synthesis: none; }
+.stat b, .faq-item summary, .area-list li { font-weight: var(--weight-heading); }
+.eyebrow { color: var(--color-muted); font-weight: 600; }
+
+/* Hero: bright and clean like their salon photos. Copy sits on the page,
+   the photo stands beside it in a tall rounded frame with a sparkle pair. */
+.hero { background: var(--color-page); }
+.hero-row { display: grid; }
+.hero .hero-photo { position: relative; inset: auto; z-index: 0; order: -1; margin-top: var(--space-4); }
+.hero-frame { aspect-ratio: 16 / 11; border-radius: calc(var(--radius) * 2); overflow: hidden; }
+.hero-frame img { object-position: 55% 30%; }
+.hero-copy { padding-block: var(--space-6) var(--space-7); max-width: 640px; gap: var(--space-4); }
+.hero h1 { font-size: 2.5rem; line-height: 1; text-wrap: balance; }
+.hero-sub { color: var(--color-text); font-size: 1.0625rem; }
+.stats { border-top-color: var(--color-line); }
+.sparkles { position: absolute; top: -14px; right: 18px; width: 62px; height: 62px; color: var(--color-accent); pointer-events: none; }
+.sparkles path { fill: currentColor; }
+.sparkles .small { opacity: 0.85; }
+
+/* One service: a single wide card instead of a lonely grid cell */
+.card h3 { font-size: 1.375rem; }
+.card-text p { max-width: 52ch; }
+
+@media (min-width: 810px) {
+  .hero-row { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); align-items: center; gap: var(--space-6); }
+  .hero .hero-photo { order: 2; margin-block: var(--space-6); }
+  .hero-frame { aspect-ratio: 4 / 5; max-height: 640px; margin-left: auto; }
+  .hero-copy { padding-block: var(--space-7); }
+  .hero h1 { font-size: 3.25rem; }
+  .sparkles { top: -22px; right: auto; left: -26px; width: 84px; height: 84px; }
+  .cards:not(:has(> .card:nth-child(2):not([data-if=""], [data-if="MISSING"]))) > .card {
+    display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; gap: var(--space-5);
+    padding: var(--space-2);
+  }
+  .cards:not(:has(> .card:nth-child(2):not([data-if=""], [data-if="MISSING"]))) > .card .card-text { padding: var(--space-4) var(--space-5) var(--space-4) 0; gap: var(--space-3); }
+}
+@media (min-width: 1200px) {
+  .hero h1 { font-size: 4.25rem; }
+  .hero-copy { padding-block: var(--space-8); }
+  .cards:not(:has(> .card:nth-child(2):not([data-if=""], [data-if="MISSING"]))) { grid-template-columns: 1fr; }
+  .cards:not(:has(> .card:nth-child(2):not([data-if=""], [data-if="MISSING"]))) > .card .card-text p { font-size: 1.0625rem; }
+  .cards:not(:has(> .card:nth-child(2):not([data-if=""], [data-if="MISSING"]))) > .card h3 { font-size: 1.875rem; }
+}
+</style>
+
+<script>
+document.documentElement.classList.add("js");
+// A photo that fails to load becomes a plain tinted box, never a broken-image icon.
+document.addEventListener("error", function (e) {
+  var img = e.target;
+  if (img.tagName !== "IMG" || img.classList.contains("no-photo")) return;
+  img.classList.add("no-photo");
+  img.src = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==";
+}, true);
+</script>
+</head>
+
+<body>
+
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+</svg>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="logo" href="#home">
+      <img src="" data-if="" alt="Sparkle Grooming Co. logo">
+      <span class="wordmark">Sparkle Grooming Co.</span>
+    </a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg class="icon"><use href="#i-menu"/></svg></button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li data-if="web/gallery-1-doodle-in-tub.jpg"><a href="#gallery">Gallery</a></li>
+        <li data-if="Dog Grooming"><a href="#services">Services</a>
+          <ul class="dropdown">
+            <li data-if="Dog Grooming"><a href="#services">Dog Grooming</a></li>
+            <li data-if=""><a href="#services"></a></li>
+            <li data-if=""><a href="#services"></a></li>
+            <li data-if=""><a href="#services"></a></li>
+          </ul>
+        </li>
+        <li data-if="Plano"><a href="#areas">Service Areas</a>
+          <ul class="dropdown">
+            <li data-if="Plano"><a href="#areas">Plano</a></li>
+            <li data-if="Dallas"><a href="#areas">Dallas</a></li>
+            <li data-if=""><a href="#areas"></a></li>
+            <li data-if=""><a href="#areas"></a></li>
+          </ul>
+        </li>
+        <li><a href="#quote">Contact</a></li>
+      </ul>
+      <div class="menu-cta">
+        <a class="btn btn-outline" href="tel:+14698846828" data-if="(469) 884-6828"><svg class="icon"><use href="#i-phone"/></svg>(469) 884-6828</a>
+        <a class="btn btn-dark" href="#quote" data-quote>Get Free Quote</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- 1. HERO + TRUST -->
+  <section class="hero">
+    <div class="wrap hero-row">
+      <div class="hero-photo" data-if="web/hero-golden-retriever-on-table.jpg"><div class="hero-frame"><img src="web/hero-golden-retriever-on-table.jpg" alt="A golden retriever standing on a grooming table, looking at the camera, while a groomer in a black uniform steadies him" fetchpriority="high"></div><svg class="sparkles" viewBox="0 0 64 64" aria-hidden="true"><path d="M26 6c1.900 13.700 9.800 22.700 25 26-15.200 3.300-23.100 12.300-25 26-1.900-13.700-9.800-22.700-25-26 15.200-3.300 23.100-12.300 25-26Z"/><path class="small" d="M52 0c.7 5 3.600 8.300 9 9.500-5.400 1.200-8.300 4.500-9 9.500-.7-5-3.600-8.300-9-9.500 5.400-1.200 8.300-4.500 9-9.500Z"/></svg></div>
+      <div class="hero-copy">
+        <p class="license" data-if=""></p>
+        <h1>Wellness-first dog grooming in Plano</h1>
+        <p class="hero-sub">Hygiene care and salon-style grooms at 3400 Preston Road, opening February 15. Same or next-day appointments, seven days a week.</p>
+        <div class="actions">
+          <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+          <a class="btn btn-outline" href="tel:+14698846828" data-if="(469) 884-6828"><svg class="icon"><use href="#i-phone"/></svg>(469) 884-6828</a>
+        </div>
+        <div class="stats">
+          <div class="stat" data-if=""><b>&#9733; </b><span></span></div>
+          <div class="stat" data-if=""><b></b><span></span></div>
+          <div class="stat" data-if=""><b></b><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SERVICES -->
+  <section class="section tint" id="services" data-if="Dog Grooming">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Our Services</p>
+        <h2><span class="part">Hygiene care and salon-style</span> <span class="part">grooming for every breed</span></h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal" data-if="Dog Grooming">
+          <img src="web/service-grooming-bath.jpg" data-if="web/service-grooming-bath.jpg" alt="A groomer rinsing a happy black dog in a stainless steel bathtub" loading="lazy">
+          <div class="card-text"><h3>Dog Grooming</h3><p>Wellness-focused care for your dog’s skin, coat, ears, nails and teeth, plus salon-style grooming tailored to every breed and need, with safe, eco-friendly products.</p></div>
+        </article>
+        <article class="card reveal" data-if="">
+          <img src="" data-if="" alt="" loading="lazy">
+          <div class="card-text"><h3></h3><p></p></div>
+        </article>
+        <article class="card reveal" data-if="">
+          <img src="" data-if="" alt="" loading="lazy">
+          <div class="card-text"><h3></h3><p></p></div>
+        </article>
+        <article class="card reveal" data-if="">
+          <img src="" data-if="" alt="" loading="lazy">
+          <div class="card-text"><h3></h3><p></p></div>
+        </article>
+      </div>
+      <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+    </div>
+  </section>
+
+  <!-- 3. ABOUT -->
+  <section class="section about" id="about">
+    <div class="wrap about-row">
+      <div class="about-photo" data-if="web/about-groomer-with-doodle.jpg"><img src="web/about-groomer-with-doodle.jpg" alt="A smiling groomer with long braided hair holding a black and white doodle in a stainless steel tub" loading="lazy"></div>
+      <div class="about-text reveal">
+        <p class="eyebrow">About Us</p>
+        <h2>Not your average dog groomer</h2>
+        <p class="about-body">Sparkle Grooming Co. is a wellness-focused dog grooming salon at 3400 Preston Road in Plano, opening February 15. We look after your dog’s skin, coat, ears, nails and teeth, with salon-style services tailored to every breed and safe, eco-friendly products that are gentle on your pup. A portion of every membership supports local K9 service programs, rescues and rehoming efforts.</p>
+        <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GALLERY -->
+  <section class="section" id="gallery" data-if="web/gallery-1-doodle-in-tub.jpg">
+    <div class="wrap">
+      <div class="section-head reveal"><h2>Fresh from the tub</h2></div>
+      <div class="photos">
+        <figure data-if="web/gallery-1-doodle-in-tub.jpg"><img src="web/gallery-1-doodle-in-tub.jpg" alt="Dogs being bathed, towel-dried, trimmed and pampered by Sparkle groomers" loading="lazy"></figure>
+        <figure data-if="web/gallery-2-face-trim.jpg"><img src="web/gallery-2-face-trim.jpg" alt="Dogs being bathed, towel-dried, trimmed and pampered by Sparkle groomers" loading="lazy"></figure>
+        <figure data-if="web/gallery-3-husky-on-table.jpg"><img src="web/gallery-3-husky-on-table.jpg" alt="Dogs being bathed, towel-dried, trimmed and pampered by Sparkle groomers" loading="lazy"></figure>
+        <figure data-if="web/gallery-4-towel-dry.jpg"><img src="web/gallery-4-towel-dry.jpg" alt="Dogs being bathed, towel-dried, trimmed and pampered by Sparkle groomers" loading="lazy"></figure>
+        <figure data-if="web/gallery-5-mastiff-in-tub.jpg"><img src="web/gallery-5-mastiff-in-tub.jpg" alt="Dogs being bathed, towel-dried, trimmed and pampered by Sparkle groomers" loading="lazy"></figure>
+        <figure data-if="web/gallery-6-nail-trim.jpg"><img src="web/gallery-6-nail-trim.jpg" alt="Dogs being bathed, towel-dried, trimmed and pampered by Sparkle groomers" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FAQ -->
+  <section class="section faq" id="faq">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">Questions</p>
+        <h2>Good to know before your first visit</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item"><summary>When does the salon open?</summary><p>We open on February 15 at 3400 Preston Rd, Suite 245, in Plano.</p></details>
+        <details class="faq-item"><summary>What are your hours?</summary><p>Monday to Saturday 8 AM to 6 PM, and Sunday 9 AM to 6 PM. Same or next-day appointments are available seven days a week.</p></details>
+        <details class="faq-item"><summary>Do you offer a military discount?</summary><p>Yes, we offer a military discount.</p></details>
+        <details class="faq-item"><summary>Is the salon easy to get into?</summary><p>Yes. There’s accessible parking near the entrance, an ADA-compliant main entrance and no steps or stairs.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. REVIEWS -->
+  <section class="section tint reviews" id="reviews">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">Testimonials</p>
+        <h2>Hear From Our Happy Customers</h2>
+      </div>
+      <div class="review-row">
+        <div class="review reveal"><blockquote><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p></p><cite></cite></blockquote></div>
+        <div class="review reveal"><blockquote><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p></p><cite></cite></blockquote></div>
+      </div>
+      <div class="center-row" data-if="https://www.google.com/maps/search/?api=1&amp;query=Sparkle%20Grooming%20Co.&amp;query_place_id=ChIJmdpvuswjTIYRvr7E3AN4NxY"><a class="btn btn-quote" href="https://www.google.com/maps/search/?api=1&amp;query=Sparkle%20Grooming%20Co.&amp;query_place_id=ChIJmdpvuswjTIYRvr7E3AN4NxY" target="_blank" rel="noopener">Leave Us A Review</a></div>
+    </div>
+  </section>
+
+  <!-- 7. SERVICE AREAS -->
+  <section class="section areas" id="areas" data-if="Plano">
+    <div class="wrap">
+      <div class="section-head reveal"><h2>Areas We Serve</h2></div>
+      <ul class="area-list">
+        <li data-if="Plano"><svg class="icon"><use href="#i-pin"/></svg>Plano</li>
+        <li data-if="Dallas"><svg class="icon"><use href="#i-pin"/></svg>Dallas</li>
+        <li data-if=""><svg class="icon"><use href="#i-pin"/></svg></li>
+        <li data-if=""><svg class="icon"><use href="#i-pin"/></svg></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 8. QUOTE FORM -->
+  <section class="section quote" id="quote">
+    <div class="wrap quote-row">
+      <div class="contact">
+        <h2>Request A Free Quote</h2>
+        <a href="tel:+14698846828" data-if="(469) 884-6828">(469) 884-6828</a>
+        <a href="mailto:28003@sparkledogcare.com" data-if="28003@sparkledogcare.com">28003@sparkledogcare.com</a>
+        <address data-if="3400 Preston Rd Ste 245, Plano, TX 75093">3400 Preston Rd Ste 245, Plano, TX 75093</address>
+        <iframe class="map" data-if="3400%20Preston%20Rd%20Ste%20245%2C%20Plano%2C%20TX%2075093" src="https://www.google.com/maps?q=3400%20Preston%20Rd%20Ste%20245%2C%20Plano%2C%20TX%2075093&amp;output=embed" title="Map" loading="lazy"></iframe>
+      </div>
+      <form class="form" id="quote-form">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email"></label>
+        <label>What do you need done?<textarea name="details"></textarea></label>
+        <button class="btn btn-dark" type="submit">Get Free Quote</button>
+        <p class="form-note" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <a class="logo" href="#home">
+          <img src="" data-if="" alt="Sparkle Grooming Co. logo">
+          <span class="wordmark">Sparkle Grooming Co.</span>
+        </a>
+        <p>Wellness-focused hygiene and salon-style grooming, open seven days a week.</p>
+        <a class="btn btn-quote" href="#quote" data-quote>Get Free Quote</a>
+        <div class="socials">
+          <a href="https://www.facebook.com/sparkleplano" data-if="https://www.facebook.com/sparkleplano" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 1 0-13.900 11.900v-8.400H7.100V12h3V9.400c0-3 1.800-4.700 4.500-4.700 1.300 0 2.700.2 2.700.2v3h-1.500c-1.500 0-2 .9-2 1.900V12h3.400l-.5 3.500h-2.800v8.400A12 12 0 0 0 24 12Z"/></svg></a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Sparkle%20Grooming%20Co.&amp;query_place_id=ChIJmdpvuswjTIYRvr7E3AN4NxY" data-if="https://www.google.com/maps/search/?api=1&amp;query=Sparkle%20Grooming%20Co.&amp;query_place_id=ChIJmdpvuswjTIYRvr7E3AN4NxY" aria-label="Google" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12.200 10.300v3.700h5.200c-.2 1.300-1.600 3.900-5.200 3.900a5.900 5.900 0 0 1 0-11.800c1.800 0 3 .8 3.700 1.400l2.500-2.400A9 9 0 0 0 12.200 2.600a9.400 9.400 0 1 0 0 18.800c5.400 0 9-3.800 9-9.200 0-.7 0-1.300-.2-1.900h-8.800Z"/></svg></a>
+          <a href="https://www.yelp.com/biz/sparkle-grooming-co-plano" data-if="https://www.yelp.com/biz/sparkle-grooming-co-plano" aria-label="Yelp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M11.500 2.300c-1.700 0-4 .6-5.300 1.300-.5.300-.6.800-.3 1.300l4.200 6.700c.6.900 1.800.5 1.800-.6l.5-7.700c0-.6-.3-1-.9-1ZM4.700 10c-.4 1-.6 2.700-.5 3.800.1.500.5.800 1 .7l4.600-1c.9-.2 1-1.300.2-1.700L5.900 9.600c-.5-.2-1-.1-1.200.4Zm5.700 5-3.200 3.500c-.3.400-.3.900.1 1.200.8.700 2.300 1.300 3.400 1.400.5.100.9-.3.900-.8l.2-4.700c0-.9-.9-1.300-1.400-.6Zm3.100-.3 2.500 4c.3.400.8.500 1.200.2 1-.7 1.900-2 2.300-3 .2-.5 0-.9-.5-1.100l-4.500-1.400c-.9-.3-1.500.6-1 1.300Zm.4-2.400 4.600-1.200c.5-.1.700-.6.500-1-.4-1-1.500-2.300-2.400-2.900-.4-.3-.9-.2-1.200.2l-2.600 3.800c-.5.700.2 1.400 1.100 1.100Z"/></svg></a>
+          <a href="" data-if="" aria-label="Thumbtack" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24ZM6.500 7h11v2.300h-11V7Zm7 9.200c0 1-.4 2-1.500 3.600-1.100-1.600-1.500-2.600-1.500-3.600v-5.300c.9-.5 1.900-.8 3-.8v6.100Z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-cols">
+        <div><b>Menu</b><ul>
+          <li><a href="#home">Home</a></li>
+          <li data-if="web/gallery-1-doodle-in-tub.jpg"><a href="#gallery">Gallery</a></li>
+          <li><a href="#quote">Contact</a></li>
+        </ul></div>
+        <div data-if="Dog Grooming"><b>Services</b><ul>
+          <li data-if="Dog Grooming"><a href="#services">Dog Grooming</a></li>
+          <li data-if=""><a href="#services"></a></li>
+          <li data-if=""><a href="#services"></a></li>
+          <li data-if=""><a href="#services"></a></li>
+        </ul></div>
+        <div data-if="Plano"><b>Service Areas</b><ul>
+          <li data-if="Plano"><a href="#areas">Plano</a></li>
+          <li data-if="Dallas"><a href="#areas">Dallas</a></li>
+          <li data-if=""><a href="#areas"></a></li>
+          <li data-if=""><a href="#areas"></a></li>
+        </ul></div>
+        <div class="hours"><b>Operating Hours</b><ul>
+          <li data-if="9 AM – 6 PM">Sun: 9 AM – 6 PM</li>
+          <li data-if="8 AM – 6 PM">Mon: 8 AM – 6 PM</li>
+          <li data-if="8 AM – 6 PM">Tue: 8 AM – 6 PM</li>
+          <li data-if="8 AM – 6 PM">Wed: 8 AM – 6 PM</li>
+          <li data-if="8 AM – 6 PM">Thu: 8 AM – 6 PM</li>
+          <li data-if="8 AM – 6 PM">Fri: 8 AM – 6 PM</li>
+          <li data-if="8 AM – 6 PM">Sat: 8 AM – 6 PM</li>
+        </ul></div>
+      </div>
+    </div>
+    <p class="legal">&copy; <span class="part">2026</span> <span class="legal-name">Sparkle Grooming Co.</span><span class="legal-fallback">Sparkle Grooming Co.</span> All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- MOBILE CALL BAR -->
+<div class="call-bar" data-if="(469) 884-6828">
+  <a class="btn btn-dark" href="tel:+14698846828"><svg class="icon"><use href="#i-phone"/></svg>Call (469) 884-6828</a>
+</div>
+
+<!-- QUOTE POP-UP: the form is copied in from the section above -->
+<dialog class="modal" aria-labelledby="modal-title">
+  <div class="modal-head"><h2 id="modal-title">Get A Free Quote</h2><button class="modal-close" type="button" aria-label="Close">&times;</button></div>
+</dialog>
+
+<script>
+(function () {
+  // Text filled with nothing, or with the word MISSING, becomes truly empty so the CSS above hides it
+  document.querySelectorAll("h1, h2, h3, p, cite, summary, .stat span, .part, .legal-name").forEach(function (el) {
+    if (!el.children.length && /^(MISSING|\s)*$/.test(el.textContent)) el.textContent = "";
+  });
+
+  // Mobile menu
+  var menu = document.getElementById("menu"), menuBtn = document.querySelector(".menu-btn");
+  function setMenu(open) { menu.classList.toggle("open", open); menuBtn.setAttribute("aria-expanded", open); }
+  menuBtn.addEventListener("click", function () { setMenu(!menu.classList.contains("open")); });
+  menu.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+
+  // Quote pop-up. Without it, quote buttons simply jump to the form section.
+  var modal = document.querySelector(".modal"), copy = document.getElementById("quote-form").cloneNode(true);
+  copy.removeAttribute("id");
+  modal.append(copy);
+  if (modal.showModal) document.querySelectorAll("[data-quote]").forEach(function (a) {
+    a.addEventListener("click", function (e) { e.preventDefault(); modal.showModal(); });
+  });
+  modal.addEventListener("click", function (e) { if (e.target === modal || e.target.closest(".modal-close")) modal.close(); });
+
+  // Mockup only: the form is not connected to anything, and says so.
+  document.querySelectorAll(".form").forEach(function (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      form.querySelector(".form-note").textContent = "This is a preview, so nothing was sent.";
+    });
+  });
+
+  // Fade and rise on scroll
+  var items = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window)) return items.forEach(function (el) { el.classList.add("seen"); });
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("seen"); io.unobserve(x.target); } });
+  });
+  items.forEach(function (el) { io.observe(el); });
+})();
+</script>
+<script type="application/json" id="style-options">
+{
+ "h": [
+  {
+   "id": "H1",
+   "family": "Fustat",
+   "weights": [
+    600,
+    800
+   ],
+   "vars": {
+    "--font-heading": "\"Fustat\", \"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+    "--weight-h1": "800",
+    "--weight-heading": "600",
+    "--tracking-heading": "-0.03em"
+   },
+   "gf": "Fustat:wght@600;800",
+   "css": "\"Fustat\", \"Avenir Next\", \"Segoe UI\", Arial, sans-serif",
+   "why": "A round, sturdy geometric sans in the spirit of the bold Sparkle logotype, so the page feels like the brand without borrowing the logo; heavy enough to carry a short headline."
+  },
+  {
+   "id": "H2",
+   "family": "Hedvig Letters Serif",
+   "weights": [
+    400
+   ],
+   "vars": {
+    "--font-heading": "\"Hedvig Letters Serif\", Georgia, \"Times New Roman\", serif",
+    "--weight-h1": "400",
+    "--weight-heading": "400",
+    "--tracking-heading": "-0.01em"
+   },
+   "gf": "Hedvig+Letters+Serif:wght@400",
+   "css": "\"Hedvig Letters Serif\", Georgia, \"Times New Roman\", serif",
+   "why": "A crisp, slightly quirky serif with one confident weight: the salon-and-spa direction, more like a boutique than a bath station."
+  },
+  {
+   "id": "H3",
+   "family": "Coiny",
+   "weights": [
+    400
+   ],
+   "vars": {
+    "--font-heading": "\"Coiny\", \"Arial Rounded MT Bold\", Arial, sans-serif",
+    "--weight-h1": "400",
+    "--weight-heading": "400",
+    "--tracking-heading": "0em"
+   },
+   "gf": "Coiny:wght@400",
+   "css": "\"Coiny\", \"Arial Rounded MT Bold\", Arial, sans-serif",
+   "why": "Plump, bubbly letters like soap suds: the playful bath-day direction, best with the Bubble bath palette."
+  }
+ ],
+ "b": [
+  {
+   "id": "B1",
+   "family": "Geist",
+   "weights": [
+    400,
+    500,
+    600
+   ],
+   "vars": {
+    "--font-body": "\"Geist\", \"Helvetica Neue\", Arial, sans-serif"
+   },
+   "gf": "Geist:wght@400;500;600",
+   "css": "\"Geist\", \"Helvetica Neue\", Arial, sans-serif",
+   "why": "Clean, even and precise, like a well-kept salon: a calm grotesk that lets the rounder Fustat headings do the talking and stays crisp on a phone."
+  },
+  {
+   "id": "B2",
+   "family": "IBM Plex Sans",
+   "weights": [
+    400,
+    500,
+    600
+   ],
+   "vars": {
+    "--font-body": "\"IBM Plex Sans\", \"Helvetica Neue\", Arial, sans-serif"
+   },
+   "gf": "IBM+Plex+Sans:wght@400;500;600",
+   "css": "\"IBM Plex Sans\", \"Helvetica Neue\", Arial, sans-serif",
+   "why": "A little more character, with slightly squared curves and open letters; a crisp, modern partner for Hedvig Letters Serif."
+  },
+  {
+   "id": "B3",
+   "family": "K2D",
+   "weights": [
+    400,
+    500,
+    600
+   ],
+   "vars": {
+    "--font-body": "\"K2D\", \"Trebuchet MS\", Arial, sans-serif"
+   },
+   "gf": "K2D:wght@400;500;600",
+   "css": "\"K2D\", \"Trebuchet MS\", Arial, sans-serif",
+   "why": "Softly rounded and friendly with a hint of handwriting; pairs with Coiny without getting childish."
+  }
+ ],
+ "c": [
+  {
+   "id": "C1",
+   "name": "Slate and cobalt",
+   "vars": {
+    "--color-primary": "#30323D",
+    "--color-on-primary": "#FFFFFF",
+    "--color-accent": "#2B44C8",
+    "--color-on-accent": "#FFFFFF",
+    "--color-heading": "#1F2029",
+    "--color-text": "#33353F",
+    "--color-muted": "#565968",
+    "--color-page": "#FFFFFF",
+    "--color-tint": "#F0F2F7",
+    "--color-line": "#D6DAE6",
+    "--color-on-hero": "#1F2029",
+    "--hero-overlay": "transparent"
+   },
+   "why": "The slate gray of the Sparkle logo with the cobalt blue of the bath sprayers in their own photos. Crisp and clinical in a good way: it reads clean, like a fresh tub, and keeps the page on-brand for a franchise."
+  },
+  {
+   "id": "C2",
+   "name": "Bubble bath",
+   "vars": {
+    "--color-primary": "#45275F",
+    "--color-on-primary": "#FFFFFF",
+    "--color-accent": "#C2306E",
+    "--color-on-accent": "#FFFFFF",
+    "--color-heading": "#36194D",
+    "--color-text": "#3A3040",
+    "--color-muted": "#625869",
+    "--color-page": "#FFFFFF",
+    "--color-tint": "#F6F0FA",
+    "--color-line": "#E4D8EE",
+    "--color-on-hero": "#36194D",
+    "--hero-overlay": "transparent"
+   },
+   "why": "Deep plum with a raspberry button and a pale lilac wash, like a lavender shampoo and a tub full of bubbles. The most playful and boutique of the three, and the one that leans into the \"sparkle\"."
+  },
+  {
+   "id": "C3",
+   "name": "Eucalyptus spa",
+   "vars": {
+    "--color-primary": "#1D453E",
+    "--color-on-primary": "#FFFFFF",
+    "--color-accent": "#E3B565",
+    "--color-on-accent": "#2A2116",
+    "--color-heading": "#173A34",
+    "--color-text": "#2E3634",
+    "--color-muted": "#53605C",
+    "--color-page": "#FFFFFF",
+    "--color-tint": "#EDF3F0",
+    "--color-line": "#D3E1DB",
+    "--color-on-hero": "#173A34",
+    "--hero-overlay": "transparent"
+   },
+   "why": "Eucalyptus green with a warm sand button, the colors of a day spa. Calm and grown up, it puts the wellness side (skin, coat, eco-friendly products) ahead of the bath-day fun."
+  }
+ ]
+}
+</script>
+<script>
+// Review-page style switcher. Does nothing unless the URL has ?h=, &b= or &c= (values 1-3).
+(function () {
+  var q = new URLSearchParams(location.search);
+  if (!q.has("h") && !q.has("b") && !q.has("c")) return;
+  var opts = JSON.parse(document.getElementById("style-options").textContent);
+  function pick(list, key) { var n = parseInt(q.get(key), 10); return list[(n >= 1 && n <= list.length) ? n - 1 : 0]; }
+  function fam(o) { return o.family.replace(/ /g, "+") + (o.weights && o.weights.length ? ":wght@" + o.weights.slice().sort(function (a, b) { return a - b; }).join(";") : ""); }
+  var h = pick(opts.h, "h"), b = pick(opts.b, "b"), c = pick(opts.c, "c");
+  var link = document.createElement("link");
+  link.rel = "stylesheet";
+  link.href = "https://fonts.googleapis.com/css2?family=" + fam(h) + "&family=" + fam(b) + "&display=swap";
+  document.head.appendChild(link);
+  var root = document.documentElement.style, vars = Object.assign({}, h.vars, b.vars, c.vars);
+  Object.keys(vars).forEach(function (k) { root.setProperty(k, vars[k]); });
+})();
+</script>
+</body>
+</html>

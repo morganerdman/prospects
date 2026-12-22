@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brand card | Sparkle Grooming Co.</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Fustat:wght@600;800&family=Hedvig+Letters+Serif:wght@400&family=Coiny:wght@400&family=Geist:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=K2D:wght@400;500;600&display=swap");
+:root { --color-primary:#30323D; --color-on-primary:#FFFFFF; --color-accent:#2B44C8; --color-on-accent:#FFFFFF; --color-heading:#1F2029; --color-text:#33353F; --color-muted:#565968; --color-page:#FFFFFF; --color-tint:#F0F2F7; --color-line:#D6DAE6; --color-on-hero:#1F2029; --hero-overlay:transparent; --radius: 14px; --font-heading: "Fustat", "Avenir Next", "Segoe UI", Arial, sans-serif; --font-body: "Geist", "Helvetica Neue", Arial, sans-serif; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--color-tint); color: var(--color-text); font: 400 1rem/1.55 var(--font-body); }
+h1, h2, h3, p { margin: 0; }
+h1, h2 { color: var(--color-heading); font-family: var(--font-heading); font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); }
+h2 { font-size: 1.5rem; font-weight: 600; }
+.wrap { width: min(100% - 32px, 1040px); margin: 0 auto; padding: 40px 0 64px; display: grid; gap: 44px; }
+header, section { display: grid; gap: 14px; }
+header p { max-width: 68ch; }
+.opt { display: grid; gap: 12px; padding: 22px; border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-page); }
+.opt.default { outline: 3px solid var(--color-accent); outline-offset: -3px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: baseline; color: var(--color-heading); }
+.meta small { color: var(--color-muted); }
+.tag { padding: 1px 10px; border-radius: 99px; background: var(--color-primary); color: var(--color-on-primary); font-size: 0.8125rem; font-weight: 600; }
+.why { color: var(--color-muted); max-width: 70ch; }
+.sample-h { color: var(--color-heading); font-size: clamp(1.8rem, 6.5vw, 3rem); line-height: 1.05; overflow-wrap: anywhere; font-synthesis: none; }
+.sample-sub { color: var(--color-heading); font-size: 1.25rem; line-height: 1.2; font-synthesis: none; }
+.sample-b { max-width: 64ch; color: var(--color-text); }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(86px, 1fr)); gap: 8px; }
+.sw { display: grid; gap: 2px; font-size: 0.8125rem; color: #4A4D58; }
+.sw i { height: 46px; border-radius: 8px; border: 1px solid rgb(0 0 0 / 0.12); }
+.sw code { font-size: 0.8125rem; color: #1F2029; }
+.demo { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 18px; border-radius: var(--radius); background: var(--color-tint); }
+.btn { display: inline-flex; align-items: center; gap: 22px; min-height: 50px; padding: 5px 5px 5px 20px; border-radius: var(--radius); background: var(--color-accent); color: var(--color-on-accent); font-weight: 600; text-decoration: none; }
+.btn .arr { width: 39px; height: 39px; border-radius: calc(var(--radius) / 2); background: #FFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b1b1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 18px no-repeat; }
+.btn.dark { padding: 12px 22px; background: var(--color-primary); color: var(--color-on-primary); }
+.card { flex: 1 1 240px; padding: 16px 18px; border-radius: calc(var(--radius) * 1.5); background: var(--color-page); box-shadow: 5px 3px 10px rgb(0 0 0 / 0.04); }
+.card h3 { color: var(--color-heading); font-family: var(--font-heading); font-weight: 600; font-size: 1.2rem; letter-spacing: -0.02em; }
+.card p { color: var(--color-muted); }
+.grid { display: grid; gap: 16px; }
+footer { color: var(--color-muted); font-size: 0.9375rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Sparkle Grooming Co.</h1>
+<p>Style options for the Plano mockup. The page is built with <b>H1 Fustat + B1 Geist + C1 Slate and cobalt</b> (outlined). Corner radius 14px on buttons and tiles, 21px on cards, 28px on the hero photo. Logo: none in manual/, so the name is set as a wordmark in the heading font with a small four-point sparkle after it.</p>
+</header>
+<section><h2>Header fonts</h2><div class="grid"><div class="opt default"><div class="meta"><b>H1</b> Fustat <small>600, 800</small><span class="tag">Default</span></div>
+<p class="sample-h" style="font-family:&quot;Fustat&quot;, &quot;Avenir Next&quot;, &quot;Segoe UI&quot;, Arial, sans-serif;font-weight:800;letter-spacing:-0.03em">Sparkle Grooming Co.</p>
+<p class="sample-sub" style="font-family:&quot;Fustat&quot;, &quot;Avenir Next&quot;, &quot;Segoe UI&quot;, Arial, sans-serif;font-weight:600;letter-spacing:-0.03em">Wellness-first dog grooming in Plano</p>
+<p class="why">A round, sturdy geometric sans in the spirit of the bold Sparkle logotype, so the page feels like the brand without borrowing the logo; heavy enough to carry a short headline.</p></div><div class="opt"><div class="meta"><b>H2</b> Hedvig Letters Serif <small>400</small></div>
+<p class="sample-h" style="font-family:&quot;Hedvig Letters Serif&quot;, Georgia, &quot;Times New Roman&quot;, serif;font-weight:400;letter-spacing:-0.01em">Sparkle Grooming Co.</p>
+<p class="sample-sub" style="font-family:&quot;Hedvig Letters Serif&quot;, Georgia, &quot;Times New Roman&quot;, serif;font-weight:400;letter-spacing:-0.01em">Wellness-first dog grooming in Plano</p>
+<p class="why">A crisp, slightly quirky serif with one confident weight: the salon-and-spa direction, more like a boutique than a bath station.</p></div><div class="opt"><div class="meta"><b>H3</b> Coiny <small>400</small></div>
+<p class="sample-h" style="font-family:&quot;Coiny&quot;, &quot;Arial Rounded MT Bold&quot;, Arial, sans-serif;font-weight:400;letter-spacing:0em">Sparkle Grooming Co.</p>
+<p class="sample-sub" style="font-family:&quot;Coiny&quot;, &quot;Arial Rounded MT Bold&quot;, Arial, sans-serif;font-weight:400;letter-spacing:0em">Wellness-first dog grooming in Plano</p>
+<p class="why">Plump, bubbly letters like soap suds: the playful bath-day direction, best with the Bubble bath palette.</p></div></div></section>
+<section><h2>Body fonts</h2><div class="grid"><div class="opt default"><div class="meta"><b>B1</b> Geist <small>400, 500, 600</small><span class="tag">Default</span></div>
+<p class="sample-b" style="font-family:&quot;Geist&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif;font-size:1.375rem;font-weight:600">Sparkle Grooming Co.</p>
+<p class="sample-b" style="font-family:&quot;Geist&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif">Sparkle Grooming Co. is a wellness-focused dog grooming salon at 3400 Preston Road in Plano, opening February 15. Call (469) 884-6828.</p>
+<p class="why">Clean, even and precise, like a well-kept salon: a calm grotesk that lets the rounder Fustat headings do the talking and stays crisp on a phone.</p></div><div class="opt"><div class="meta"><b>B2</b> IBM Plex Sans <small>400, 500, 600</small></div>
+<p class="sample-b" style="font-family:&quot;IBM Plex Sans&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif;font-size:1.375rem;font-weight:600">Sparkle Grooming Co.</p>
+<p class="sample-b" style="font-family:&quot;IBM Plex Sans&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif">Sparkle Grooming Co. is a wellness-focused dog grooming salon at 3400 Preston Road in Plano, opening February 15. Call (469) 884-6828.</p>
+<p class="why">A little more character, with slightly squared curves and open letters; a crisp, modern partner for Hedvig Letters Serif.</p></div><div class="opt"><div class="meta"><b>B3</b> K2D <small>400, 500, 600</small></div>
+<p class="sample-b" style="font-family:&quot;K2D&quot;, &quot;Trebuchet MS&quot;, Arial, sans-serif;font-size:1.375rem;font-weight:600">Sparkle Grooming Co.</p>
+<p class="sample-b" style="font-family:&quot;K2D&quot;, &quot;Trebuchet MS&quot;, Arial, sans-serif">Sparkle Grooming Co. is a wellness-focused dog grooming salon at 3400 Preston Road in Plano, opening February 15. Call (469) 884-6828.</p>
+<p class="why">Softly rounded and friendly with a hint of handwriting; pairs with Coiny without getting childish.</p></div></div></section>
+<section><h2>Color palettes</h2><div class="grid"><div class="opt default" style="--color-primary:#30323D;--color-on-primary:#FFFFFF;--color-accent:#2B44C8;--color-on-accent:#FFFFFF;--color-heading:#1F2029;--color-text:#33353F;--color-muted:#565968;--color-page:#FFFFFF;--color-tint:#F0F2F7;--color-line:#D6DAE6;--color-on-hero:#1F2029;--hero-overlay:transparent"><div class="meta"><b>C1</b> Slate and cobalt<span class="tag">Default</span></div>
+<div class="swatches"><div class="sw"><i style="background:#30323D"></i><span>primary</span><code>#30323D</code></div><div class="sw"><i style="background:#FFFFFF"></i><span>on primary</span><code>#FFFFFF</code></div><div class="sw"><i style="background:#2B44C8"></i><span>accent</span><code>#2B44C8</code></div><div class="sw"><i style="background:#FFFFFF"></i><span>on accent</span><code>#FFFFFF</code></div><div class="sw"><i style="background:#1F2029"></i><span>heading</span><code>#1F2029</code></div><div class="sw"><i style="background:#33353F"></i><span>text</span><code>#33353F</code></div><div class="sw"><i style="background:#565968"></i><span>muted</span><code>#565968</code></div><div class="sw"><i style="background:#FFFFFF"></i><span>page</span><code>#FFFFFF</code></div><div class="sw"><i style="background:#F0F2F7"></i><span>tint</span><code>#F0F2F7</code></div><div class="sw"><i style="background:#D6DAE6"></i><span>line</span><code>#D6DAE6</code></div><div class="sw"><i style="background:#1F2029"></i><span>hero text</span><code>#1F2029</code></div></div>
+<div class="demo"><a class="btn" href="#">Get Free Quote<span class="arr" aria-hidden="true"></span></a><a class="btn dark" href="#">(469) 884-6828</a>
+<div class="card"><h3>Dog Grooming</h3><p>Care for skin, coat, ears, nails and teeth, tailored to every breed.</p></div></div>
+<p class="why">The slate gray of the Sparkle logo with the cobalt blue of the bath sprayers in their own photos. Crisp and clinical in a good way: it reads clean, like a fresh tub, and keeps the page on-brand for a franchise.</p></div><div class="opt" style="--color-primary:#45275F;--color-on-primary:#FFFFFF;--color-accent:#C2306E;--color-on-accent:#FFFFFF;--color-heading:#36194D;--color-text:#3A3040;--color-muted:#625869;--color-page:#FFFFFF;--color-tint:#F6F0FA;--color-line:#E4D8EE;--color-on-hero:#36194D;--hero-overlay:transparent"><div class="meta"><b>C2</b> Bubble bath</div>
+<div class="swatches"><div class="sw"><i style="background:#45275F"></i><span>primary</span><code>#45275F</code></div><div class="sw"><i style="background:#FFFFFF"></i><span>on primary</span><code>#FFFFFF</code></div><div class="sw"><i style="background:#C2306E"></i><span>accent</span><code>#C2306E</code></div><div class="sw"><i style="background:#FFFFFF"></i><span>on accent</span><code>#FFFFFF</code></div><div class="sw"><i style="background:#36194D"></i><span>heading</span><code>#36194D</code></div><div class="sw"><i style="background:#3A3040"></i><span>text</span><code>#3A3040</code></div><div class="sw"><i style="background:#625869"></i><span>muted</span><code>#625869</code></div><div class="sw"><i style="background:#FFFFFF"></i><span>page</span><code>#FFFFFF</code></div><div class="sw"><i style="background:#F6F0FA"></i><span>tint</span><code>#F6F0FA</code></div><div class="sw"><i style="background:#E4D8EE"></i><span>line</span><code>#E4D8EE</code></div><div class="sw"><i style="background:#36194D"></i><span>hero text</span><code>#36194D</code></div></div>
+<div class="demo"><a class="btn" href="#">Get Free Quote<span class="arr" aria-hidden="true"></span></a><a class="btn dark" href="#">(469) 884-6828</a>
+<div class="card"><h3>Dog Grooming</h3><p>Care for skin, coat, ears, nails and teeth, tailored to every breed.</p></div></div>
+<p class="why">Deep plum with a raspberry button and a pale lilac wash, like a lavender shampoo and a tub full of bubbles. The most playful and boutique of the three, and the one that leans into the &quot;sparkle&quot;.</p></div><div class="opt" style="--color-primary:#1D453E;--color-on-primary:#FFFFFF;--color-accent:#E3B565;--color-on-accent:#2A2116;--color-heading:#173A34;--color-text:#2E3634;--color-muted:#53605C;--color-page:#FFFFFF;--color-tint:#EDF3F0;--color-line:#D3E1DB;--color-on-hero:#173A34;--hero-overlay:transparent"><div class="meta"><b>C3</b> Eucalyptus spa</div>
+<div class="swatches"><div class="sw"><i style="background:#1D453E"></i><span>primary</span><code>#1D453E</code></div><div class="sw"><i style="background:#FFFFFF"></i><span>on primary</span><code>#FFFFFF</code></div><div class="sw"><i style="background:#E3B565"></i><span>accent</span><code>#E3B565</code></div><div class="sw"><i style="background:#2A2116"></i><span>on accent</span><code>#2A2116</code></div><div class="sw"><i style="background:#173A34"></i><span>heading</span><code>#173A34</code></div><div class="sw"><i style="background:#2E3634"></i><span>text</span><code>#2E3634</code></div><div class="sw"><i style="background:#53605C"></i><span>muted</span><code>#53605C</code></div><div class="sw"><i style="background:#FFFFFF"></i><span>page</span><code>#FFFFFF</code></div><div class="sw"><i style="background:#EDF3F0"></i><span>tint</span><code>#EDF3F0</code></div><div class="sw"><i style="background:#D3E1DB"></i><span>line</span><code>#D3E1DB</code></div><div class="sw"><i style="background:#173A34"></i><span>hero text</span><code>#173A34</code></div></div>
+<div class="demo"><a class="btn" href="#">Get Free Quote<span class="arr" aria-hidden="true"></span></a><a class="btn dark" href="#">(469) 884-6828</a>
+<div class="card"><h3>Dog Grooming</h3><p>Care for skin, coat, ears, nails and teeth, tailored to every breed.</p></div></div>
+<p class="why">Eucalyptus green with a warm sand button, the colors of a day spa. Calm and grown up, it puts the wellness side (skin, coat, eco-friendly products) ahead of the bath-day fun.</p></div></div></section>
+<footer>All three palettes pass 4.5:1 on every pair in DESIGN-RULES.md. Hero text sits on the white page beside the photo, so the overlay is transparent in all three. Suggested pairings: H1 + B1 + C1 (on-brand and clean), H2 + B2 + C3 (day spa), H3 + B3 + C2 (bath-day fun).</footer>
+</div>
+</body>
+</html>
