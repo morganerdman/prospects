@@ -1,6 +1,6 @@
 # Prospect: Pet Wants West Plano
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/pet-wants-west-plano/
 
