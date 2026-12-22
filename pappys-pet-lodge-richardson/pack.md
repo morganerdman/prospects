@@ -1,6 +1,6 @@
 # Prospect: Pappy's Pet Lodge - Richardson
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/pappys-pet-lodge-richardson/
 
@@ -174,57 +174,80 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Luckiest Guy 400 (its only weight; headings, wordmark, stats), tracking 0.02em
+- Body font in use: DM Sans 400, 500, 600
+- Colors in use: primary #104C91 (logo blue), accent #C23E16 (logo red-orange, deepened for white text), heading #0B2F5B, tint #EDF2F9. Source: palette C1
+- Corner radius: 12px (hero photo frame 24px)
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg was used only as a color reference and is not on the page)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Luckiest Guy 400 | Fat, bouncy capitals with a cartoon wobble, the closest Google Font to the PAPPY'S lettering on their sign and logo.   H2: Arvo 700 | A sturdy slab like a carved lodge sign: friendlier than a corporate sans, calmer than the logo.   H3: Familjen Grotesk 700/600 | A clean, compact grotesque for a more modern, grown-up lodge that lets the dog photos do the playing.
+- B1: DM Sans 400/500/600 | Geometric and open, with round letters that sit well beside chunky capitals; very easy to read on a phone.   B2: Source Sans 3 400/600 | A plain, proven reading face with a slightly narrower set, so hours, prices and FAQs stay tidy.   B3: Libre Baskerville 400/700 | A sturdy book serif with a classic, trustworthy tone; best with Arvo.
+- C1 Logo blue: primary #104C91 (text on it #FFFFFF), accent #C23E16 (text on it #FFFFFF), heading #0B2F5B, text #26303D, muted #4A5666, page #FFFFFF, tint #EDF2F9, line #CCD9EA, on-hero #FFFFFF, overlay transparent | Royal blue and red-orange sampled from the Pappy's logo, which also match the blue walls and benches inside the lodge; the orange is deepened so white text reads clearly on it. The same base palette as the South Plano mockup, so the brand stays consistent across locations.
+- C2 Orange first: primary #B23A12 (text on it #FFFFFF), accent #104C91 (text on it #FFFFFF), heading #5C1F0A, text #3A2A24, muted #694F45, page #FFFFFF, tint #FDF0EA, line #F1D2C4, on-hero #FFFFFF, overlay transparent | The logo flipped: red-orange takes the walls and footer, and the logo blue goes on the buttons. Warmer and louder.
+- C3 Awning and stucco: primary #243049 (text on it #FFFFFF), accent #F4A3B4 (text on it #2A1A22), heading #1E2840, text #33363F, muted #5B5A60, page #FFFFFF, tint #F8F2E8, line #E6DCCB, on-hero #FFFFFF, overlay transparent | The coral-pink awning and cream stucco of the Richardson storefront on a deep evening navy. The quietest, most boutique of the three.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (lowest: C1 on-accent/accent 5.26, C2 on-primary/primary 5.99). Hero text sits on the solid primary wall, never on the photo, so the overlay is transparent in all three.
+- Fonts were checked against every other pack and the shared claims list: none of the six is used by another business. South Plano uses a different set of six.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Dog boarding, daycare and grooming in Richardson, TX
+- Subhead: A clean, safe place for dogs, cats and even birds to stay and play, with webcams so you can check in while you're away.
+- Hero image: web/hero-two-doodles-blue-bench.jpg (from fb-photos/14-two-fluffy-dogs-in-blue-vests.jpg, 1536px, cropped 4:5, saved at 1200px). Composition: a solid logo-blue wall holds the copy; the photo sits beside it (below it on phones), pinned up like a sticker with a white keyline and an accent-colored ring, the way the PAPPY'S letters are outlined.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Richardson, Dallas, Garland, Plano (no Yelp service area: home city plus nearest neighbors; confirm)
+- Testimonials on page (1 to 2): "I cannot say enough good things about this place. Every single employee is so sweet, so personable, and you can tell they LOVE the dogs coming in. My dogs SPRINT in for doggy daycare. That's how you know they are treating the dogs amazing there. I love that I can check in on the cameras for doggy daycare. I have also boarded my pups and when I picked them up I got the cutest report card. 10/10 I would recommend this place to anyone. So nice to know my dogs are in a safe and loving place whether it's for boarding or daycare." - Alex T. (Google). "Very friendly and professional staff! They took great care of our dog! Reasonably priced. Great feedback. Will definitely use them again in the future and recommend to family and friends!" - Lisa S. (Google).
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: Pappy's Pet Lodge - Richardson
+- License line: MISSING
+- Email: richardson@pappyspetlodge.com (Facebook page and the Richardson website page; Google has none)
+- Thumbtack: none found
+- Trust stat 1: 4.3 | from 111 Google reviews
+- Trust stat 2: Since 2002 | when the first Pappy's Pet Lodge opened (Yelp "Established in" 2002 is the brand's founding year; the label says so, because the Richardson location itself opened later)
+- Trust stat 3: MISSING (Yelp rating is 3.4, under the 4.5 cutoff)
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog Boarding, Daycare & Grooming in Richardson, TX | Pappy's Pet Lodge
+- Page description: Dog and cat boarding, daycare, grooming, pet sitting and training on W President George Bush Hwy in Richardson, TX. Call (972) 919-1900.
+- Services heading: Home visits, training | and longer stays
+- Service blurbs: 1. Pet sitting (Yelp Services Offered): Pet sitting from the same team that runs the lodge. 2. Private dog training (Yelp Services Offered): One-on-one training sessions for your dog. 3. Long-term boarding (Google review tag "long term boarding"): Longer stays with daycare playtime, and webcams so you can watch from the road. 4. Bird care (Google review tag "bird care"): Birds and other exotic pets can board here too. (Source order per CLAUDE.md: no Google Services list, then Yelp's two services, then the two service-type Google review tags, which fill all 4 slots before the Google categories are reached. Daycare and grooming therefore have no card; they are in the headline, about text, page title and FAQ.)
+- About heading: Loved like they are at home
+- About body: Pappy's Pet Lodge opened in June 2002, after a look around DFW pet care showed something missing: a place that lovingly cares for pets like they are loved at home. The Richardson lodge offers grooming, daycare, pet sitting, lodging and training, and carries quality dog and cat food, toys and accessories. (Yelp history and specialties. "Award winning" left off: no award is named. Owner left off: not confirmed.)
+- Footer tagline: Boarding, daycare, grooming, pet sitting and training in Richardson, TX.
+- FAQ 1: What are your hours? | Monday to Friday, 7 AM to 1 PM and 3 PM to 7 PM. Saturday and Sunday, 9 AM to 3 PM.
+- FAQ 2: Can I watch my dog while I'm away? | Yes. Daycare has webcams you can check in on, and our VIP Suites come with a webcam too.
+- FAQ 3: Do you take cats, birds and other pets? | Yes. We have a cattery, and birds and other exotic pets can board here too.
+- FAQ 4: Do you offer a military discount? | Yes, we do. Ask about it when you call.
+- FAQ sources: 1. Regular hours (Yelp and the Richardson website page; Google matches on Mon-Wed and Sun, and its Thu-Sat values are Christmas-week special hours per Research notes). 2. Google reviews (daycare cameras, webcam tag) and the Richardson price list (VIP Suite with webcam). 3. Richardson price list (Cattery, Exotic) and the Google review about bird boarding. 4. Yelp amenities.
+- Hours on page: Mon-Fri 7 AM–1 PM, 3–7 PM; Sat-Sun 9 AM–3 PM (regular hours, see FAQ sources).
+- Links on page: Google profile (footer icon and "Leave Us A Review"), Facebook (Richardson page), Yelp.
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/service-pet-sitting-couch.jpg (photos/07) | Two dogs napping on a patterned pillow next to a person on a couch 2. web/service-training-black-dog.jpg (fb-photos/01) | A black dog with a white chest sitting politely in the play room 3. web/service-boarding-basset.jpg (fb-photos/10) | A basset hound in a bandana sitting on a blue bench 4. none (no bird photo in any source; the card shows a drawn bird on a primary-color panel)
+- About: web/about-storefront.jpg (photos/01) | The Pappy's Pet Lodge storefront in Richardson, with the name in blue and orange letters over the door
+- Gallery, up to 6: web/gallery-1-red-harnesses.jpg (photos/04), web/gallery-2-after-bath.jpg (fb-13), web/gallery-3-bassets-stacked.jpg (fb-12), web/gallery-4-tabby-cat.jpg (fb-02), web/gallery-5-golden-with-ball.jpg (fb-03), web/gallery-6-dog-by-window.jpg (fb-11) | Dogs and a cat staying and playing at Pappy's Pet Lodge in Richardson
+- Hero image description: Two fluffy black and white doodles in matching vests standing on a blue bench in the indoor play room
+- Not used: fb-photos/15-dachshund-in-plaid-coat-outdoors.jpg is actually a "2020 Neighborhood Favorite" Nextdoor award graphic, not a dog photo (file name is wrong). fb-16 and several Yelp photos carry a Pappy's logo watermark. Google 05/08 are 348px.
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: Richardson has no page of its own beyond a price sheet on the shared brand site: no Richardson team, photos, reviews or grooming info. The sitewide "Call Now" button dials 972-204-5866, not Richardson's (972) 919-1900. Menu links to North Plano and its webcam page return 404. The homepage title repeats the name three times. Grooming has no base prices and nothing can be booked instantly online (requests go through the Gingr portal or phone). 111 Google reviews at 4.3 aren't shown anywhere on the site. Yelp sits at 3.4, the newest Google review (2-star, Dec 20, 2026) has no reply, and the last 5-star review with text was March 2025. Facebook says "Opening soon" for a lodge that has been open for years, and spells the address "Presdient".
+- Hook to open with: "You showed up in 580 Yelp searches, and when people tap Call Now on your website it doesn't ring Richardson. Here's a Richardson page that does, with your 4.3 from 111 Google reviews and your own dogs on it."
+- Questions to ask in person:
+  - Who decides on the website: the Richardson manager or the Pappy's brand team? Would a page per location be welcome?
+  - Google lists you as "Pappy's Pet Lodge - Richardson" and Yelp as "Pappy's Pet Lodge". Which name should the page use?
+  - Google showed Thu 7-11 AM, Fri closed and Sat 11 AM-3 PM this week. Are those Christmas hours only? The mockup shows your regular hours (Mon-Fri 7-1 and 3-7, Sat-Sun 9-3).
+  - Confirm service areas: the mockup lists Richardson, Dallas, Garland and Plano. Plano overlaps the South Plano lodge; should Richardson list other cities instead? (One Google reviewer drives in from McKinney.)
+  - Yelp says "Established 2002", which is the brand. The website says Richardson opened in 2007. Which year should the Richardson page use?
+  - Your sign says "Award Winning Pet Care". Which awards (the Facebook cover shows Best of D 2014 and 2015, and a 2020 Nextdoor Neighborhood Favorite graphic)? They'd go on the page once confirmed.
+  - Google and Yelp list pet sitting and private training but not daycare and grooming as services. Which four services should the cards show? Do you have a photo of a bird or exotic guest for the bird care card?
+  - Do webcams cover boarding as well as daycare, and are they open to all clients?
+  - Is "Exotic (own cage)" on the price list meant as "bring your own cage"?
+  - Is 972-204-5866 a corporate line? Should the website's Call Now button ring Richardson?
+  - Facebook says "Opening soon" and spells the street "Presdient". Want those fixed?
+  - The newest Google review (2-star, Dec 20) has no reply yet. Want help with review replies?
+  - Do you have the logo as an SVG or large PNG? The only copy online is the 960px Facebook picture.
