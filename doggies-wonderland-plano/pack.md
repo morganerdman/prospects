@@ -1,6 +1,6 @@
 # Prospect: Doggie's Wonderland
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/doggies-wonderland-plano/
 
