@@ -1,6 +1,6 @@
 # Prospect: Pat's Pet Grooming
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/pats-pet-grooming/
 
@@ -131,57 +131,79 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Mochiy Pop One 400 (its only weight; headline, headings, wordmark, stats), tracking -0.01em, h1/h2 sizes trimmed to 0.86 because the face is wide
+- Body font in use: Anuphan 400, 500, 600
+- Colors in use: primary #B0166B (trailer hot pink), accent #4CC9DA (trailer bubble aqua, dark text on it), heading #3E1A66 (trailer grape purple), tint #F7F0FA. Source: palette C1
+- Corner radius: 16px (cards 24px)
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg, the pink trailer, was used only as a color reference and is not on the page)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Mochiy Pop One 400 | Round, heavy and cheerful, the closest Google Font to the bubbly PAT'S PET GROOMING lettering on their own pink trailer, and still easy to read in a long headline.   H2: Gupter 700/500 | A sturdy, slightly narrow bold serif like the red letters on the shop sign in Cloister Square: the classic neighborhood-shop direction.   H3: Patrick Hand 400 | Neat, friendly handwriting, like a note from Pat on your appointment card. The most personal of the three, for a one-owner shop people describe as cozy and personable.
+- B1: Anuphan 400/500/600 | Clean and open with plain, sturdy letters, so hours, prices and the phone number read easily on a phone while the headline has the fun.   B2: Charis SIL 400/700 | A sturdy reading serif built for long text, with a warm, printed feel; best with Gupter for the classic shop look.   B3: Nobile 400/500/700 | A humanist sans with soft, slightly quirky curves that sits comfortably under handwriting; best with Patrick Hand.
+- C1 Trailer wrap: primary #B0166B (text on it #FFFFFF), accent #4CC9DA (text on it #251043), heading #3E1A66, text #2E2836, muted #5D5368, page #FFFFFF, tint #F7F0FA, line #E7D9EF, on-hero #FFFFFF, overlay transparent | The hot pink, grape purple and bubble aqua of their own branded grooming trailer (the Facebook profile picture). The purple even matches the grooming table in the hero photo.
+- C2 Shop sign: primary #9E1B2F (text on it #FFFFFF), accent #F2C14E (text on it #3A1A10), heading #6E1322, text #332B2C, muted #645759, page #FFFFFF, tint #FAF1F0, line #EDD9D8, on-hero #FFFFFF, overlay transparent | The deep red of the Pat's Pet Grooming sign over the arches, with a butter-yellow button picked from the colorful paw prints painted on the shop windows. Classic and familiar to people who already know the shop.
+- C3 Lobby mural: primary #2E5B3B (text on it #FFFFFF), accent #8FC8EA (text on it #12304A), heading #1F4A2E, text #2A332D, muted #546058, page #FFFFFF, tint #EEF5F8, line #D3E3EA, on-hero #FFFFFF, overlay transparent | The live-oak green and big Texas sky of the hand-painted mural around the front counter. Calm and outdoorsy, the quietest of the three.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (lowest: C3 muted/tint 5.97; text on the primary wall 6.62 to 7.92). Hero text sits on the solid primary wall, never on the photo, so the overlay is transparent in all three.
+- Each font option also sets `--heading-scale` (Mochiy 0.86, Gupter 1.04, Patrick Hand 1.12) and each body option `--body-leading`, so every combination keeps headlines and paragraphs at a comfortable size.
+- Fonts were checked against every other pack and the shared claims list for this run: none of the six is used by any other business. All six verified on npm under @fontsource/.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Cozy, personable pet grooming in Plano, TX (the phrase comes from Lesley P.'s Google review)
+- Subhead: Grooming for dogs and cats, plus doggie daycare, in Cloister Square on W 15th St. Open Tuesday to Saturday from 7:30 AM.
+- Hero image: web/hero-shih-tzu-on-grooming-table.jpg (from fb-photos/fb-01.jpg, 1537px, square crop saved at 1000px). Composition: the copy sits on a solid wall in the palette's main color; the photo sits beside it (below it on phones) in a round "bubble" frame with a white ring, plus two soap bubbles, one clear and one in the button color, taken from the bubbles on their trailer wrap.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Plano, Dallas, Richardson, Carrollton (no Yelp service area: home city plus nearest neighbors to W 15th St and Independence Pkwy; confirm)
+- Testimonials on page (1 to 2): "Love this place! And love Pat!! She is great with the animals and with people too. LOL! She makes me laugh! Cozy, personable pet grooming!! Thanks Pat!!" - Lesley P. (Google). "I've used Pat's for years and have had nothing but great experiences with them. I've never had any issues with them returning phone calls or setting appointments. My dog always comes out looking great and actually seems to enjoy visiting for his trims." - Jimmy H. (Google).
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: Pat's Pet Grooming
+- License line: MISSING
+- Email: pat@patspetgrooming.com (website, Facebook and Yelp; Google has none)
+- Thumbtack: none found
+- Trust stat 1: 4.0 | from 15 Google reviews
+- Trust stat 2: Since 2005 | family owned in Plano (Yelp "Established in 2005"; the owner bio says family owned since 2005)
+- Trust stat 3: MISSING (Yelp rating is 3.7, under the 4.5 cutoff)
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog & Cat Grooming in Plano, TX | Pat's Pet Grooming
+- Page description: Family-owned dog and cat grooming plus doggie daycare in Cloister Square on W 15th St, Plano, TX, since 2005. Call (972) 943-3366.
+- Services heading: Full grooms, baths | and doggie daycare
+- Service blurbs: 1. Dog grooming: All breeds and all cuts, from scissor and guard cuts to special cuts by request, finished by hand. 2. Doggie daycare: Your dog spends the day with Pat and her staff, who treat every dog like their own. 3. Baths & fluff dry: A bath with shampoo and conditioner, a blow dry or fluff dry, and a scent if you like. 4. Nails, ears & teeth: Nail clipping and painting, ear cleaning and ear hair removal, teeth brushing and anal glands.
+- Services source: none of the CLAUDE.md sources gives a list (no Google services, no Yelp Services Offered, review tags aren't services); the Google category "Pet groomer" gives card 1. Cards 2-4 follow the pack's Services list (website Services page) in its order: Doggie daycare, Bathing, then Nail clipping grouped with the next list items (teeth brushing, ear cleaning, anal glands, nail painting). Blurb facts: website services list (all breeds and all cuts, scissor/guard/special cuts, hand scissoring and finishing, blow dry / fluff dry, shampoo / conditioners, scents, ear hair removal) and Penny P.'s Yelp review ("Pat and her staff", "They treat all the dogs like they treat their own"). Cat grooming (Yelp specialty) is in the FAQ and hero subhead rather than a card, since it isn't on the pack's Services list and there's no cat photo.
+- About heading: Family owned, not a chain
+- About body: Pat opened Pat's Pet Grooming in 2005 in a small shop inside the Canine Commissary at Custer Road and 15th Street. When it was time for a bigger, nicer shop, she stayed as close to the original as she could, and you'll now find us in Cloister Square on W 15th St. We groom dogs of every breed, groom cats and run doggie daycare, and the shop won Best of Plano pet grooming awards from 2014 to 2017. (Yelp owner bio and specialties, Google address, website services; awards from the website and the Facebook cover photo of the four trophies.)
+- Footer tagline: Family owned, not a chain, and grooming Plano's pets since 2005.
+- FAQ 1: What are your hours? | Tuesday to Saturday, 7:30 AM to 5 PM. We're closed Sunday and Monday.
+- FAQ 2: Do you groom all breeds? | Yes. We groom all breeds and do all cuts, including scissor cuts, guard cuts, comb-outs and special cuts by request.
+- FAQ 3: Do you groom cats? | Yes. Cat grooming is one of our specialties, along with dog grooming and doggie daycare.
+- FAQ 4: How can I pay? | We take credit cards, checks, cash, PayPal, Zelle and Venmo.
+- FAQ sources: 1. Google hours (Yelp's 6 PM close left off). 2. Website services list. 3. Yelp specialties (and the "Cat Groomer" storefront window). 4. Website payment line (Research notes).
+- Hours on page: Tue-Sat 7:30 AM–5 PM; Sun and Mon closed (Google).
+- Links on page: Google profile (footer icon and "Leave Us A Review"), Facebook, Yelp.
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/service-dog-grooming-doodle.jpg (yelp-photos/yelp-02, 750px, card only) | A gray and white doodle with a fresh groom and a festive bandana 2. web/service-daycare-lobby-mural.jpg (photos/google-03, only 525px wide, center crop) | The front counter at Pat's Pet Grooming, painted with a Texas hill country mural 3. web/service-bath-shih-tzu-on-towel.jpg (fb-photos/fb-03) | A freshly groomed white Shih Tzu standing on a towel on a blue grooming table 4. web/service-nails-ears-teeth-shih-tzu.jpg (fb-photos/fb-04) | A trimmed Shih Tzu sitting on a towel on the grooming table, ears flying
+- About: web/about-storefront-cloister-square.jpg (photos/google-02, cropped to the sign and arches) | The Pat's Pet Grooming storefront in Cloister Square, with its red sign above the arches
+- Gallery, up to 6: web/gallery-1-doodle-profile.jpg (yelp-01), web/gallery-2-shih-tzu-close-up.jpg (fb-02), web/gallery-3-golden-with-bandana.jpg (google-01), web/gallery-4-shih-tzu-trimmed.jpg (fb-05), web/gallery-5-golden-asleep.jpg (google-04), web/gallery-6-doodle-in-leaves.jpg (yelp-03) | Dogs from Pat's Pet Grooming, on the grooming table and back home after a visit
+- Hero image description: A small white and tan Shih Tzu in a navy bandana standing on a purple grooming table after a groom
+- Photo notes: contents checked by eye and match the research descriptions. No daycare photo exists, so the daycare card shows the lobby (the only interior shot; it's small, so the card image is a little soft). yelp-03 is the "Before!" shot of the doodle from yelp-01/02; it is in the gallery because it's a happy, sharp photo and the gallery alt doesn't claim every photo is an after shot. Trailer photos and the trophy cover were left off the page.
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: The site at patspetgrooming.com is a 2021 WebSite X5 template with a fixed 980px layout, so it's tiny and hard to use on a phone. The home page still leads with a COVID-19 notice and a 2020 certificate, and the newest awards shown are from 2017. There's no booking or request form and no tap-to-call link; customers have to phone or email. None of Pat's glowing reviews appear on the site. The services page is a bare 22-item text table, the gallery is a one-photo slideshow at a misspelled URL ("gallety.html"), and the About text has typos. Facebook hasn't posted since April 2022, and the newest Google review is about three years old. Yelp sits at 3.7 from 10 reviews, with two 1-star reviews.
+- Hook to open with: "Pat, you showed up in 2,939 Yelp searches, and the people who find you love you, but your website still opens with a COVID notice and is too small to read on a phone. Here's a page that puts your regulars' reviews up front and lets people call you with one tap."
+- Questions to ask in person:
+  - Which number is the main line: (972) 943-3366 (Google, Yelp, website) or (972) 467-4318 (Facebook and the pink trailer)?
+  - Do you offer mobile grooming in the pink trailer now? If so, it could be its own service card and a much stronger hero photo, and the trailer's colors (C1) would tie it all together.
+  - Hours: Google and the website say you close at 5 PM Tuesday to Saturday, Yelp says 6 PM. Which is right? (Fix the other listing.)
+  - Confirm service areas: the mockup lists Plano, Dallas, Richardson and Carrollton. Where do most clients come from?
+  - Do you still groom cats? It's a Yelp specialty and on the window, but not on your website's services list.
+  - Any awards or press since 2017? The newest trophy shown online is the 2017 Best of Plano.
+  - Do you have the trailer logo as a vector file (SVG, AI or PDF)? It would replace the text wordmark.
+  - How does daycare work (days, drop-off and pick-up times, any requirements)? It would make a good FAQ.
+  - Can we ask a few regulars for fresh Google reviews? The newest is about three years old, and some older replies to negative reviews read as defensive ("Good for you"); a calmer reply style would help.
+  - Pitch concern: the 4.0 Google rating is Stat 1 by rule and is the weakest number on the page; fresh reviews would lift it quickly with only 15 on file.
