@@ -1,0 +1,42 @@
+name: Start Claude builder
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+# A burst of pushes (Grok finishing several businesses) collapses into one builder run:
+# each new push cancels the waiting one, and only the last one in a 5-minute quiet window fires.
+concurrency:
+  group: build-ping
+  cancel-in-progress: true
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    env:
+      FIRE_URL: ${{ secrets.CLAUDE_BUILDER_FIRE_URL }}
+      FIRE_TOKEN: ${{ secrets.CLAUDE_BUILDER_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Is there builder work?
+        id: work
+        run: |
+          # Work = any pack at RESEARCHED or QA FAILED, or any approval line not yet applied.
+          packs=$(grep -l -E '^Status: (RESEARCHED|QA FAILED)$' */pack.md 2>/dev/null | cut -d/ -f1 | grep -v '^_' | paste -sd, - || true)
+          approvals=$(grep -E '^[a-z0-9-]+: *h=[1-3] +b=[1-3] +c=[1-3] *$' _review/approvals.md 2>/dev/null | cut -d: -f1 | paste -sd, - || true)
+          echo "packs=$packs" >> "$GITHUB_OUTPUT"
+          echo "approvals=$approvals" >> "$GITHUB_OUTPUT"
+          echo "Waiting to build/fix: ${packs:-none}"
+          echo "Approvals to apply: ${approvals:-none}"
+      - name: Wait for the burst to settle
+        if: steps.work.outputs.packs != '' || steps.work.outputs.approvals != ''
+        run: sleep 300
+      - name: Start the builder
+        if: (steps.work.outputs.packs != '' || steps.work.outputs.approvals != '') && env.FIRE_URL != ''
+        run: |
+          curl -sS -o /dev/null -w "%{http_code}\n" -X POST "$FIRE_URL" \
+            -H "Authorization: Bearer $FIRE_TOKEN" \
+            -H "anthropic-beta: experimental-cc-routine-2026-04-01" \
+            -H "anthropic-version: 2023-06-01" \
+            -H "Content-Type: application/json" \
+            -d '{"text": "Builder work is waiting."}'
