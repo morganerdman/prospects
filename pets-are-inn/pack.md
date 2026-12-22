@@ -1,6 +1,6 @@
 # Prospect: Pets Are Inn
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/pets-are-inn/
 
