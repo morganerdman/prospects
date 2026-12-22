@@ -1,6 +1,6 @@
 # Prospect: Pappy's Pet Lodge - S Plano
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/pappys-pet-lodge-s-plano/
 
@@ -138,57 +138,79 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Chewy 400 (its only weight; headings, wordmark, stats), tracking 0
+- Body font in use: Atkinson Hyperlegible Next 400, 500, 600
+- Colors in use: primary #104C91 (logo blue), accent #C23E16 (logo red-orange, deepened for white text), heading #0B2F5B, tint #EDF2F9. Source: palette C1
+- Corner radius: 12px (hero photo frame 24px)
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg was used only as a color reference and is not on the page)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Chewy 400 | Soft, hand-cut letters with a little bounce, a mixed-case cousin of the PAPPY'S logo lettering that stays easy to read in long headings.   H2: Aleo 700 | A rounded slab serif like lettering cut into the limestone monument sign out front: warm, sturdy and a little more grown up.   H3: Bai Jamjuree 700/600 | Square-shouldered and modern, to match the newer building and its clean boarding runs.
+- B1: Atkinson Hyperlegible Next 400/500/600 | Drawn so every letter is easy to tell apart, so prices, hours and FAQs read clearly for owners of any age; plain enough to let Chewy be the fun one.   B2: Mada 400/500/600 | Softer and more compact, with gently rounded strokes; a relaxed voice that suits Chewy or Aleo.   B3: Brawler 400/700 | A compact newspaper serif with a friendly, local-paper tone; best with Aleo.
+- C1 Logo blue: primary #104C91 (text on it #FFFFFF), accent #C23E16 (text on it #FFFFFF), heading #0B2F5B, text #26303D, muted #4A5666, page #FFFFFF, tint #EDF2F9, line #CCD9EA, on-hero #FFFFFF, overlay transparent | Royal blue and red-orange sampled from the Pappy's logo, also the blue of the boarding run doors and the monument sign; the orange is deepened so white text reads clearly on it. The same base palette as the Richardson mockup, so the brand stays consistent across locations.
+- C2 Limestone and timber: primary #3F2E22 (text on it #FFFFFF), accent #D9A441 (text on it #2A1E14), heading #3F2E22, text #3A3029, muted #67584C, page #FFFFFF, tint #F5EFE6, line #E2D6C4, on-hero #FFFFFF, overlay transparent | The dark timber roof and pale limestone of the South Plano building, with a warm stone-gold button. Calm and rustic, the most lodge-like of the three.
+- C3 Play yard: primary #1F5E3A (text on it #FFFFFF), accent #1E5FB4 (text on it #FFFFFF), heading #17462B, text #2B3530, muted #52605A, page #FFFFFF, tint #EEF5EF, line #D0E2D4, on-hero #FFFFFF, overlay transparent | The turf green of the outdoor play yard and the blue of its shade sail. Fresh and outdoorsy, and it shows off the yard.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (lowest: C1 on-accent/accent 5.26, C3 muted/tint 5.96). Hero text sits on the solid primary wall, never on the photo, so the overlay is transparent in all three.
+- Fonts were checked against every other pack and the shared claims list: none of the six is used by another business, and none matches the Richardson set.
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Dog boarding, daycare and grooming in Plano, TX
+- Subhead: A clean, safe place for your dog to stay and play in South Plano, with playtime with friends every day and cameras so you can check in.
+- Hero image: web/hero-dogs-playing-in-yard.jpg (from photos/04-black-dog-and-gray-dog-playing-outdoors.jpg, 1500px, cropped 4:5, saved at 1200px). Composition: the same idea as the Richardson mockup so the brand stays consistent: a solid logo-blue wall holds the copy, and the photo sits beside it (below it on phones), pinned up like a sticker with a white keyline and an accent-colored ring, tilted the other way.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Plano, Dallas, Richardson, Carrollton (no Yelp service area: home city plus nearest neighbors; the South Plano website page says it serves Plano, North Dallas and Richardson; confirm)
+- Testimonials on page (1 to 2): "My dog goes to Pappy's S Plano location often for daycare and boarding. The team always greets us with a smile, my dog loves coming here. It is hard to find places that offer a great experience for the pet and owner but I never have any concerns or stress when dropping off my dog at Pappy's!" - Cheyenne S. (Google). "I had a great experience. Boarding my dog at Pappy’s. I had never boarded my dog before. So I was concerned how she would do. The staff was really attentive to her. Also I liked how I could see her on the cameras. It eased my worries about her." - Debbie W. (Google).
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: Pappy's Pet Lodge - S Plano
+- License line: MISSING
+- Email: splano@pappyspetlodge.com (Facebook page and the South Plano website page; Google has none)
+- Thumbtack: none found
+- Trust stat 1: 4.2 | from 111 Google reviews
+- Trust stat 2: MISSING (no Yelp "Established in" for this listing; the brand's 2002 founding isn't a South Plano listing fact)
+- Trust stat 3: MISSING (Yelp rating is 3.0, under the 4.5 cutoff)
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog Boarding, Daycare & Grooming in Plano, TX | Pappy's Pet Lodge - S Plano
+- Page description: Dog boarding, daycare, grooming and pet sitting on Mapleshade Ln in Plano, TX, with Quiet Cabins and webcams. Call (214) 473-9869.
+- Services heading: Stays, play days | and fresh grooms
+- Service blurbs: 1. Lodging: Overnight stays in lodge and suite rooms or a Quiet Cabin, with webcam runs available. 2. Dog daycare: Full and half days of play with friends, and cameras so you can check in. 3. Grooming: Baths, full grooms and extras like nail trims and teeth brushing, by appointment. 4. Pet sitting: Pet sitting in your own home while you're away. (Cards follow the pack's Services list, which comes from the Google profile description ("Lodging, Grooming, Training, Pet Sitting, and Dog Daycare"): Lodging, Dog Daycare, Grooming, Pet Sitting. Training is the fifth service and doesn't fit in four cards; it's in the about text. Blurb facts: South Plano price list (rooms, Quiet Cabins, webcam runs, full and half day daycare), grooming page (baths, full groom, add-ons, by appointment), Yelp specialties (in-home pet sitting), Google reviews (playtime with friends, cameras).)
+- About heading: Leave your pets happy
+- About body: Pappy's Pet Lodge in South Plano is a clean and safe place for your pets on Mapleshade Lane. We offer lodging, daycare, grooming and training at the lodge, plus pet sitting in your home. Dogs who stay or play here get time with friends every day. (Yelp specialties and the Google description; the last line is from Google reviews. "Award winning" and the brand founding story left off: no award is named, and the history isn't on this listing.)
+- Footer tagline: Leave your pets happy at Pappy's. (their own Yelp tagline)
+- FAQ 1: What are your hours? | Monday to Friday, 7 AM to 1 PM and 3 PM to 7 PM. Saturday and Sunday, 9 AM to 3 PM.
+- FAQ 2: Can I watch my dog while I'm away? | Yes. We have webcams you can check in on, and boarding runs with a webcam are available.
+- FAQ 3: Do you have quieter rooms? | Yes. Along with our lodge and suite rooms, we have Quiet Cabins in three sizes.
+- FAQ 4: Do you take cats and other pets? | Yes. We have a cattery, and exotic pets can board here too.
+- FAQ sources: 1. Google regular hours. 2. South Plano webcams page, the webcam runs line on the price list, and Google reviews. 3. South Plano price list (Cozy Cabin, Quiet Cabin Lodge, Quiet Cabin Suite) and the "quiet cabins" Google review tag. 4. South Plano price list (Cattery, Exotic). No military discount question: the only source is a third-party site, not Google, Facebook or Yelp.
+- Hours on page: Mon-Fri 7 AM–1 PM, 3–7 PM; Sat-Sun 9 AM–3 PM (Google regular hours; this week's Christmas hours left off).
+- Links on page: Google profile (footer icon and "Leave Us A Review"), Facebook (S Plano page), Yelp.
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/service-lodging-runs.jpg (photos/03) | A row of clean indoor boarding runs with blue walls and glass doors 2. web/service-daycare-play-yard.jpg (yelp-photos/01, 1000px, card only) | A black and tan dog and a beagle standing on a turf hill in the outdoor play yard 3. web/service-grooming-pomeranian.jpg (photos/05) | A fluffy Pomeranian with a red and green bow in its hair 4. web/service-pet-sitting-cat.jpg (yelp-photos/07, 766px, card only) | A staff member in a blue shirt hugging a tabby cat
+- About: web/about-building.jpg (photos/01) | The Pappy's Pet Lodge building in South Plano, with stone columns and a peaked roof over the entrance
+- Gallery, up to 6: web/gallery-1-monument-sign.jpg (photos/02), web/gallery-2-lab-in-scarf.jpg (photos/06), web/gallery-3-airedales.jpg (yelp-02), web/gallery-4-staff-in-play-yard.jpg (yelp-03), web/gallery-5-doodle-after-groom.jpg (fb-02), web/gallery-6-doodle-hug.jpg (yelp-08) | Dogs, staff and the sign at Pappy's Pet Lodge in South Plano
+- Hero image description: A happy black dog playing with a fluffy gray dog on the turf of the outdoor play yard, under a blue shade sail
+- File name mix-ups in yelp-photos/ (contents checked by eye): 01 "two-airedale-terriers" is really two dogs on a turf hill outdoors; 02 "golden-retriever-resting-on-couch" is really the two Airedales; 04 "black-dog-and-gray-dog-playing" is really the golden retriever in a cone on the couch; 09 "staff-member-with-brown-dog-outdoors" is a man in a restaurant with no dog. Alts above describe what the photos actually show. The golden in a cone (photos/07, yelp-04) was left off because the cone reads as an injury.
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: South Plano has only a price-table page on the shared brand site: no South Plano team, reviews or facility photos of its own. The sitewide "Call Now" button dials 972-204-5866 instead of (214) 473-9869. The homepage meta description is broken ("[et_pb_text"), the title repeats the name three times, the homepage has three H1s with no service or city, and zoom is disabled on phones. The Locations menu still lists North Plano, whose pages return 404. Grooming has no base prices and nothing can be booked instantly online. 111 Google reviews at 4.2 aren't shown anywhere on the site. Yelp sits at 3.0 and Yahoo Local marks the Yelp listing as unclaimed. The homepage testimonials feature other locations more than South Plano.
+- Hook to open with: "Your Google profile has 111 reviews at 4.2, but anyone who taps Call Now on your website reaches a different number. Here's a South Plano page that rings you, shows off your play yard and Quiet Cabins, and puts your own reviews up front."
+- Questions to ask in person:
+  - Who decides on the website: the South Plano manager or the Pappy's brand team? Would a page per location be welcome?
+  - Google lists you as "Pappy's Pet Lodge - S Plano", Facebook as "Pappy's Pet Lodge - S Plano | Plano TX" and Yelp as "Pappy's Pet Lodge". Which name should the page use ("South Plano" spelled out)?
+  - Confirm service areas: the mockup lists Plano, Dallas, Richardson and Carrollton. Richardson has its own Pappy's lodge; should it be on this page?
+  - Is the Yelp listing claimed? Yahoo Local shows it as unclaimed.
+  - Your sign says "Award Winning Pet Care". Which awards? They'd go on the page once confirmed.
+  - Is the military discount offered at South Plano? It only showed up on a third-party site.
+  - Is "First Day of Play is Free!" (Facebook cover) still running? It would make a strong hero line.
+  - Did (214) 473-9869 come over from the North Plano location, and did North Plano clients and groomers move here? Is "new facility" still the right way to describe the building?
+  - Is 972-204-5866 a corporate line? Should the website's Call Now button ring South Plano?
+  - Is the training offered at South Plano (Canine Good Citizen classes on Facebook) worth its own card in place of pet sitting?
+  - Do you have the logo as an SVG or large PNG? The only copy online is the 720px Facebook picture.
+  - The bite injury review from April has an owner reply; is there anything about how incidents are handled now that you'd want on the page?
