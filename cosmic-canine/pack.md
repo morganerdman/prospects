@@ -1,6 +1,6 @@
 # Prospect: Cosmic Canine
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/cosmic-canine/
 
@@ -177,49 +177,77 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Colors:
-- Header font:
-- Body font:
-- Corner radius:
-- Logo:
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Sora 700 (headline), 600 (other headings, wordmark), tracking -0.03em
+- Body font in use: Readex Pro 400, 500, 600
+- Colors in use: primary #2B2160 (night-sky purple), accent #5FD4C4 (logo teal, text on it #17123D), heading #231B52, tint #F3F1FA. Source: palette C1
+- Corner radius: 16px (cards 24px)
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is 200px, used only as a color reference and not on the page)
+
+## Style options (Morgan picks one of each on the review page)
+- H1: Sora 600/700 | Clean geometric letters with round bowls, close to the heavy rounded wordmark in their logo; the name means sky in Japanese.   H2: M PLUS Rounded 1c 700/800 | Fully rounded ends like the soft paw in their logo: the friendliest, most playful of the three.   H3: Rufina 400/700 | A sharp, elegant serif for a calm and confident training company; the most grown-up direction.
+- B1: Readex Pro 400/500/600 | Built for easy reading with wide, open letters, so service details read clearly on a phone; sits naturally with Sora.   B2: Gantari 400/500/600 | A light-hearted geometric sans with a warm, chatty tone; best with M PLUS Rounded 1c.   B3: Reddit Sans 400/500/600 | A compact, crisp grotesque that keeps long answers tidy; pairs well with the Rufina serif.
+- C1 Night sky: primary #2B2160 (text on it #FFFFFF), accent #5FD4C4 (text on it #17123D), heading #231B52, text #3A3550, muted #5B5672, page #FFFFFF, tint #F3F1FA, line #DDD8EE, on-hero #FFFFFF, overlay transparent | The deep purple planet and teal wordmark from their own logo, set as a night sky behind the hero dog.
+- C2 Training room: primary #0B5E66 (text on it #FFFFFF), accent #F27FB2 (text on it #3A0B22), heading #083F45, text #2C3D40, muted #4F6366, page #FFFFFF, tint #EAF6F6, line #C8E4E4, on-hero #FFFFFF, overlay transparent | The turquoise walls of their training room with the bright pink leashes and harnesses seen in so many of their photos.
+- C3 Lavender mat: primary #D9D0F7 (text on it #2A1F5C), accent #4B3A9E (text on it #FFFFFF), heading #2A1F5C, text #3B3652, muted #5E5975, page #FFFFFF, tint #F6F3FE, line #E2DCF5, on-hero #2A1F5C, overlay transparent | A light, daytime take on the purple of their place mats: soft lavender with deep violet buttons.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (lowest: C2 muted on tint 5.75). Hero text sits on the solid primary sky, never on the photo, so --hero-overlay is transparent in all three.
+- All six fonts checked on npm under @fontsource/ (sora, m-plus-rounded-1c, rufina, readex-pro, gantari, reddit-sans). None is used by any other business.
 
 ## Hero
-- Headline:
-- Subhead:
-- Hero image:
+- Headline: Dog training, daycare and boarding in Plano, TX
+- Subhead: Obedience, board and train and private lessons, plus daycare, overnight boarding and grooming. Your dog’s trainer keeps you posted with daily report cards, photos and videos.
+- Hero image: web/hero-sheltie-on-place-mat.jpg (square crop of photos/01-sheltie-on-purple-place-mat.jpg, 2000px Google photo, saved at 1200x1200). Composition: a night sky. Text on the left on a solid primary-color sky with a few faint stars; the dog sits in a round photo like a planet, circled by an accent-colored orbit ring with a four-point star, after the planet, orbit and shooting star in their logo. On phones the planet sits above the headline at 210px.
 
 ## Page content
-- Service areas:
-- Testimonials on page (1 to 2):
+- Service areas: Plano, Frisco, Carrollton, Richardson (Yelp lists no service area, so: home city plus nearest neighbors to 1101 Ohio Dr in west Plano; all four are also in the website footer list). Confirm in person.
+- Testimonials on page (1 to 2): "Abrianna worked with our dog, Atlas, for two weeks and she did such a great job! His leash skills are so much better and he has less anxiety when we leave. She sent so many detailed updates each day which was so nice to have. We also were equipped with the skills to continue all of this on our own." - Chanel M. (Google). "We learned so much from our training sessions with Zak. He's an excellent trainer and a great person to work with. Our dogs made amazing progress that went above and beyond our expectations, especially with one of them being a senior dog." - Cate R. (Google).
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name:
-- License line:
-- Email:
-- Thumbtack:
-- Trust stat 2:
-- Trust stat 3:
+- Legal name: MISSING
+- License line: MISSING
+- Email: k9help@cosmiccanine.com (Facebook page and website; Google lists none)
+- Thumbtack: none found
+- Trust stat 1: 4.7 | from 396 Google reviews
+- Trust stat 2: MISSING (Yelp "Established in 2016" conflicts with the website's 2017 and Google has no year, so it stays off; Yelp rating 4.3 is under the 4.5 cutoff)
+- Trust stat 3: MISSING
 
 Written by designer:
-- Page title:
-- Page description:
-- Services heading:
-- Service blurbs:
-- About heading:
-- About body:
-- Footer tagline:
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities):
+- Page title: Dog Training, Daycare & Boarding in Plano, TX | Cosmic Canine
+- Page description: Dog training in Plano, TX: obedience, board and train, private lessons and behavior help, plus daycare, boarding and grooming. Call (972) 596-5976.
+- Services heading: Ways we can | train your dog
+- Service blurbs: 1. Basic Obedience Training: Manners, leash walking and place work for puppies and grown dogs, with skills you can keep using at home. (Yelp Dog + Puppy Basic Obedience; Google review tags manners training and leash walking; place platforms in the Google photos; Chanel M.'s review on carrying skills home) 2. Board & Train Programs: Your dog stays and trains with us, and you get a report card, photos and videos every day. (Yelp Board & Train/Boot Camp; reviews by Kristin B., Claire A., Rebecca D.) 3. Private Dog Training: One-on-one lessons with a trainer, so you and your dog learn together. (Yelp Private Dog Training; Cate R. and Therese P. reviews) 4. Dog Aggression Training: Help for dogs who lunge, react or struggle around people and other dogs. (Yelp Dog Aggression Training; Stephanie C. and April reviews; review tag reactive dog training). Services are the first four of the Yelp Services Offered list, in order; daycare, boarding and grooming (Google categories) appear in the headline, subhead, about and FAQ instead.
+- About heading: Calm, confident dogs and connected families (Facebook page description)
+- About body: Cosmic Canine opened in Plano as a boarding and training facility, and it is still all about helping owners and dogs build rewarding, successful relationships. Today the team offers training, daycare, overnight boarding and grooming & spa services under one roof, and sends home daily report cards, photos and videos. Cosmic Canine is women-owned, led by owner Maya, and recommended by local veterinarians. (Yelp history and specialties, Yelp owner "Maya J.", Google women-owned attribute, Google review tags for report cards. Opening year left off: Yelp 2016 vs website 2017.)
+- Footer tagline: Clear minds, happy hearts, wagging tails. Dog training, daycare, boarding and grooming on Ohio Drive in Plano. (first sentence is their own Facebook tagline)
+- FAQ 1: What kinds of training do you offer? | Basic obedience for puppies and adult dogs, board and train programs, private and in-home lessons, group training and service dog training. We also help with recall, off-leash work, leash reactivity, aggression, socialization and separation anxiety.
+- FAQ 2: Do you offer more than training? | Yes. Cosmic Canine also offers dog daycare, overnight boarding and grooming & spa services.
+- FAQ 3: Will I hear how my dog is doing? | Yes. During training programs and boarding stays, the team sends daily updates with a report card, photos and videos, so you always know how your dog is getting on.
+- FAQ 4: What are your hours? | Monday to Friday 7 AM to 7 PM, Saturday 9 AM to 4 PM. Closed on Sunday.
+- FAQ sources: 1. Yelp Services Offered. 2. Google categories and Yelp specialties. 3. Google review tags (daily report cards 13, daily updates 12) and many Google/Yelp reviews about board and train and boarding. 4. Google hours (Yelp and website agree).
+- Hours on page: Mon-Fri 7 AM–7 PM, Sat 9 AM–4 PM, Sun Closed (Google).
+- Links on page: Google profile (footer icon and "Leave Us A Review"), Facebook, Yelp.
 
 Photo picks (path + short description; a photo can be reused):
-- Services:
-- About:
-- Gallery, up to 6:
-- Hero image description:
+- Services: 1. web/service-obedience-lab-on-place.jpg (photos/04) | A young golden dog in a head halter sitting on a raised training platform 2. web/service-board-train-certificate.jpg (photos/02) | A cream goldendoodle lying beside a training certificate with its name on it 3. web/service-private-handler-walk.jpg (yelp-photos/22, 666px, card only) | A trainer walking a black dog at heel across the training floor 4. web/service-calm-shepherd-on-place.jpg (photos/06) | A German shepherd sitting calmly on a training platform with an orange leash
+- About: web/about-golden-on-raised-bed.jpg (photos/07) | A golden retriever puppy resting on a raised bed in the training room
+- Gallery, up to 6: web/gallery-1-daycare-group.jpg (fb-photos/02), web/gallery-2-corgi-galaxy.jpg (yelp-photos/24, 800px), web/gallery-3-weimaraner-autumn.jpg (photos/08), web/gallery-4-three-dogs.jpg (fb-photos/13), web/gallery-5-tan-dog-galaxy.jpg (yelp-photos/12), web/gallery-6-white-golden-on-grass.jpg (photos/05) | Dogs training, playing and posing for photos at Cosmic Canine in Plano. Gallery heading: "Faces from Cosmic Canine".
+- Hero image description: A smiling tricolor sheltie sitting on a purple training place mat, looking up at the camera
 
 ## Pitch notes (not on the page)
-- What their web presence is missing:
-- Hook to open with:
+- What their web presence is missing: The site looks modern but has real errors. Two home page "Learn More" buttons (Dog Training, the "core focus", and Training-Led Daycare) go to a 404 page. The footer image links to a live "Sayreville, NJ" page with a New Jersey phone number, and the Contact page tells visitors to check out "our dedicated New Jersey page", which is confusing for a Plano business. The Contact page lists a second, unexplained "Customer Service" number, (469) 543-1948. "Book Now" only opens a contact form, even though they already pay for HighLevel (chat widget and form are installed), so online booking is a small step. A boarding "free first night" banner is on the Bathing & Spa page, the footer says "© Copyright 2027", pinch-zoom is turned off on phones, pages take about 3 seconds to start loading, and the blog stopped in August 2025. 396 Google reviews at 4.7, full of named-trainer stories, aren't used on the home page.
+- Hook to open with: "Two of the Learn More buttons on your home page, including Dog Training, go to a Page Not Found, and your footer sends Plano owners to a New Jersey page. Here's a home page that fixes that and puts your 4.7 from 396 Google reviews up front."
 - Questions to ask in person:
+  - Should the page lead with training, as here, or give daycare, boarding and grooming equal billing? Which services should get the four cards, and in what order?
+  - Did Cosmic Canine open in 2016 (Yelp) or 2017 (your website)? Once confirmed, "Since 2016/2017" can go in the hero stats.
+  - Is Maya happy to be named on the page, maybe with a photo and her story as a trainer?
+  - Are Zak, Abrianna, Hailey, Cheyanne and Brad all still training with you, and can we feature them by name? Reviewers mention Zak and Abrianna constantly.
+  - What is (469) 543-1948 on the Contact page for, and is the Sayreville, NJ page a real second location or leftover content?
+  - Confirm service areas: the mockup shows Plano, Frisco, Carrollton and Richardson; your site lists 16 cities. Which four matter most?
+  - Is the email still k9help@cosmiccanine.com?
+  - Would you like online booking for evaluations, daycare and boarding through the HighLevel account you already have?
+  - The newest Google reviews (Nov 12 and Oct 14) have no reply yet; do you want help keeping up with replies?
+  - Do you have the original logo file (SVG or large PNG)? The only copy online is 200px, so the mockup uses a text wordmark.
+  - Pitch caution: there are a few serious negative reviews about boarding and board-and-train incidents (Google 1-star Jul 2026 with a refund reply; 10 one-star Yelp reviews, latest Nov 2024). Expect this to be sensitive; the page leans on training reviews.
