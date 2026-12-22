@@ -1,6 +1,6 @@
 # Prospect: Rita’s Grooming Spa
 
-Status: RESEARCHED
+Status: DESIGNING
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/ritas-grooming-spa/
 
