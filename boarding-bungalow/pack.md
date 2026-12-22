@@ -1,6 +1,6 @@
 # Prospect: Boarding Bungalow
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/boarding-bungalow/
 
@@ -146,57 +146,77 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Rammetto One 400 (headline, headings, wordmark), tracking -0.01em
+- Body font in use: Wix Madefor Text 400, 500, 600
+- Colors in use: primary #A62461 (magenta), accent #E5A63E (marigold); headings and text on accent #2A1410, tint #FFF3DC. Source: palette C1 (colors sampled from the Facebook logo badge and cover: magenta #C93374, marigold #DDA243, brown-black #1C0B0A)
+- Corner radius: 16px (the hero photo is a full circle)
+- Logo: none, use wordmark (manual/ is empty; fb-logo-source.jpg is a 200px reference only and is not on the page)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Rammetto One 400 | Wide, heavy, friendly capitals with soft corners, the closest Google Font to the chunky lettering around their round logo badge.   H2: Original Surfer 400 | A loose, sunny beach-shack letter that plays on the word bungalow; the most relaxed and playful of the three.   H3: Kreon 600/700 | A warm, rounded slab serif with a hand-lettered softness: the calm, family-run direction, a little more grown up.
+- B1: Wix Madefor Text 400/500/600 | Open, slightly rounded sans built for screens; it stays clear on a phone next to a heavy headline.   B2: Mali 400/500/600 | Rounded and lightly handwritten, like a note on a daycare report card; pairs best with Original Surfer.   B3: Gentium Book Plus 400/700 | A sturdy, easygoing reading serif that feels like a letter from the owners; pairs best with Kreon.
+- C1 Badge: primary #A62461 (text on it #FFFFFF), accent #E5A63E (text on it #2A1410), heading #2A1410, text #3D2A27, muted #6B504B, page #FFFFFF, tint #FFF3DC, line #F1D9B0, on-hero #FFFFFF, overlay transparent | The magenta and marigold of their round logo badge and Facebook cover, with the logo's dark brown for text.
+- C2 Blue bungalow: primary #24506E (text on it #FFFFFF), accent #F4B942 (text on it #2A1B05), heading #17344A, text #2E3E4A, muted #4F6271, page #FFFFFF, tint #EAF3F9, line #CFE0EC, on-hero #FFFFFF, overlay transparent | The powder-blue siding of the building on Frankford Road, deepened to a navy-blue wall, with a sunny yellow button.
+- C3 Play yard: primary #1D5C3A (text on it #FFFFFF), accent #F27A2E (text on it #24110A), heading #173F2A, text #2D3A31, muted #50604F, page #FFFFFF, tint #EEF6EC, line #D2E5CF, on-hero #FFFFFF, overlay transparent | The green turf and orange play tunnels from their own play-yard photos; the most outdoorsy of the three.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (lowest: C2 muted on tint 5.63). Hero text sits on the solid primary wall beside the photo, never on it (on-hero on primary: C1 6.89, C2 8.58, C3 7.94).
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Dog boarding, daycare and training in Dallas, TX
+- Subhead: A family-owned, all-suites boarding and training place on Frankford Road, with small daycare groups and photos of your dog posted while you’re away.
+- Hero image: web/hero-golden-with-ball.jpg (from photos/07-golden-dog-holding-tennis-ball.jpg, 1168px, Google). Composition: their logo badge, rebuilt with a photo. Copy sits on a solid primary wall; the dog sits inside a big circle with a thick accent ring, beside the copy on tablet and desktop and above it on phones. Small badge dots mark each section label.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Dallas, Addison, Carrollton, Plano (Yelp only says "Serving Dallas Area", so: home city plus nearest neighbors; matches the list on their website)
+- Testimonials on page (1 to 2): "Been coming here for 8 years now and have always had a positive experience. My dogs always come back happy and smelling fresh. ... They have our trust so we don't see a reason to switch boarding places even if it's a drive. :) They use Facebook to post photos and the pups always look like they're having so much fun making new frens. Highly recommend." - Frances D. (Google). "This was my second time boarding here and the experience was just as great as the first. Everything was seamless and well organized. Michael was extremely helpful and accommodating — he waited for Khloé and me during both drop-off and pick-up, which I truly appreciated. Thank you all for the excellent care and service. Highly recommend — 10/10!" - Rickiara W. (Google).
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: Boarding Bungalow
+- License line: MISSING
+- Email: bungalowdallas@gmail.com (Facebook and website; Google has none)
+- Thumbtack: none found
+- Trust stat 1: 4.0 | from 50 Google reviews
+- Trust stat 2: MISSING (no Yelp "Established in"; Yelp rating is 4.0, under the 4.5 cutoff)
+- Trust stat 3: MISSING
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog Boarding, Daycare & Training in Dallas, TX | Boarding Bungalow
+- Page description: Family-owned, all-suites dog boarding with small-group daycare, training and baths on Frankford Rd in North Dallas. Call (972) 931-7387.
+- Services heading: Baths, overnight stays, | play days and training
+- Service blurbs: 1. Bath and groom: Baths and grooming on their own, no overnight stay needed. 2. Dog boarding: Overnight stays in private suites, with photos of the pups posted to Facebook. 3. Dog daycare: Play days in small groups, so the staff spends real time with every dog. 4. Dog training: Professional dog training, and reinforcing what your dog already knows during every stay.
+- Service sources (in CLAUDE.md order): 1. Yelp Services Offered "Bath and groom only" (Google owner description also says bathing). 2. Yelp Services Offered "Pet boarding", titled "Dog boarding" from Google's owner description ("personalized dog boarding"); "all-suites" from the Facebook description. 3. Google review tag "dog daycare"; small groups from Yelp reviews (Kayla A., Sara S.). 4. Google category "Dog trainer"; "professional dog training" from the Google owner description, "reinforcing the training" from Jeremiah G.'s Google review.
+- About heading: Meet Tanya and Michael
+- About body: Boarding Bungalow is a family-owned, all-suites boarding and training place on Frankford Road in North Dallas. Tanya and Michael run it, and Michael brings years of hands-on dog training experience. Daycare groups stay small, so the staff gets to know every dog. (Facebook description; owners per website About page as noted in Research notes; small groups and staff knowing the dogs from Yelp reviews. "25 years of experience", founding year, cats/birds and late-night walks left off.)
+- Footer tagline: Family-owned dog boarding, daycare, training and baths on Frankford Road in North Dallas.
+- FAQ 1: What are your hours? | Monday to Friday 7 to 11:30 AM and 2:30 to 6:30 PM, Saturday 7 to 11:30 AM and 2:30 to 6 PM, and Sunday 3 to 7 PM.
+- FAQ 2: Can I see how my dog is doing while I’m away? | Yes. We post photos of the dogs playing on our Facebook page.
+- FAQ 3: Can I book a bath without a stay? | Yes. Bath and groom is offered on its own.
+- FAQ 4: Is the building wheelchair accessible? | Yes. There’s a wheelchair accessible entrance and a wheelchair accessible parking lot.
+- FAQ sources: 1. Google hours; Friday from Yelp (Google's Friday was replaced by the Christmas Day closure on the scrape date). 2. Google review (Frances D.) and Yelp reviews (Mackie K., Brenda G.). 3. Yelp Services Offered. 4. Google About attributes.
+- Hours on page: Mon-Fri 7–11:30 AM, 2:30–6:30 PM; Sat 7–11:30 AM, 2:30–6 PM; Sun 3–7 PM (Google; Friday filled from Yelp).
+- Links on page: Google profile (footer icon and "Leave Us A Review"), Facebook, Yelp.
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/service-bath-doodle.jpg (photos/06-brown-doodle-sitting.jpg) | A fluffy brown doodle sitting and looking up at the camera 2. web/service-boarding-dog-on-cot.jpg (fb-photos/07-tan-and-white-dog-on-raised-bed.jpg) | A tan and white dog in a pink bandana sitting on a raised dog cot 3. web/service-daycare-two-dogs.jpg (fb-photos/14-two-dogs-playing-in-daycare-room.jpg) | Two dogs greeting each other over a green play ramp 4. web/service-training-black-dog-sitting.jpg (fb-photos/10-black-dog-sitting-by-play-tunnel.jpg) | A black dog sitting calmly beside colorful play tunnels
+- About: web/about-three-dogs-by-window.jpg (photos/01-three-dogs-sitting-indoors-by-window.jpg) | Three dogs sitting together on a wood floor by a sunny window
+- Gallery, up to 6: web/gallery-1-shepherd-toys.jpg (fb-06), web/gallery-2-golden-rope-toy.jpg (photos/02), web/gallery-3-play-tunnel.jpg (fb-04), web/gallery-4-beagle.jpg (fb-09), web/gallery-5-purple-collar.jpg (fb-11), web/gallery-6-corgi.jpg (fb-15) | Dogs playing and relaxing at Boarding Bungalow
+- Hero image description: A golden dog sitting on artificial turf with a tennis ball in its mouth
+- Skipped: Google photos 04 and 05 (logo watermark, pink corner graphics and contact bar baked in); all Yelp photos (small and older; not needed).
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: Not a rebuild case. They already have a new, fast, mobile-friendly site with full pricing and RunLoyal online booking. The gaps are around it: Google sits at 4.0 from 50 reviews with 9 one-star reviews and the newest visible review is about 7 months old; Yelp is 4.0 with outdated text (cats, birds, "all pets", late-night walks) and Pet Groomers as the first category; directories (Loc8NearMe, Localmint, Birdeye) show old hours; the site has no Facebook or Instagram links even though reviewers say the Facebook photos are their favorite part; the home page still promotes the Real-World Dog Training Academy, which leads to a "canceled, enrollment closed" notice; vaccination and cancellation details are "contact us".
+- Hook to open with: "Your clients say the Facebook photos are the best part of boarding with you, but your website doesn't link to Facebook, and your Google rating is stuck at 4.0. Here's a home page that puts those photos and your best reviews up front."
+- Questions to ask in person:
+  - Google and Yelp say "Boarding Bungalow"; Facebook and some directories say "The Boarding Bungalow". Which name do you want everywhere?
+  - Confirm service areas: the mockup shows Dallas, Addison, Carrollton and Plano (Yelp only says "Dallas Area"; your website lists North Dallas, Addison, Carrollton and Plano).
+  - Are Tanya and Michael happy to be named on the page, and should we add last names or a photo of you two?
+  - Your Yelp listing still describes cat and bird boarding and late-night walks, and lists Pet Groomers first. Want help updating Yelp to match today's dog-only services?
+  - Is grooming still offered beyond baths and nail trims (a review mentions Jade)? Yelp says "Bath and groom only".
+  - Google's description says over 25 years of dog-care and training experience. Can we put that on the page, and is there a year Boarding Bungalow opened at this location?
+  - Directories list old hours (Mon-Fri 7 AM-7 PM and others). Are the split hours with the midday break current?
+  - Is the Real-World Dog Training Academy coming back? The home page still promotes it.
+  - Do you have the logo as an SVG or large PNG? The only copy online is 200px.
+  - Should the "Get Free Quote" buttons go straight to your RunLoyal booking instead?
