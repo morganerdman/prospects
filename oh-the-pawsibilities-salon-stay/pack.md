@@ -1,6 +1,6 @@
 # Prospect: Oh the Pawsibilities Salon & Stay
 
-Status: DESIGNING
+Status: BUILT
 QA attempts: 0
 Live mockup: https://morganerdman.github.io/prospects/oh-the-pawsibilities-salon-stay/
 
@@ -140,57 +140,77 @@ Yelp (yelp-photos/, up to 40 best work photos, capped at 1000px by Yelp):
 # PART 2: DESIGN (filled by designer, leave blank during research)
 
 ## Brand
-- Status of brand: {{default (H1 B1 C1) / approved: h=_ b=_ c=_ on YYYY-MM-DD}}
-- Header font in use: {{Google Font + weight}}
-- Body font in use: {{Google Font + weights}}
-- Colors in use: {{primary #HEX}}, {{secondary #HEX}}. Source: {{palette C_ / logo in manual/}}
-- Corner radius: {{px}}
-- Logo: {{manual/logo file / none, use wordmark}}
+- Status of brand: default (H1 B1 C1)
+- Header font in use: Calistoga 400 (headline, headings, wordmark), tracking -0.01em
+- Body font in use: Geologica 400, 500, 600
+- Colors in use: primary #4B1C5A, accent #F6A9D3 (text on accent #3A1046, headings #35123F, tint #F5EEF8; hero frame prism #F49AC8 / #C59AF0 / #8EDCE8). Source: palette C1
+- Corner radius: 16px (the hero photo frame is an arch: fully round top, 16px bottom corners)
+- Logo: none, use wordmark (manual/ is empty; the Facebook cover is a logo graphic and fb-logo-source.jpg is a t-shirt graphic, neither is on the page)
 
 ## Style options (Morgan picks one of each on the review page)
-- H1: {{font}} | {{why}}   H2: {{font}} | {{why}}   H3: {{font}} | {{why}}
-- B1: {{font}} | {{why}}   B2: {{font}} | {{why}}   B3: {{font}} | {{why}}
-- C1: {{primary, secondary, accent, ink, surface hexes}} | {{why}}
-- C2: {{hexes}} | {{why}}
-- C3: {{hexes}} | {{why}}
+- H1: Calistoga 400 | Soft, chunky letters like a hand-painted shop sign: friendly and a little old-fashioned, the same mood as the scrolled frame around their logo.   H2: Krona One 400 | Wide, modern capitals in the spirit of the stretched PAWSIBILITIES lettering on their sign; the clean boutique direction (headings set 24% smaller because it runs wide).   H3: Elsie 900/400 | A curly Victorian display face with ball ends, made for the ornamental frame and ribbon on their logo; the most salon-feminine of the three.
+- B1: Geologica 400/500/600 | Rounded-off, open sans that stays easy to read on a phone and keeps Calistoga from feeling too retro.   B2: Gentium Book Plus 400/700 | A sturdy book serif with a warm, personal tone, like a note from the groomer; best with Elsie or Calistoga.   B3: Chivo 400/500/600 | A crisp grotesque with a bit of weight, the no-nonsense partner for Krona One.
+- C1 Plum salon: primary #4B1C5A (text on it #FFFFFF), accent #F6A9D3 (text on it #3A1046), heading #35123F, text #3E3445, muted #65586C, page #FFFFFF, tint #F5EEF8, line #E4D6EC, on-hero #FFFFFF, overlay transparent, prism #F49AC8 / #C59AF0 / #8EDCE8 | The deep plum of their sign and website with the bubblegum pink of the salon's grooming loops; it looks like the shop they already have.
+- C2 Aqua rinse: primary #0F4F5A (text on it #FFFFFF), accent #C9AEF2 (text on it #26113A), heading #0D3A42, text #2E3D41, muted #52666B, page #FFFFFF, tint #EAF5F6, line #CFE4E6, on-hero #FFFFFF, overlay transparent, prism #8EDCE8 / #C9AEF2 / #F49AC8 | Built from the aqua end of their sign's shimmer lettering, with lavender buttons; cooler and fresher, a clean-bath feel.
+- C3 Bubblegum: primary #FADCEB (text on it #4B1C5A), accent #5E2272 (text on it #FFFFFF), heading #4B1C5A, text #45384B, muted #6A5871, page #FFFFFF, tint #FDF1F7, line #F0D3E2, on-hero #4B1C5A, overlay transparent, prism #5E2272 / #D85FA3 / #F6B6D8 | A light pink wall with plum text and plum buttons: the same brand colors turned airy and soft, the bright-salon direction.
+- All three pass 4.5:1 on every pair in DESIGN-RULES.md (lowest: muted on tint, 5.44 in C2). Hero text sits on the solid primary wall, never on the photo, so the overlay is transparent in every palette.
+- Extra variables in the style options: --prism-1/2/3 (hero frame and section-label stroke, per palette) and --heading-scale (per header font).
 
 ## Hero
-- Headline: {{headline with trade + city}}
-- Subhead: {{one line}}
-- Hero image: {{path}}. Not from yelp-photos/ unless nothing else is 1200px+ wide (flag it in pitch notes).
+- Headline: Dog grooming, boarding and daycare in Plano
+- Subhead: A groomer-owned, dog-obsessed salon and stay in Lancer’s Square on West Parker Road. We board cats and select exotic animals too.
+- Hero image: web/hero-groomer-and-doodle.jpg (from photos/google-01.jpg, 2000px, cropped to the groomer and dog, 1200px wide). Composition: a plum salon wall with the photo hung beside the copy in an arched salon-mirror frame edged in the pink-lavender-aqua shimmer of their sign's lettering; on phones the framed photo sits under the stats.
 
 ## Page content
-- Service areas: {{City}}, {{City}}, {{City}}, {{City}}
-- Testimonials on page (1 to 2): {{quote}} - {{name}} (Google / Yelp). Prefer Google.
+- Service areas: Plano, Richardson, Carrollton, Frisco (no Yelp service area; home city plus nearest neighboring cities)
+- Testimonials on page (1 to 2): "Laura and team are fantastic. It’s so nice working with someone who genuinely cares about my dogs. And they look amazing." - Donna I. (Google). "We have been taking our doodle here for grooming every month for almost 2years now! We love the staff, trust worthy, super friendly, and our doodle comes out looking so cute & clean everytime. My dog loves going here too 🐶" - Charlie & Emma (Google).
 
 ## Page copy
 Leave a line blank or write MISSING and that piece disappears from the page. Never guess.
 
 Facts, only if publicly verified (Google first, then Facebook / Yelp):
-- Legal name: {{legal name, or repeat the display name}}
-- License line: {{license type + number / MISSING}}
-- Email: {{email / MISSING}}
-- Thumbtack: {{url / none found}}
-- Trust stat 2: {{value}} | {{label}}  (e.g. Yelp "Established in" as "Since 2019", or a Yelp rating of 4.5+)
-- Trust stat 3: {{value}} | {{label}}
+- Legal name: Oh the Pawsibilities Salon & Stay
+- License line: MISSING
+- Email: team@ohthepawsibilities.net (Google has none; it matches on the Facebook page and the business website per Research notes)
+- Thumbtack: none found
+- Trust stat 1: 4.7 | from 114 Google reviews
+- Trust stat 2: MISSING (no Yelp listing, so no "Established in" or Yelp rating)
+- Trust stat 3: MISSING
 
 Written by designer:
-- Page title: {{trade in city | business name}}
-- Page description: {{one sentence, under 155 characters}}
-- Services heading: {{first part}} | {{second part}}
-- Service blurbs: 1. {{one line}} 2. {{one line}} 3. {{one line}} 4. {{one line}}
-- About heading: {{short heading}}
-- About body: {{2 to 3 sentences, facts from Part 1 only (Yelp specialties, history and owner are fair game)}}
-- Footer tagline: {{one line}}
-- FAQ 1 to 4 (only if the answer is known, e.g. from hours, services or Yelp amenities): {{question}} | {{answer}}
+- Page title: Dog Grooming, Boarding & Daycare in Plano, TX | Oh the Pawsibilities Salon & Stay
+- Page description: Groomer-owned dog grooming, boarding and daycare in Lancer’s Square, Plano, TX. Rated 4.7 from 114 Google reviews. Call (469) 910-8000.
+- Services heading: Salon, stay | and play
+- Service blurbs: 1. Dog grooming: Grooming in a salon owned by a groomer, with plenty of doodles among our regulars. 2. Dog boarding: Overnight stays for dogs, with boarding for cats and select exotic animals too. 3. Doggy daycare: Daytime company and play while you’re at work or out for the day. 4. Nail trims: Neat, comfortable paws between grooms, or along with one. (Services from Google review tags in order; "Doodle grooming", the 5th tag, is folded into blurb 1. Cat and exotic boarding is from the Google description.)
+- About heading: Groomer-owned and dog-obsessed
+- About body: Oh the Pawsibilities is a women-owned salon and stay in Lancer’s Square on West Parker Road in Plano, run by owner Laura and her team. Dogs come to us for grooming, boarding and doggy daycare, and we board cats and select exotic animals as well. (Google description and "women-owned" attribute; owner Laura from Google reviews, see Owner in Part 1.)
+- Footer tagline: Groomer-owned, dog-obsessed grooming, boarding and daycare in Plano, TX.
+- FAQ 1: What are your hours? | We’re open Monday through Saturday from 9 AM to 6 PM, and Sunday from 9 AM to 5 PM.
+- FAQ 2: Do you board cats? | Yes. Along with dogs, we board cats and select exotic animals.
+- FAQ 3: Where are you, and is it easy to get in? | We’re in Lancer’s Square at 3198 W Parker Rd, Suite 3160, in Plano. The entrance, parking lot and restroom are wheelchair accessible.
+- FAQ 4: How can I pay? | We take credit cards, debit cards and tap-to-pay mobile payments.
+- FAQ sources: 1. Google hours. 2. Google description. 3. Google address and accessibility attributes. 4. Google payment attributes (credit, debit, NFC mobile payments). Prices from the website are left off the page.
+- Hours on page: Mon-Sat 9 AM–6 PM, Sun 9 AM–5 PM (Google).
+- Links on page: Google profile (footer icon and "Leave Us A Review"), Facebook. No Yelp or Thumbtack. Instagram (@pawsibilitiessalonandstay, from the website) has no slot in the template.
+- Section headings rewritten: "What we do / Salon, stay and play", "About us / Groomer-owned and dog-obsessed", "Gallery / Fresh off the grooming table", "Questions / Good to know before you visit", "Google reviews / Kind words from our clients", "Service areas / Close to home in Plano and nearby".
 
 Photo picks (path + short description; a photo can be reused):
-- Services: 1. {{path}} | {{alt}} 2. {{path}} | {{alt}} 3. {{path}} | {{alt}} 4. {{path}} | {{alt}}
-- About: {{path}} | {{alt}}
-- Gallery, up to 6: {{path}}, {{path}}, {{path}}, {{path}}, {{path}}, {{path}} | {{one alt for all}}
-- Hero image description: {{alt}}
+- Services: 1. web/service-schnauzer-on-grooming-table.jpg (fb-photos/fb-19.jpg) | A freshly groomed schnauzer in a blue bandana standing on a grooming table 2. web/service-dog-asleep-in-boarding-bed.jpg (fb-photos/fb-17.jpg) | A small dog curled up asleep under a plaid blanket in a cushioned bed 3. web/service-daycare-doodle-pack.jpg (fb-photos/fb-16.jpg) | Five small doodles and poodles playing together in the daycare room 4. web/service-trimmed-paws.jpg (photos/google-06.jpg) | Close-up of a golden dog's freshly trimmed front paws
+- About: web/about-aussie-in-the-salon.jpg (fb-photos/fb-02.jpg, purple edge cropped off) | A black, white and tan dog in a birthday bandana on a grooming table in the salon
+- Gallery, up to 6: web/gallery-1-red-poodle-tie.jpg (fb-20), web/gallery-2-cavapoo-bandana.jpg (google-08), web/gallery-3-doodle-in-car.jpg (google-02), web/gallery-4-maltese-bows.jpg (fb-15), web/gallery-5-gray-doodle-bandana.jpg (fb-03), web/gallery-6-maltese-harness.jpg (google-03) | Dogs looking fresh after a groom at Oh the Pawsibilities in Plano
+- Hero image description: A groomer with lavender hair brushing out a brown and white doodle on a grooming table in the salon
 
 ## Pitch notes (not on the page)
-- What their web presence is missing: {{no site / outdated site / no booking}}
-- Hook to open with: {{one line}}
-- Questions to ask in person: {{e.g. exact business name, a listing error you spotted}}
+- What their web presence is missing: 4.7 stars from 114 Google reviews, and the website shows no reviews, rating or testimonials anywhere; its /reviews page is empty and still titled "Blog 1". New clients can't book or even send a request: the only booking link is for existing clients and goes to a PawPartner sign-in page, and there's no contact form. No hours anywhere on the site. Two dead links (the home page photo to /shop/p/sagecedarwood and the footer's /stockists both 404). The intro text is light gray on dark purple and hard to read on a phone; prices are dot-leader text in accordions with the same $20 fee paragraph repeated three times; home page photos date from 2022. No Yelp listing at all, and the Facebook page hasn't posted since May 2023.
+- Hook to open with: "You have 4.7 stars from 114 Google reviews, and a new client landing on your site can't see a single one, or book. Here's a home page that leads with them and has a request form for new clients."
+- Questions to ask in person:
+  - Is Laura the owner, and is she happy to have her name on the page? (Her name comes from Google reviews, not a listing.)
+  - Who is the groomer in the hero photo, and is she OK being featured? Could we name the team (reviews mention Emily, Kelsey, Sunny and Samantha)?
+  - Confirm service areas: Plano, Richardson, Carrollton and Frisco are a guess based on location.
+  - Do you want prices on the site? The current prices page is hard to scan; a clean table would also head off the "hidden fees" complaints in recent reviews.
+  - Should new clients book online, request by form, or text the 469-431-2239 line? Is the PawPartner link for existing clients only on purpose?
+  - Is there a waitlist for grooming right now? One review mentions it, and a recent 1-star says a long-time client couldn't book.
+  - Which exotic animals do you board?
+  - Do you have the logo as an original file (SVG or large PNG)? The only copy online is the Facebook cover.
+  - Do you still use the Facebook page, or should the site point to Instagram instead?
+  - Pitch caution: several 1-star reviews from May to August 2026 allege hidden fees, cleanliness issues and rude management, with owner replies disputing them. Don't open with reviews in a way that invites that topic; lead with the missing booking path.
